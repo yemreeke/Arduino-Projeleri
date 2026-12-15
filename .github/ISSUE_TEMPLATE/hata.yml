@@ -1,0 +1,14 @@
+name: Hata bildirimi · Bug report
+description: Bir proje çalışmadı ya da derlenmedi / A project did not work or compile
+labels: [bug]
+body:
+  - type: input
+    attributes: { label: "Proje klasörü · Project folder", placeholder: "arduino/01-led-yakma" }
+    validations: { required: true }
+  - type: input
+    attributes: { label: "Kart ve kütüphane sürümleri · Board and library versions", placeholder: "Arduino Uno, DHT sensor library 1.4.6" }
+  - type: textarea
+    attributes: { label: "Ne oldu, ne bekliyordun? · What happened, what did you expect?" }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: "Hata çıktısı · Error output", render: text }
