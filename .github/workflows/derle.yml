@@ -1,0 +1,44 @@
+name: Derleme
+on:
+  push:
+    paths: ["**.ino", "**.py", "scripts/**", ".github/workflows/derle.yml"]
+  pull_request:
+    paths: ["**.ino", "**.py", "scripts/**", ".github/workflows/derle.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: derle-${{ github.ref }}
+  cancel-in-progress: true
+env:
+  ARDUINO_BOARD_MANAGER_ADDITIONAL_URLS: >-
+    https://arduino.esp8266.com/stable/package_esp8266com_index.json
+    https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json
+jobs:
+  derle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { klasor: arduino, cekirdek: "arduino:avr" }
+          - { klasor: mbot, cekirdek: "arduino:avr" }
+          - { klasor: esp32, cekirdek: "esp32:esp32" }
+          - { klasor: deneyap, cekirdek: "esp32:esp32" }
+          - { klasor: esp8266, cekirdek: "esp8266:esp8266" }
+          - { klasor: pico, cekirdek: "rp2040:rp2040" }
+          - { klasor: microbit, cekirdek: "" }
+    name: ${{ matrix.klasor }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: arduino/setup-arduino-cli@v2
+        if: matrix.cekirdek != ''
+      - name: Çekirdek ve kütüphaneler / core and libraries
+        if: matrix.cekirdek != ''
+        run: |
+          arduino-cli core update-index
+          arduino-cli core install ${{ matrix.cekirdek }}
+          sh scripts/kutuphaneler.sh
+      - name: Derle / compile
+        run: python3 scripts/derle.py ${{ matrix.klasor }}

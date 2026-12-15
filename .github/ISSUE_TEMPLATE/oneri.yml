@@ -1,0 +1,9 @@
+name: Proje önerisi · Project idea
+description: Görmek istediğin bir proje / A project you would like to see
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes: { label: "Proje fikri · Project idea" }
+    validations: { required: true }
+  - type: input
+    attributes: { label: "Kart ve parçalar · Board and parts" }
