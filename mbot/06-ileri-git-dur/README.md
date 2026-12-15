@@ -20,7 +20,7 @@ mBot'un kartındaki butona basınca robot bir saniye bekler, iki saniye düz ile
 
 [`06-ileri-git-dur.ino`](06-ileri-git-dur.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/mbot-ileri-git-dur-d8549) · [Video](https://www.youtube.com/watch?v=k2SkIMI7KKk)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-ileri-git-dur-d8549) · [Video](https://www.youtube.com/watch?v=k2SkIMI7KKk)
 
 ---
 

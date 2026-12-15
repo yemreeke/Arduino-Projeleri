@@ -26,7 +26,7 @@ Her butona basışında ışık bir sonraki LED'e atlasın. **CD4017 onlu sayıc
 
 <img src="devre.webp" alt="Devre şeması" width="800">
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/4017-ile-yuruyen-isik-butonla-ilerleyen-10-led-d8412)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/4017-ile-yuruyen-isik-butonla-ilerleyen-10-led-d8412)
 
 ---
 

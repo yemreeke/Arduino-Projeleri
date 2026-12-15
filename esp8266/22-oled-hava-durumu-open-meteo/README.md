@@ -23,7 +23,7 @@ NodeMCU V3 evdeki Wi-Fi'ye bağlanır, anahtar istemeyen **Open-Meteo** servisin
 
 [`22-oled-hava-durumu-open-meteo.ino`](22-oled-hava-durumu-open-meteo.ino) · Kütüphaneler: ArduinoJson, Adafruit GFX Library, Adafruit SSD1306
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp8266-oled-hava-durumu-open-meteo-d8613) · [Video](https://www.youtube.com/watch?v=ghBzqbFdK5s)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp8266-oled-hava-durumu-open-meteo-d8613) · [Video](https://www.youtube.com/watch?v=ghBzqbFdK5s)
 
 ---
 

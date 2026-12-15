@@ -25,7 +25,7 @@ Dijital elektroniğin üç temel taşını aynı breadboard'da dene. İki buton 
 
 <img src="devre.webp" alt="Devre şeması" width="800">
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/temel-kapilar-and-or-ve-not-devresi-d8406)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/temel-kapilar-and-or-ve-not-devresi-d8406)
 
 ---
 

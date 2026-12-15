@@ -20,7 +20,7 @@ ESP8266'ya ilk kodunu yükle. NodeMCU V3'ü USB kablosuyla bilgisayara bağlaman
 
 [`01-kart-ustu-led-ilk-program.ino`](01-kart-ustu-led-ilk-program.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp8266-kart-ustu-led-ilk-program-d8538) · [Video](https://www.youtube.com/watch?v=q0FK8Sq2ULk)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp8266-kart-ustu-led-ilk-program-d8538) · [Video](https://www.youtube.com/watch?v=q0FK8Sq2ULk)
 
 ---
 

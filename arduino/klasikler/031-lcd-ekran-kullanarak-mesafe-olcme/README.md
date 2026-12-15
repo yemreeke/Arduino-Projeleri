@@ -6,6 +6,6 @@ Kod · Code: [`031-lcd-ekran-kullanarak-mesafe-olcme.ino`](031-lcd-ekran-kullana
 
 Kütüphaneler · Libraries: LiquidCrystal
 
-Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projects/lcd-ekran-kullanarak-mesafe-olcme) · [EN](https://bluegrays.com/en/projects/measuring-distance-using-lcd-display)
+Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projeler/lcd-ekran-kullanarak-mesafe-olcme) · [EN](https://bluegrays.com/en/projects/measuring-distance-using-lcd-display)
 
 [← Klasikler](../README.md)

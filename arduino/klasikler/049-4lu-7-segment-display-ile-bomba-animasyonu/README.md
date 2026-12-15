@@ -6,6 +6,6 @@ Kod · Code: [`049-4lu-7-segment-display-ile-bomba-animasyonu.ino`](049-4lu-7-se
 
 Kütüphaneler · Libraries: SevSeg
 
-Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projects/4lu-7-segment-display-ile-bomba-animasyonu) · [EN](https://bluegrays.com/en/projects/bomb-animation-with-4-digit-7-segment-display)
+Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projeler/4lu-7-segment-display-ile-bomba-animasyonu) · [EN](https://bluegrays.com/en/projects/bomb-animation-with-4-digit-7-segment-display)
 
 [← Klasikler](../README.md)

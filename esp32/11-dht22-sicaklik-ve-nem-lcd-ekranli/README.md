@@ -25,7 +25,7 @@ DHT22 sensörü ile ortam sıcaklığını ve nem oranını ölçüp 16x2 I2C LC
 
 [`11-dht22-sicaklik-ve-nem-lcd-ekranli.ino`](11-dht22-sicaklik-ve-nem-lcd-ekranli.ino) · Kütüphaneler: LiquidCrystal I2C, DHT sensor library
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp32-dht22-sicaklik-ve-nem-lcd-ekranli-d127) · [Video](https://www.youtube.com/watch?v=umsA6g5RP3s)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp32-dht22-sicaklik-ve-nem-lcd-ekranli-d127) · [Video](https://www.youtube.com/watch?v=umsA6g5RP3s)
 
 ---
 

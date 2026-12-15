@@ -24,7 +24,7 @@ Bu projede MFRC522 tabanlı RC522 RFID modülünü ESP32'ye SPI üzerinden bağl
 
 [`13-rfid-rc522-kart-okuyucu-lcd-ekranli.ino`](13-rfid-rc522-kart-okuyucu-lcd-ekranli.ino) · Kütüphaneler: LiquidCrystal I2C, MFRC522
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp32-rfid-rc522-kart-okuyucu-lcd-ekranli-d133) · [Video](https://www.youtube.com/watch?v=qyi0P74YUVk)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp32-rfid-rc522-kart-okuyucu-lcd-ekranli-d133) · [Video](https://www.youtube.com/watch?v=qyi0P74YUVk)
 
 ---
 

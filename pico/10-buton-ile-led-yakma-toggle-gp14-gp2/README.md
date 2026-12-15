@@ -25,7 +25,7 @@ Buton ile LED: bir üst seviye! Basit buton projesinin aksine burada butonu bas�
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/raspberry-pi-pico-buton-ile-led-yakma-toggle-gp14-gp2-d8171) · [Video](https://www.youtube.com/watch?v=610BRV9wYa8)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/raspberry-pi-pico-buton-ile-led-yakma-toggle-gp14-gp2-d8171) · [Video](https://www.youtube.com/watch?v=610BRV9wYa8)
 
 ---
 

@@ -20,7 +20,7 @@ Deneyap Kart'ın üstündeki BUT butonuna her bastığında sayı bir artar ve R
 
 [`03-basis-sayaci.ino`](03-basis-sayaci.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/deneyap-kart-ile-basis-sayaci-d8851)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/deneyap-kart-ile-basis-sayaci-d8851)
 
 ---
 

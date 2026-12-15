@@ -25,7 +25,7 @@ Altı LED sırayla yanıp söner ve ışık sanki bir uçtan öbür uca koşar. 
 
 [`07-hiz-ayarli-yuruyen-led.ino`](07-hiz-ayarli-yuruyen-led.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/hiz-ayarli-yuruyen-led) · [Video](https://www.youtube.com/watch?v=rir_IZ7IEDc)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/hiz-ayarli-yuruyen-led) · [Video](https://www.youtube.com/watch?v=rir_IZ7IEDc)
 
 ---
 

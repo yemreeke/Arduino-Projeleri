@@ -7,6 +7,6 @@
 
 Kod · Code: [`020-220v-ampulu-buton-on-off-ile-yakma.ino`](020-220v-ampulu-buton-on-off-ile-yakma.ino)
 
-Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projects/220v-ampulu-butonon-off-ile-yakma) · [EN](https://bluegrays.com/en/projects/lighting-220v-bulb-with-button-on-off)
+Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projeler/220v-ampulu-butonon-off-ile-yakma) · [EN](https://bluegrays.com/en/projects/lighting-220v-bulb-with-button-on-off)
 
 [← Klasikler](../README.md)

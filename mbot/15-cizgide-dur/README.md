@@ -20,7 +20,7 @@ Butona basınca mBot düz ileri gider ve altındaki çizgi sensörü siyah bir �
 
 [`15-cizgide-dur.ino`](15-cizgide-dur.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/mbot-cizgide-dur-d8577) · [Video](https://www.youtube.com/watch?v=rWYEDMlqKT8)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-cizgide-dur-d8577) · [Video](https://www.youtube.com/watch?v=rWYEDMlqKT8)
 
 ---
 

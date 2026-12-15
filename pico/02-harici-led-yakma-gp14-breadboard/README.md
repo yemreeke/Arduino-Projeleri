@@ -24,7 +24,7 @@ Pico'nun dahili LED'inden sonraki adım: breadboard'a harici bir LED bağlayıp 
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/raspberry-pi-pico-harici-led-yakma-gp14-breadboard) · [Video](https://www.youtube.com/watch?v=dr_zdtg20dw)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/raspberry-pi-pico-harici-led-yakma-gp14-breadboard) · [Video](https://www.youtube.com/watch?v=dr_zdtg20dw)
 
 ---
 

@@ -23,7 +23,7 @@ Bu projede ESP32'yi Station (STA) modunda evdeki Wi-Fi ağına güvenli ve hata 
 
 [`14-wi-fi-sta-baglantisi-lcd-ekranli.ino`](14-wi-fi-sta-baglantisi-lcd-ekranli.ino) · Kütüphaneler: LiquidCrystal I2C
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp32-wi-fi-sta-baglantisi-lcd-ekranli-d137) · [Video](https://www.youtube.com/watch?v=VIr987W8-p4)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp32-wi-fi-sta-baglantisi-lcd-ekranli-d137) · [Video](https://www.youtube.com/watch?v=VIr987W8-p4)
 
 ---
 

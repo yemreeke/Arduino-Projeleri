@@ -20,7 +20,7 @@ Deneyap Kart'ın üstündeki tek RGB LED'i trafik lambasına çevir. LED 6 saniy
 
 [`12-trafik-lambasi.ino`](12-trafik-lambasi.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/deneyap-kart-ile-trafik-lambasi-d8860)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/deneyap-kart-ile-trafik-lambasi-d8860)
 
 ---
 

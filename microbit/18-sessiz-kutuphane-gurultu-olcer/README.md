@@ -20,7 +20,7 @@ Mikrofon ortamdaki sesi ölçer (**sound_level**), ekran son beş ölçümü sü
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/microbit-sessiz-kutuphane-gurultu-olcer-d8586) · [Video](https://www.youtube.com/watch?v=P1TJuikDYmY)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/microbit-sessiz-kutuphane-gurultu-olcer-d8586) · [Video](https://www.youtube.com/watch?v=P1TJuikDYmY)
 
 ---
 

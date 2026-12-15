@@ -24,7 +24,7 @@
 
 [`06-yuruyen-led.ino`](06-yuruyen-led.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp32-yuruyen-led-d117) · [Video](https://www.youtube.com/watch?v=gPIYjAv--1A)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp32-yuruyen-led-d117) · [Video](https://www.youtube.com/watch?v=gPIYjAv--1A)
 
 ---
 

@@ -20,7 +20,7 @@ mBot bir arabanın park sensörü gibi çalışır: önündeki cisim yaklaştık
 
 [`14-park-sensoru.ino`](14-park-sensoru.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/mbot-park-sensoru-d8576) · [Video](https://www.youtube.com/watch?v=LB7ojThqVbM)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-park-sensoru-d8576) · [Video](https://www.youtube.com/watch?v=LB7ojThqVbM)
 
 ---
 

@@ -20,7 +20,7 @@ Kartı logo yukarıda dik tut: on kum tanesi birer birer aşağı akar ve 30 san
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/microbit-kum-saati-cevir-kumlar-aksin-d8599) · [Video](https://www.youtube.com/watch?v=yKQ3ImQzE4o)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/microbit-kum-saati-cevir-kumlar-aksin-d8599) · [Video](https://www.youtube.com/watch?v=yKQ3ImQzE4o)
 
 ---
 

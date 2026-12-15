@@ -22,7 +22,7 @@ Merdivenin altından yaktığın lambayı üstünden söndürebilmenin sırrı: 
 
 <img src="devre.webp" alt="Devre şeması" width="800">
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/vaviyen-anahtar-baglantisi-iki-yerden-led-d8426)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/vaviyen-anahtar-baglantisi-iki-yerden-led-d8426)
 
 ---
 

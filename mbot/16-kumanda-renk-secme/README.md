@@ -20,7 +20,7 @@ mBot'un kızılötesi kumandasındaki sayı tuşları karttaki iki LED'in rengin
 
 [`16-kumanda-renk-secme.ino`](16-kumanda-renk-secme.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/mbot-kumanda-renk-secme-d8578) · [Video](https://www.youtube.com/watch?v=TJMTfTIQdjs)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-kumanda-renk-secme-d8578) · [Video](https://www.youtube.com/watch?v=TJMTfTIQdjs)
 
 ---
 

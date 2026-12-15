@@ -21,7 +21,7 @@
 
 <img src="devre.webp" alt="Devre şeması" width="800">
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/seri-ve-paralel-led-baglantisi-devresi-d8420)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/seri-ve-paralel-led-baglantisi-devresi-d8420)
 
 ---
 

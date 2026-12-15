@@ -23,7 +23,7 @@ Telefonunu 8 tuşlu bir piyanoya çevir: tuşa basınca **ESP32**'deki **pasif b
 
 [`25-bluetooth-telefon-piyanosu.ino`](25-bluetooth-telefon-piyanosu.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp32-bluetooth-telefon-piyanosu-d8390) · [Video](https://www.youtube.com/watch?v=8AWtgWXB1lw)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp32-bluetooth-telefon-piyanosu-d8390) · [Video](https://www.youtube.com/watch?v=8AWtgWXB1lw)
 
 ---
 

@@ -23,7 +23,7 @@ Elektroniğe başlayan herkesin kurduğu klasik **flip flop devresi**: iki **BC5
 
 <img src="devre.webp" alt="Devre şeması" width="800">
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/transistorlu-flip-flop-iki-ledli-flasor-devresi-d8401)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/transistorlu-flip-flop-iki-ledli-flasor-devresi-d8401)
 
 ---
 

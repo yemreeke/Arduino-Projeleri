@@ -20,7 +20,7 @@ mBot ışığı arar: olduğu yerde sekiz adımda tam tur döner, her adımda ı
 
 [`23-isiga-giden-robot.ino`](23-isiga-giden-robot.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/mbot-isiga-giden-robot-d8605) · [Video](https://www.youtube.com/watch?v=B5sQrO6SEcM)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-isiga-giden-robot-d8605) · [Video](https://www.youtube.com/watch?v=B5sQrO6SEcM)
 
 ---
 

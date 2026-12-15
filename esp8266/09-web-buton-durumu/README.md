@@ -23,7 +23,7 @@ Breadboard'daki butona bas, telefonundaki web sayfası **BASILDI** yazsın ve ba
 
 [`09-web-buton-durumu.ino`](09-web-buton-durumu.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp8266-web-buton-durumu-d8564) · [Video](https://www.youtube.com/watch?v=gOp_lM67Pfk)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp8266-web-buton-durumu-d8564) · [Video](https://www.youtube.com/watch?v=gOp_lM67Pfk)
 
 ---
 

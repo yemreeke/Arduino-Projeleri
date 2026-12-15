@@ -22,7 +22,7 @@ Oda kararınca kendiliğinden yanan bir gece lambası yap. LDR ışık sensörü
 
 [`21-akilli-gece-lambasi.ino`](21-akilli-gece-lambasi.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/deneyap-kart-ile-akilli-gece-lambasi-d8869)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/deneyap-kart-ile-akilli-gece-lambasi-d8869)
 
 ---
 

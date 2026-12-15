@@ -20,7 +20,7 @@ Kartı çevir: LED ekrandaki ok hep kuzeyi gösterir. Yönü kartın içindeki p
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/microbit-dijital-pusula-kuzeyi-gosteren-ok-d8569) · [Video](https://www.youtube.com/watch?v=9YKNuErZK5g)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/microbit-dijital-pusula-kuzeyi-gosteren-ok-d8569) · [Video](https://www.youtube.com/watch?v=9YKNuErZK5g)
 
 ---
 

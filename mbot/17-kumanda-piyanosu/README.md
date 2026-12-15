@@ -20,7 +20,7 @@ mBot'un kızılötesi kumandası küçük bir piyanoya dönüşür: 1'den 8'e ka
 
 [`17-kumanda-piyanosu.ino`](17-kumanda-piyanosu.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/mbot-kumanda-piyanosu-d8579) · [Video](https://www.youtube.com/watch?v=OtuMrpL-NRM)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-kumanda-piyanosu-d8579) · [Video](https://www.youtube.com/watch?v=OtuMrpL-NRM)
 
 ---
 

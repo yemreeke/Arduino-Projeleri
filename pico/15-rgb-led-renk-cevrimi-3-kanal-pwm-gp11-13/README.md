@@ -24,7 +24,7 @@ Tek LED, milyonlarca renk! RGB LED'in içinde aslında 3 ayrı LED var: kırmız
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/raspberry-pi-pico-rgb-led-renk-cevrimi-3-kanal-pwm-gp11-13-d8176) · [Video](https://www.youtube.com/watch?v=qt3ExCOB11M)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/raspberry-pi-pico-rgb-led-renk-cevrimi-3-kanal-pwm-gp11-13-d8176) · [Video](https://www.youtube.com/watch?v=qt3ExCOB11M)
 
 ---
 

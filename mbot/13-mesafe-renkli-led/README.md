@@ -20,7 +20,7 @@ mBot'un önüne bir cisim yaklaştıkça karttaki iki LED renk değiştirir: uza
 
 [`13-mesafe-renkli-led.ino`](13-mesafe-renkli-led.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/mbot-mesafe-renkli-led-d8575) · [Video](https://www.youtube.com/watch?v=Ha3cepzl4Yo)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-mesafe-renkli-led-d8575) · [Video](https://www.youtube.com/watch?v=Ha3cepzl4Yo)
 
 ---
 

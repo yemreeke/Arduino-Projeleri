@@ -23,7 +23,7 @@ Sensörün önünden geç, telefondaki sayfa **kırmızıya** dönsün; kaçınc
 
 [`19-web-hareket-gostergesi-pir.ino`](19-web-hareket-gostergesi-pir.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp8266-web-hareket-gostergesi-pir-d8597) · [Video](https://www.youtube.com/watch?v=mx20VRIVX78)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp8266-web-hareket-gostergesi-pir-d8597) · [Video](https://www.youtube.com/watch?v=mx20VRIVX78)
 
 ---
 

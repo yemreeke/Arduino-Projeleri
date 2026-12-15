@@ -21,7 +21,7 @@ Elektroniğe buradan başlanır: bir **9 V pil**, bir **direnç** ve bir **LED**
 
 <img src="devre.webp" alt="Devre şeması" width="800">
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/led-ve-direnc-ile-ilk-devre-led-yakma-d8418)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/led-ve-direnc-ile-ilk-devre-led-yakma-d8418)
 
 ---
 

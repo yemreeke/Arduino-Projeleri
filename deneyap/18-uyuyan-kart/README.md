@@ -20,7 +20,7 @@ Deneyap Kart'ı uyut, butona basınca uyansın. Kart uyanınca kaç kez uyandı�
 
 [`18-uyuyan-kart.ino`](18-uyuyan-kart.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/deneyap-kart-ile-uyuyan-kart-d8866)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/deneyap-kart-ile-uyuyan-kart-d8866)
 
 ---
 

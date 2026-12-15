@@ -26,7 +26,7 @@ Bir butona bir kez basınca ışık yanar, bir daha basınca söner; tıpkı oda
 
 [`10-buton-ile-led-yakma-on-off.ino`](10-buton-ile-led-yakma-on-off.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/buton-ile-led-yakma-on-off) · [Video](https://www.youtube.com/watch?v=_ql_ZFLyddo)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/buton-ile-led-yakma-on-off) · [Video](https://www.youtube.com/watch?v=_ql_ZFLyddo)
 
 ---
 

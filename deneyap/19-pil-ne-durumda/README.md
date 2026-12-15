@@ -21,7 +21,7 @@ Deneyap Kart 1A v2'ye bir Li-Po pil tak, kart pilin ne kadar dolu olduğunu söy
 
 [`19-pil-ne-durumda.ino`](19-pil-ne-durumda.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/deneyap-kart-ile-pil-ne-durumda-d8867)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/deneyap-kart-ile-pil-ne-durumda-d8867)
 
 ---
 

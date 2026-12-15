@@ -22,7 +22,7 @@ Dört meyveyi bir piyanoya çevir. Her meyveyi bir jumper kabloyla Deneyap Kart'
 
 [`20-meyve-piyanosu.ino`](20-meyve-piyanosu.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/deneyap-kart-ile-meyve-piyanosu-d8868)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/deneyap-kart-ile-meyve-piyanosu-d8868)
 
 ---
 

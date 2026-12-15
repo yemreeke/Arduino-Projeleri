@@ -4,6 +4,6 @@
 
 Kod · Code: [`040-rgb-led-ile-yumusak-renk-gecisi.ino`](040-rgb-led-ile-yumusak-renk-gecisi.ino)
 
-Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projects/rgb-led-ile-yumusak-renk-gecisi) · [EN](https://bluegrays.com/en/projects/smooth-color-transition-with-rgb-led)
+Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projeler/rgb-led-ile-yumusak-renk-gecisi) · [EN](https://bluegrays.com/en/projects/smooth-color-transition-with-rgb-led)
 
 [← Klasikler](../README.md)

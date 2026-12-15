@@ -24,7 +24,7 @@ Telefonunun tarayıcısındaki kaydırıcıyı oynat, LED'in parlaklığı parma
 
 [`06-kaydiricili-led-parlakligi.ino`](06-kaydiricili-led-parlakligi.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp8266-kaydiricili-led-parlakligi-d8554) · [Video](https://www.youtube.com/watch?v=XxVXQie-mPU)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp8266-kaydiricili-led-parlakligi-d8554) · [Video](https://www.youtube.com/watch?v=XxVXQie-mPU)
 
 ---
 

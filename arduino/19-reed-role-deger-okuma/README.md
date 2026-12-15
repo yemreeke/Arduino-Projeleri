@@ -24,7 +24,7 @@ Kapı ve pencere alarmlarındaki mıknatıslı anahtarı hiç merak ettin mi? Re
 
 [`19-reed-role-deger-okuma.ino`](19-reed-role-deger-okuma.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/reed-role-deger-okuma) · [Video](https://www.youtube.com/watch?v=KGbCpz1a9sM)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/reed-role-deger-okuma) · [Video](https://www.youtube.com/watch?v=KGbCpz1a9sM)
 
 ---
 

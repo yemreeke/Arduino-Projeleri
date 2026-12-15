@@ -20,7 +20,7 @@ A butonuna bas: kart üstü hoparlörden iki notalı kapı zili çalar. B butonu
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/microbit-cep-kapi-zili-ding-dong-d8562) · [Video](https://www.youtube.com/watch?v=cRBcGU85oU8)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/microbit-cep-kapi-zili-ding-dong-d8562) · [Video](https://www.youtube.com/watch?v=cRBcGU85oU8)
 
 ---
 

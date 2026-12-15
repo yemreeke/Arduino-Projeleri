@@ -25,7 +25,7 @@ Lambanı nerede olursan ol telefondan aç, kapat. Bu proje uygulamadaki Röle il
 
 [`17-iot-lamba-anahtari-role.ino`](17-iot-lamba-anahtari-role.ino) · Kütüphaneler: BlueGraysIoT
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp32-iot-lamba-anahtari-role-d8367) · [Video](https://www.youtube.com/watch?v=kqzQ2enm5wk)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp32-iot-lamba-anahtari-role-d8367) · [Video](https://www.youtube.com/watch?v=kqzQ2enm5wk)
 
 ---
 

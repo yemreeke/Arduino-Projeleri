@@ -23,7 +23,7 @@ Odanın sıcaklığını ve nemini evdeki her telefondan gör. NodeMCU V3 Wi-Fi'
 
 [`18-dht11-web-termometresi.ino`](18-dht11-web-termometresi.ino) · Kütüphaneler: DHT sensor library
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp8266-dht11-web-termometresi-d8596) · [Video](https://www.youtube.com/watch?v=ue4005FSf6w)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp8266-dht11-web-termometresi-d8596) · [Video](https://www.youtube.com/watch?v=ue4005FSf6w)
 
 ---
 

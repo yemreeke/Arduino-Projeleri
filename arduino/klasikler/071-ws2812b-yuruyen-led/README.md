@@ -6,6 +6,6 @@ Kod · Code: [`071-ws2812b-yuruyen-led.ino`](071-ws2812b-yuruyen-led.ino)
 
 Kütüphaneler · Libraries: FastLED
 
-Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projects/ws2812b-yuruyen-led) · [EN](https://bluegrays.com/en/projects/ws2812b-led-chaser)
+Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projeler/ws2812b-yuruyen-led) · [EN](https://bluegrays.com/en/projects/ws2812b-led-chaser)
 
 [← Klasikler](../README.md)

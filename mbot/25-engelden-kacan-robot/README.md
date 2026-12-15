@@ -20,7 +20,7 @@ mBot odada kendi başına gezer: ileri giderken ultrasonik sensörle önünü ö
 
 [`25-engelden-kacan-robot.ino`](25-engelden-kacan-robot.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/mbot-engelden-kacan-robot-d8610) · [Video](https://www.youtube.com/watch?v=0r9oy4dHTGg)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-engelden-kacan-robot-d8610) · [Video](https://www.youtube.com/watch?v=0r9oy4dHTGg)
 
 ---
 

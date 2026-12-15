@@ -20,7 +20,7 @@ Kartı salla: ekran 3, 2, 1 sayar, sonra rastgele taş, kağıt ya da makas gös
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/microbit-tas-kagit-makas-salla-ve-oyna-d8571) · [Video](https://www.youtube.com/watch?v=wifkFFlZvNU)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/microbit-tas-kagit-makas-salla-ve-oyna-d8571) · [Video](https://www.youtube.com/watch?v=wifkFFlZvNU)
 
 ---
 

@@ -6,6 +6,6 @@ Kod · Code: [`075-ws2812b-animasyon-1.ino`](075-ws2812b-animasyon-1.ino)
 
 Kütüphaneler · Libraries: FastLED
 
-Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projects/ws2812b-animasyon-1) · [EN](https://bluegrays.com/en/projects/ws2812b-animation-1)
+Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projeler/ws2812b-animasyon-1) · [EN](https://bluegrays.com/en/projects/ws2812b-animation-1)
 
 [← Klasikler](../README.md)

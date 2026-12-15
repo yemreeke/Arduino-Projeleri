@@ -20,7 +20,7 @@ Deneyap Kart'ın üstündeki RGB LED bayrağımızın renkleriyle, kırmızı ve
 
 [`15-bayram-isik-gosterisi.ino`](15-bayram-isik-gosterisi.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/deneyap-kart-ile-bayram-isik-gosterisi-d8863)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/deneyap-kart-ile-bayram-isik-gosterisi-d8863)
 
 ---
 

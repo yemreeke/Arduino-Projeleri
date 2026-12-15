@@ -26,7 +26,7 @@
 
 [`21-bluetooth-araba-l298n.ino`](21-bluetooth-araba-l298n.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp32-bluetooth-araba-l298n-d8383) · [Video](https://www.youtube.com/watch?v=HK5xsQZCPzs)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp32-bluetooth-araba-l298n-d8383) · [Video](https://www.youtube.com/watch?v=HK5xsQZCPzs)
 
 ---
 

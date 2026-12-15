@@ -20,7 +20,7 @@ NodeMCU V3 evdeki Wi-Fi'ye bağlanır, saati internetteki bir **NTP** sunucusund
 
 [`12-ntp-internet-saati.ino`](12-ntp-internet-saati.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp8266-ntp-internet-saati-d8590) · [Video](https://www.youtube.com/watch?v=VYZkvkSMcHo)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp8266-ntp-internet-saati-d8590) · [Video](https://www.youtube.com/watch?v=VYZkvkSMcHo)
 
 ---
 

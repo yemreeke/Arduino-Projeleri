@@ -6,6 +6,6 @@ Kod · Code: [`066-python-yazilimci-klavyesi.ino`](066-python-yazilimci-klavyesi
 
 Kütüphaneler · Libraries: Keyboard, Keypad
 
-Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projects/python-yazilimci-klavyesi) · [EN](https://bluegrays.com/en/projects/python-developer-keyboard)
+Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projeler/python-yazilimci-klavyesi) · [EN](https://bluegrays.com/en/projects/python-developer-keyboard)
 
 [← Klasikler](../README.md)

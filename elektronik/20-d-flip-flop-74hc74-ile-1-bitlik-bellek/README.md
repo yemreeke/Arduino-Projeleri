@@ -24,7 +24,7 @@ Bilgisayar belleğinin en küçük parçasını kendin kur. **74HC74** içindeki
 
 <img src="devre.webp" alt="Devre şeması" width="800">
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/d-flip-flop-74hc74-ile-1-bitlik-bellek-d8409)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/d-flip-flop-74hc74-ile-1-bitlik-bellek-d8409)
 
 ---
 

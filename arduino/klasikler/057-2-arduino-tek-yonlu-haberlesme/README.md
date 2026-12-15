@@ -4,6 +4,6 @@
 
 Kod · Code: [`verici/verici.ino`](verici/verici.ino), [`alici/alici.ino`](alici/alici.ino)
 
-Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projects/2-arduino-tek-yonlu-haberlesme) · [EN](https://bluegrays.com/en/projects/one-way-communication-between-2-arduinos)
+Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projeler/2-arduino-tek-yonlu-haberlesme) · [EN](https://bluegrays.com/en/projects/one-way-communication-between-2-arduinos)
 
 [← Klasikler](../README.md)

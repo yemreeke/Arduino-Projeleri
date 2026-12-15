@@ -23,7 +23,7 @@ Kapıdan ya da koridordan kaç kez geçildiğini say, hareket olduğu anı telef
 
 [`25-pico-w-iot-hareket-sayaci-pir.ino`](25-pico-w-iot-hareket-sayaci-pir.ino) · Kütüphaneler: BlueGraysIoT
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/pico-w-iot-hareket-sayaci-pir-d8365) · [Video](https://www.youtube.com/watch?v=7JD7BGtmwkE)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/pico-w-iot-hareket-sayaci-pir-d8365) · [Video](https://www.youtube.com/watch?v=7JD7BGtmwkE)
 
 ---
 

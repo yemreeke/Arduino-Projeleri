@@ -23,7 +23,7 @@ Tek bir **74HC00** entegresiyle NAND, AND ve NOT kapılarını aynı anda kur. *
 
 <img src="devre.webp" alt="Devre şeması" width="800">
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/nand-ile-butun-kapilar-tek-entegre-uc-islem-d8407)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/nand-ile-butun-kapilar-tek-entegre-uc-islem-d8407)
 
 ---
 

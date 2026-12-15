@@ -23,7 +23,7 @@ Yağmur sensörüne su damlasın, telefondaki sayfa **YAĞMUR VAR** desin. NodeM
 
 [`17-web-yagmur-uyarisi.ino`](17-web-yagmur-uyarisi.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp8266-web-yagmur-uyarisi-d8595) · [Video](https://www.youtube.com/watch?v=L8y1IyjRmtM)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp8266-web-yagmur-uyarisi-d8595) · [Video](https://www.youtube.com/watch?v=L8y1IyjRmtM)
 
 ---
 

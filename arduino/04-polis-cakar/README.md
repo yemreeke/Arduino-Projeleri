@@ -24,7 +24,7 @@ Polis arabasının çakarı gibi: kırmızı LED üç kez hızlıca yanıp söne
 
 [`04-polis-cakar.ino`](04-polis-cakar.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/polis-cakar) · [Video](https://www.youtube.com/watch?v=L7MVa4-z_sQ)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/polis-cakar) · [Video](https://www.youtube.com/watch?v=L7MVa4-z_sQ)
 
 ---
 

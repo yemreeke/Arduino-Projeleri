@@ -20,7 +20,7 @@ mBot'un kartındaki butona basınca robot üç farklı hızla ileri gidip geri g
 
 [`09-hiz-ayari-yavas-orta-hizli.ino`](09-hiz-ayari-yavas-orta-hizli.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/mbot-hiz-ayari-yavas-orta-hizli-d8552) · [Video](https://www.youtube.com/watch?v=Zigj7H69O_0)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-hiz-ayari-yavas-orta-hizli-d8552) · [Video](https://www.youtube.com/watch?v=Zigj7H69O_0)
 
 ---
 

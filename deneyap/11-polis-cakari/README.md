@@ -20,7 +20,7 @@ Deneyap Kart ile bir polis çakarı yap. Kartın üstündeki RGB LED iki kez kı
 
 [`11-polis-cakari.ino`](11-polis-cakari.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/deneyap-kart-ile-polis-cakari-d8859)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/deneyap-kart-ile-polis-cakari-d8859)
 
 ---
 

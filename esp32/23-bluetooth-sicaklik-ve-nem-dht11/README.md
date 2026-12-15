@@ -23,7 +23,7 @@
 
 [`23-bluetooth-sicaklik-ve-nem-dht11.ino`](23-bluetooth-sicaklik-ve-nem-dht11.ino) · Kütüphaneler: DHT sensor library
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp32-bluetooth-sicaklik-ve-nem-dht11-d8385) · [Video](https://www.youtube.com/watch?v=oxBt4XPTn8E)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp32-bluetooth-sicaklik-ve-nem-dht11-d8385) · [Video](https://www.youtube.com/watch?v=oxBt4XPTn8E)
 
 ---
 

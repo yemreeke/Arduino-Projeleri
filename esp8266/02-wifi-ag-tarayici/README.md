@@ -20,7 +20,7 @@ NodeMCU'yu bir Wi-Fi tarayıcısına çevir. Kart çevredeki ağları bulur, sin
 
 [`02-wifi-ag-tarayici.ino`](02-wifi-ag-tarayici.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp8266-wifi-ag-tarayici-d8539) · [Video](https://www.youtube.com/watch?v=HUznhklhafk)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp8266-wifi-ag-tarayici-d8539) · [Video](https://www.youtube.com/watch?v=HUznhklhafk)
 
 ---
 

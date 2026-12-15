@@ -24,7 +24,7 @@ Elektroniğin ilk merhabası: tek bir LED'i yakıp söndürmek. Arduino LED'i bi
 
 [`01-led-yakma.ino`](01-led-yakma.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/led-yakma) · [Video](https://www.youtube.com/watch?v=9GNuZ5Bfrp4)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/led-yakma) · [Video](https://www.youtube.com/watch?v=9GNuZ5Bfrp4)
 
 ---
 

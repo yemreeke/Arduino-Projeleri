@@ -24,7 +24,7 @@ Karaşimşek ışığı adıyla bilinen efekt: ışık altı LED'in üzerinde bi
 
 [`06-karasimsek-led.ino`](06-karasimsek-led.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/karasimsek-led) · [Video](https://www.youtube.com/watch?v=x6ayhIcAbOI)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/karasimsek-led) · [Video](https://www.youtube.com/watch?v=x6ayhIcAbOI)
 
 ---
 

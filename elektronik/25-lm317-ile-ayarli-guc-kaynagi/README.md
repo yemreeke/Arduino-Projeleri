@@ -26,7 +26,7 @@ Potu çevirdikçe çıkış gerilimi **1,25 V** ile yaklaşık **6,5 V** arasın
 
 <img src="devre.webp" alt="Devre şeması" width="800">
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/lm317-ile-ayarli-guc-kaynagi-d8466)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/lm317-ile-ayarli-guc-kaynagi-d8466)
 
 ---
 

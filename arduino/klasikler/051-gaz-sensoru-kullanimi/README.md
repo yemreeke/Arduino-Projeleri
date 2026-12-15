@@ -4,6 +4,6 @@
 
 Kod · Code: [`051-gaz-sensoru-kullanimi.ino`](051-gaz-sensoru-kullanimi.ino)
 
-Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projects/gaz-sensoru-kullanimi) · [EN](https://bluegrays.com/en/projects/using-a-gas-sensor)
+Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projeler/gaz-sensoru-kullanimi) · [EN](https://bluegrays.com/en/projects/using-a-gas-sensor)
 
 [← Klasikler](../README.md)

@@ -6,6 +6,6 @@ Kod · Code: [`032-i2c-ile-lcd-ekran-kullanimi.ino`](032-i2c-ile-lcd-ekran-kulla
 
 Kütüphaneler · Libraries: LiquidCrystal I2C
 
-Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projects/i2c-ile-lcd-ekran-kullanimi) · [EN](https://bluegrays.com/en/projects/using-lcd-screen-with-i2c)
+Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projeler/i2c-ile-lcd-ekran-kullanimi) · [EN](https://bluegrays.com/en/projects/using-lcd-screen-with-i2c)
 
 [← Klasikler](../README.md)

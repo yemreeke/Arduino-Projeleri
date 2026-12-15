@@ -26,7 +26,7 @@ Lambanı telefondan aç, odanın sıcaklığını ve nemini nerede olursan ol ca
 
 [`16-iot-oda-istasyonu-role-dht22.ino`](16-iot-oda-istasyonu-role-dht22.ino) · Kütüphaneler: BlueGraysIoT, DHT sensor library
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp32-iot-oda-istasyonu-role-dht22-d8363) · [Video](https://www.youtube.com/watch?v=QEuIvFb07ig)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp32-iot-oda-istasyonu-role-dht22-d8363) · [Video](https://www.youtube.com/watch?v=QEuIvFb07ig)
 
 ---
 

@@ -27,7 +27,7 @@ Bu projede MQ-2 gaz sensörü modülü ile yanıcı gaz (LPG, metan, propan) ve 
 
 [`12-mq2-gaz-duman-dedektoru-alarmi.ino`](12-mq2-gaz-duman-dedektoru-alarmi.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp32-mq2-gaz-duman-dedektoru-alarmi-d132) · [Video](https://www.youtube.com/watch?v=MSVKmDY1f6I)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp32-mq2-gaz-duman-dedektoru-alarmi-d132) · [Video](https://www.youtube.com/watch?v=MSVKmDY1f6I)
 
 ---
 

@@ -20,7 +20,7 @@ Butona basınca mBot polis arabasına dönüşür: düz ileri giderken iki tonlu
 
 [`18-polis-arabasi.ino`](18-polis-arabasi.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/mbot-polis-arabasi-d8580) · [Video](https://www.youtube.com/watch?v=h9HVEPQQOZ0)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-polis-arabasi-d8580) · [Video](https://www.youtube.com/watch?v=h9HVEPQQOZ0)
 
 ---
 

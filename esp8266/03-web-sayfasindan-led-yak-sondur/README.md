@@ -24,7 +24,7 @@ Telefonunun tarayıcısından bir LED'i yakıp söndür. NodeMCU V3 evdeki Wi-Fi
 
 [`03-web-sayfasindan-led-yak-sondur.ino`](03-web-sayfasindan-led-yak-sondur.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp8266-web-sayfasindan-led-yak-sondur-d8540) · [Video](https://www.youtube.com/watch?v=SZilMalVtJ8)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp8266-web-sayfasindan-led-yak-sondur-d8540) · [Video](https://www.youtube.com/watch?v=SZilMalVtJ8)
 
 ---
 

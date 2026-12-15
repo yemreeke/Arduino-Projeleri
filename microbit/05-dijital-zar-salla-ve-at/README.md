@@ -20,7 +20,7 @@ Kartı salla: zar bir süre yuvarlanır, sonra 1 ile 6 arasında rastgele bir y�
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/microbit-dijital-zar-salla-ve-at-d8561) · [Video](https://www.youtube.com/watch?v=7SUzrJNL6OY)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/microbit-dijital-zar-salla-ve-at-d8561) · [Video](https://www.youtube.com/watch?v=7SUzrJNL6OY)
 
 ---
 

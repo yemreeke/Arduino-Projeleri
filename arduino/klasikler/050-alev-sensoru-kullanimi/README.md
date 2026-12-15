@@ -4,6 +4,6 @@
 
 Kod · Code: [`050-alev-sensoru-kullanimi.ino`](050-alev-sensoru-kullanimi.ino)
 
-Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projects/alev-sensoru-kullanimi) · [EN](https://bluegrays.com/en/projects/using-a-flame-sensor)
+Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projeler/alev-sensoru-kullanimi) · [EN](https://bluegrays.com/en/projects/using-a-flame-sensor)
 
 [← Klasikler](../README.md)

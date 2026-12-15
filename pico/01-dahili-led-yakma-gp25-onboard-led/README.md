@@ -20,7 +20,7 @@ Raspberry Pi Pico serisinin açılış projesi! Pico'nun üzerindeki yeşil dahi
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/raspberry-pi-pico-dahili-led-yakma-gp25-onboard-led-d8162) · [Video](https://www.youtube.com/watch?v=-MOz-Ulchq4)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/raspberry-pi-pico-dahili-led-yakma-gp25-onboard-led-d8162) · [Video](https://www.youtube.com/watch?v=-MOz-Ulchq4)
 
 ---
 

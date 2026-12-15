@@ -24,7 +24,7 @@ Pico ile klasik "Karaşimşek" (Knight Rider) LED efekti! 6 LED önce soldan sa�
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/raspberry-pi-pico-karasimsek-knight-rider-6-led-git-gel-gp9-gp14-d8169) · [Video](https://www.youtube.com/watch?v=EGBA2uu5xLY)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/raspberry-pi-pico-karasimsek-knight-rider-6-led-git-gel-gp9-gp14-d8169) · [Video](https://www.youtube.com/watch?v=EGBA2uu5xLY)
 
 ---
 

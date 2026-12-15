@@ -20,7 +20,7 @@ Kar taneleri ekranın dibinde birikmiş durur. Kartı salla (**shake**): taneler
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/microbit-kar-kuresi-salla-kar-yagsin-d8607) · [Video](https://www.youtube.com/watch?v=dG41frfArNM)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/microbit-kar-kuresi-salla-kar-yagsin-d8607) · [Video](https://www.youtube.com/watch?v=dG41frfArNM)
 
 ---
 

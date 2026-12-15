@@ -23,7 +23,7 @@ Web sayfasındaki tek düğmeye dokun, röle **tık** diye çeksin; bir daha dok
 
 [`11-web-role-anahtari.ino`](11-web-role-anahtari.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp8266-web-role-anahtari-d8589) · [Video](https://www.youtube.com/watch?v=sGnUyJ4_sPY)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp8266-web-role-anahtari-d8589) · [Video](https://www.youtube.com/watch?v=sGnUyJ4_sPY)
 
 ---
 

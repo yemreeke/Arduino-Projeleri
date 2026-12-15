@@ -24,7 +24,7 @@ LED artık sadece yanıp sönmüyor, nefes alıyor! Raspberry Pi Pico'nun PWM (P
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/raspberry-pi-pico-pwm-ile-led-fade-nefes-efekti-gp14-d8175) · [Video](https://www.youtube.com/watch?v=xwje4_950EI)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/raspberry-pi-pico-pwm-ile-led-fade-nefes-efekti-gp14-d8175) · [Video](https://www.youtube.com/watch?v=xwje4_950EI)
 
 ---
 

@@ -6,6 +6,6 @@ Kod · Code: [`065-arduino-yazilimci-klavyesi.ino`](065-arduino-yazilimci-klavye
 
 Kütüphaneler · Libraries: Keyboard, Keypad
 
-Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projects/arduino-yazilimci-klavyesi) · [EN](https://bluegrays.com/en/projects/arduino-developer-keyboard)
+Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projeler/arduino-yazilimci-klavyesi) · [EN](https://bluegrays.com/en/projects/arduino-developer-keyboard)
 
 [← Klasikler](../README.md)

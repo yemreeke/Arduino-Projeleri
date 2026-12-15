@@ -22,7 +22,7 @@ Akıma tek yönlü yol: **diyot** akımı yalnızca bir yönde geçirir, ters y�
 
 <img src="devre.webp" alt="Devre şeması" width="800">
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/diyot-nedir-tek-yonlu-akim-devresi-d8424)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/diyot-nedir-tek-yonlu-akim-devresi-d8424)
 
 ---
 

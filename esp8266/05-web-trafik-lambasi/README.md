@@ -24,7 +24,7 @@ Telefonunun tarayıcısından üç renkli bir trafik lambasını yönet. NodeMCU
 
 [`05-web-trafik-lambasi.ino`](05-web-trafik-lambasi.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp8266-web-trafik-lambasi-d8544) · [Video](https://www.youtube.com/watch?v=bIQ3SnHA-Uk)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp8266-web-trafik-lambasi-d8544) · [Video](https://www.youtube.com/watch?v=bIQ3SnHA-Uk)
 
 ---
 

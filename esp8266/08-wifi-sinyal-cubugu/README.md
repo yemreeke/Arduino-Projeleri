@@ -24,7 +24,7 @@ Modemin sinyal gücünü beş LED'lik bir çubukta gör; telefondaki Wi-Fi simge
 
 [`08-wifi-sinyal-cubugu.ino`](08-wifi-sinyal-cubugu.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp8266-wifi-sinyal-cubugu-d8558) · [Video](https://www.youtube.com/watch?v=x0B8HvrlF-Y)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp8266-wifi-sinyal-cubugu-d8558) · [Video](https://www.youtube.com/watch?v=x0B8HvrlF-Y)
 
 ---
 

@@ -23,7 +23,7 @@ Balkondaki çamaşırları yağmurdan kurtar. Yağmur sensörü modülünü Dene
 
 [`25-yagmur-habercisi.ino`](25-yagmur-habercisi.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/deneyap-kart-ile-yagmur-habercisi-d8873)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/deneyap-kart-ile-yagmur-habercisi-d8873)
 
 ---
 

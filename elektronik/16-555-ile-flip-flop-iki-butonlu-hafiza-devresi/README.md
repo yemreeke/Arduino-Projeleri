@@ -25,7 +25,7 @@ Bir butona bas LED yansın, parmağını çek, **yanık kalsın**. Diğer butona
 
 <img src="devre.webp" alt="Devre şeması" width="800">
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/555-ile-flip-flop-iki-butonlu-hafiza-devresi-d8405)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/555-ile-flip-flop-iki-butonlu-hafiza-devresi-d8405)
 
 ---
 

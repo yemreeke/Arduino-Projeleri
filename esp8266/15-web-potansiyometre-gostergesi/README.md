@@ -23,7 +23,7 @@ Potansiyometreyi çevir, telefondaki **ibre** aynı anda dönsün. NodeMCU V3 ev
 
 [`15-web-potansiyometre-gostergesi.ino`](15-web-potansiyometre-gostergesi.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp8266-web-potansiyometre-gostergesi-d8593) · [Video](https://www.youtube.com/watch?v=G4enF5yB2pY)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp8266-web-potansiyometre-gostergesi-d8593) · [Video](https://www.youtube.com/watch?v=G4enF5yB2pY)
 
 ---
 

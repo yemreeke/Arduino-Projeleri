@@ -9,6 +9,6 @@ Kod · Code: [`021-220v-ampulu-uzaktan-kumanda-ile-yakma.ino`](021-220v-ampulu-u
 
 Kütüphaneler · Libraries: IRremote
 
-Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projects/220v-ampulu-uzaktan-kumanda-ile-yakma) · [EN](https://bluegrays.com/en/projects/lighting-220v-bulb-with-remote-control)
+Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projeler/220v-ampulu-uzaktan-kumanda-ile-yakma) · [EN](https://bluegrays.com/en/projects/lighting-220v-bulb-with-remote-control)
 
 [← Klasikler](../README.md)

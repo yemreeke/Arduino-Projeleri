@@ -6,6 +6,6 @@ Kod · Code: [`048-4lu-7-segment-display-ile-dijital-saat.ino`](048-4lu-7-segmen
 
 Kütüphaneler · Libraries: SevSeg, [virtuabotixRTC](https://github.com/chrisfryer78/ArduinoRTClibrary)
 
-Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projects/4lu-7-segment-display-ile-dijital-saat) · [EN](https://bluegrays.com/en/projects/digital-clock-with-4-digit-7-segment-display)
+Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projeler/4lu-7-segment-display-ile-dijital-saat) · [EN](https://bluegrays.com/en/projects/digital-clock-with-4-digit-7-segment-display)
 
 [← Klasikler](../README.md)

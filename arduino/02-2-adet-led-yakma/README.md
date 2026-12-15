@@ -24,7 +24,7 @@
 
 [`02-2-adet-led-yakma.ino`](02-2-adet-led-yakma.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/2-adet-led-yakma) · [Video](https://www.youtube.com/watch?v=mb1XpCeNJVE)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/2-adet-led-yakma) · [Video](https://www.youtube.com/watch?v=mb1XpCeNJVE)
 
 ---
 

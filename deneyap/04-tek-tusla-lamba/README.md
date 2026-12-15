@@ -20,7 +20,7 @@ Deneyap Kart'ın üstündeki BUT düğmesine bir bas, LED yansın; bir daha bas,
 
 [`04-tek-tusla-lamba.ino`](04-tek-tusla-lamba.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/deneyap-kart-ile-tek-tusla-lamba-d8852)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/deneyap-kart-ile-tek-tusla-lamba-d8852)
 
 ---
 

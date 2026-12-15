@@ -6,6 +6,6 @@ Kod · Code: [`018-ir-alici-kumanda-ve-buzzer-ile-hazir-melodi.ino`](018-ir-alic
 
 Kütüphaneler · Libraries: IRremote
 
-Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projects/ir-alici-kumanda-ve-buzzer-ile-hazir-melodi-calma) · [EN](https://bluegrays.com/en/projects/playing-melodies-with-an-ir-remote-and-buzzer)
+Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projeler/ir-alici-kumanda-ve-buzzer-ile-hazir-melodi-calma) · [EN](https://bluegrays.com/en/projects/playing-melodies-with-an-ir-remote-and-buzzer)
 
 [← Klasikler](../README.md)

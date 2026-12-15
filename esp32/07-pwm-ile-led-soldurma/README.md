@@ -24,7 +24,7 @@ LED'in parlaklığını yumuşak şekilde 0'dan max'a, max'tan 0'a değiştirme.
 
 [`07-pwm-ile-led-soldurma.ino`](07-pwm-ile-led-soldurma.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp32-pwm-ile-led-soldurma) · [Video](https://www.youtube.com/watch?v=XPBDT7sHd8U)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp32-pwm-ile-led-soldurma) · [Video](https://www.youtube.com/watch?v=XPBDT7sHd8U)
 
 ---
 

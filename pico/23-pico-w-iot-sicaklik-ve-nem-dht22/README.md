@@ -23,7 +23,7 @@ Odanın sıcaklığını ve nemini nerede olursan ol telefondan canlı izle, de�
 
 [`23-pico-w-iot-sicaklik-ve-nem-dht22.ino`](23-pico-w-iot-sicaklik-ve-nem-dht22.ino) · Kütüphaneler: BlueGraysIoT, DHT sensor library
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/pico-w-iot-sicaklik-ve-nem-dht22-d8368) · [Video](https://www.youtube.com/watch?v=T1U1xJ13riA)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/pico-w-iot-sicaklik-ve-nem-dht22-d8368) · [Video](https://www.youtube.com/watch?v=T1U1xJ13riA)
 
 ---
 

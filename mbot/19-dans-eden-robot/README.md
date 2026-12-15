@@ -20,7 +20,7 @@ Butona basınca mBot kısa bir dans yapar: sekiz adımlık figürü iki kez yine
 
 [`19-dans-eden-robot.ino`](19-dans-eden-robot.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/mbot-dans-eden-robot-d8581) · [Video](https://www.youtube.com/watch?v=agJ0qZpIkwU)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-dans-eden-robot-d8581) · [Video](https://www.youtube.com/watch?v=agJ0qZpIkwU)
 
 ---
 

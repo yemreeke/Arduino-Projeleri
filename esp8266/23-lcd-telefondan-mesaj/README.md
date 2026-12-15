@@ -23,7 +23,7 @@ NodeMCU V3 evdeki Wi-Fi'ye bağlanır ve tek kutulu bir web sayfası sunar. Tele
 
 [`23-lcd-telefondan-mesaj.ino`](23-lcd-telefondan-mesaj.ino) · Kütüphaneler: LiquidCrystal I2C
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp8266-lcd-telefondan-mesaj-d8619) · [Video](https://www.youtube.com/watch?v=ZF-l4QcLeQE)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp8266-lcd-telefondan-mesaj-d8619) · [Video](https://www.youtube.com/watch?v=ZF-l4QcLeQE)
 
 ---
 

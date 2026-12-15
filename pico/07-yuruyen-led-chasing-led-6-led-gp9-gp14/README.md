@@ -24,7 +24,7 @@ Pico ile klasik "yürüyen LED" animasyonu, 6 LED versiyonu! 6 LED soldan sağa 
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/raspberry-pi-pico-yuruyen-led-chasing-led-6-led-gp9-gp14-d8167) · [Video](https://www.youtube.com/watch?v=YG6_lFF2hUw)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/raspberry-pi-pico-yuruyen-led-chasing-led-6-led-gp9-gp14-d8167) · [Video](https://www.youtube.com/watch?v=YG6_lFF2hUw)
 
 ---
 

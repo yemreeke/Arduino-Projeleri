@@ -23,7 +23,7 @@ Yarasalar karanlıkta yollarını nasıl buluyorsa HC-SR04 sensörü de öyle ç
 
 [`18-hc-sr04-mesafe-olcme-serial-ekran.ino`](18-hc-sr04-mesafe-olcme-serial-ekran.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/hc-sr04-mesafe-olcme-serial-ekran) · [Video](https://www.youtube.com/watch?v=OZ56KeZkocU)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/hc-sr04-mesafe-olcme-serial-ekran) · [Video](https://www.youtube.com/watch?v=OZ56KeZkocU)
 
 ---
 

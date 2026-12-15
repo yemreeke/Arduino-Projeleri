@@ -24,7 +24,7 @@ Sıra sıra yanıp sönen, koşar gibi ilerleyen ışıklar. Arduino altı LED'i
 
 [`05-yuruyen-led.ino`](05-yuruyen-led.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/yuruyen-led) · [Video](https://www.youtube.com/watch?v=H2ykUJpW7oc)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/yuruyen-led) · [Video](https://www.youtube.com/watch?v=H2ykUJpW7oc)
 
 ---
 

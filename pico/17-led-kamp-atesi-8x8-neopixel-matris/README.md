@@ -26,7 +26,7 @@ Yakmayan, ısıtmayan ama çıtırdayan bir kamp ateşi! Raspberry Pi Pico, 8x8 
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/raspberry-pi-pico-led-kamp-atesi-8x8-neopixel-matris-potansiyometre-buzzer-d8184) · [Video](https://www.youtube.com/watch?v=3S8HpBvK1Wc)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/raspberry-pi-pico-led-kamp-atesi-8x8-neopixel-matris-potansiyometre-buzzer-d8184) · [Video](https://www.youtube.com/watch?v=3S8HpBvK1Wc)
 
 ---
 

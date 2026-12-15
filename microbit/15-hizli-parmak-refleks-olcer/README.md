@@ -20,7 +20,7 @@ A butonuna bas ve bekle: rastgele bir anda bütün ekran yanar. O anda A'ya ne k
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/microbit-hizli-parmak-refleks-olcer-d8583) · [Video](https://www.youtube.com/watch?v=XreTblPVdWk)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/microbit-hizli-parmak-refleks-olcer-d8583) · [Video](https://www.youtube.com/watch?v=XreTblPVdWk)
 
 ---
 

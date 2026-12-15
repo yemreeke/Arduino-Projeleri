@@ -24,7 +24,7 @@ Tarayıcıya **bluegrays.local** yaz, NodeMCU'nun sayfası açılsın: IP adresi
 
 [`13-kolay-adres-bluegrays-local.ino`](13-kolay-adres-bluegrays-local.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp8266-kolay-adres-bluegrays-local-d8591) · [Video](https://www.youtube.com/watch?v=CKcuRyoVx-4)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp8266-kolay-adres-bluegrays-local-d8591) · [Video](https://www.youtube.com/watch?v=CKcuRyoVx-4)
 
 ---
 

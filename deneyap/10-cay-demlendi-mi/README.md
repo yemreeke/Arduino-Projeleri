@@ -20,7 +20,7 @@
 
 [`10-cay-demlendi-mi.ino`](10-cay-demlendi-mi.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/deneyap-kart-ile-cay-demlendi-mi-d8858)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/deneyap-kart-ile-cay-demlendi-mi-d8858)
 
 ---
 

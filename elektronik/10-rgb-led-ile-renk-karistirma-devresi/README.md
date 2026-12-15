@@ -22,7 +22,7 @@ Tek bir LED ile istediğin rengi üret. **RGB LED**'in içinde kırmızı, yeşi
 
 <img src="devre.webp" alt="Devre şeması" width="800">
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/rgb-led-ile-renk-karistirma-devresi-d8427)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/rgb-led-ile-renk-karistirma-devresi-d8427)
 
 ---
 

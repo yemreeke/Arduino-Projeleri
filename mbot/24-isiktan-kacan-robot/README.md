@@ -20,7 +20,7 @@ mBot bir gece kuşu gibi davranır: karanlıkta bekler, önüne el feneri tutulu
 
 [`24-isiktan-kacan-robot.ino`](24-isiktan-kacan-robot.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/mbot-isiktan-kacan-robot-d8608) · [Video](https://www.youtube.com/watch?v=kJgQGvN-T4E)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-isiktan-kacan-robot-d8608) · [Video](https://www.youtube.com/watch?v=kJgQGvN-T4E)
 
 ---
 

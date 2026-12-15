@@ -20,7 +20,7 @@ A butonu sayıyı bir artırır, B butonu bir azaltır, altın logo sıfırlar. 
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/microbit-tiklamali-sayac-kac-kisi-gecti-d8570) · [Video](https://www.youtube.com/watch?v=Oh03-_GSofQ)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/microbit-tiklamali-sayac-kac-kisi-gecti-d8570) · [Video](https://www.youtube.com/watch?v=Oh03-_GSofQ)
 
 ---
 

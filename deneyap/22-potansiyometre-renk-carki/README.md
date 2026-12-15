@@ -23,7 +23,7 @@ Bir potansiyometreyi renk seçiciye çevir. Potansiyometrenin uçlarını 3V3 il
 
 [`22-potansiyometre-renk-carki.ino`](22-potansiyometre-renk-carki.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/deneyap-kart-ile-potansiyometre-renk-carki-d8870)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/deneyap-kart-ile-potansiyometre-renk-carki-d8870)
 
 ---
 

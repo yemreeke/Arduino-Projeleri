@@ -23,7 +23,7 @@ Saksıdaki toprağın nemini telefonundan gör; toprak kuruyunca sayfa **SULAMA 
 
 [`16-web-toprak-nem-olcer.ino`](16-web-toprak-nem-olcer.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp8266-web-toprak-nem-olcer-d8594) · [Video](https://www.youtube.com/watch?v=dMIKEdVOhgI)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp8266-web-toprak-nem-olcer-d8594) · [Video](https://www.youtube.com/watch?v=dMIKEdVOhgI)
 
 ---
 

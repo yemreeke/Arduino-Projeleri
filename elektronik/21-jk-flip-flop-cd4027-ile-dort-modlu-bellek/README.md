@@ -25,7 +25,7 @@
 
 <img src="devre.webp" alt="Devre şeması" width="800">
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/jk-flip-flop-cd4027-ile-dort-modlu-bellek-d8410)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/jk-flip-flop-cd4027-ile-dort-modlu-bellek-d8410)
 
 ---
 

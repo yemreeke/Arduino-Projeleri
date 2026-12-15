@@ -20,7 +20,7 @@ Kapıyı yalnız gizli ritmi bilen açsın. Deneyap Kart'ın butonuna kısa ve u
 
 [`17-gizli-vurus-sifresi.ino`](17-gizli-vurus-sifresi.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/deneyap-kart-ile-gizli-vurus-sifresi-d8865)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/deneyap-kart-ile-gizli-vurus-sifresi-d8865)
 
 ---
 

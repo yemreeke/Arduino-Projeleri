@@ -25,7 +25,7 @@ Butona her basıldığında LED'in durumu değişir: açıksa kapanır, kapalıy
 
 [`03-buton-ile-led-kontrol-toggle.ino`](03-buton-ile-led-kontrol-toggle.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp32-buton-ile-led-kontrol-toggle) · [Video](https://www.youtube.com/watch?v=yPpD3w53pKo)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp32-buton-ile-led-kontrol-toggle) · [Video](https://www.youtube.com/watch?v=yPpD3w53pKo)
 
 ---
 

@@ -20,7 +20,7 @@ Deneyap Kart ile kendi Mors fenerini yap. Seri Port Ekranı'na bir kelime yaz, k
 
 [`14-mors-feneri.ino`](14-mors-feneri.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/deneyap-kart-ile-mors-feneri-d8862)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/deneyap-kart-ile-mors-feneri-d8862)
 
 ---
 

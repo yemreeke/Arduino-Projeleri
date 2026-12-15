@@ -25,7 +25,7 @@ Altı LED üzerinde bir ışık bir uçtan öbür uca koşar, döner ve yeniden 
 
 [`08-hiz-ayarli-karasimsek-led.ino`](08-hiz-ayarli-karasimsek-led.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/hiz-ayarli-karasimsek-led) · [Video](https://www.youtube.com/watch?v=fSEYcDEhAn4)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/hiz-ayarli-karasimsek-led) · [Video](https://www.youtube.com/watch?v=fSEYcDEhAn4)
 
 ---
 

@@ -23,7 +23,7 @@
 
 <img src="devre.webp" alt="Devre şeması" width="800">
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/transistorlu-anahtar-kucuk-akimla-led-yakma-d8436)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/transistorlu-anahtar-kucuk-akimla-led-yakma-d8436)
 
 ---
 

@@ -6,6 +6,6 @@ Kod · Code: [`023-lazerli-guvenlik-sistemi.ino`](023-lazerli-guvenlik-sistemi.i
 
 Kütüphaneler · Libraries: IRremote
 
-Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projects/lazerli-guvenlik-sistemi) · [EN](https://bluegrays.com/en/projects/laser-security-system)
+Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projeler/lazerli-guvenlik-sistemi) · [EN](https://bluegrays.com/en/projects/laser-security-system)
 
 [← Klasikler](../README.md)
