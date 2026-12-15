@@ -1,210 +1,345 @@
 <div align="center">
 
-<img src="screenshots/banner-tr.jpg" alt="BlueGrays: Arduino, ESP32 ve Raspberry Pi Pico projeleri" width="100%" />
+<img src="screenshots/banner-tr.jpg" alt="BlueGrays" width="100%" />
 
-# Arduino Projeleri · Arduino Projects
+# Arduino Projeleri
 
-**Arduino, ESP32 ve Raspberry Pi Pico projeleri: kaynak kodlar, devre şemaları ve adım adım anlatımlar.**
-**Arduino, ESP32 and Raspberry Pi Pico projects: source code, circuit diagrams and step-by-step guides.**
+**Arduino, ESP32, ESP8266, Raspberry Pi Pico, micro:bit, mBot ve Deneyap Kart için 200 hazır proje: kod, devre şeması ve malzeme listesi.**
 
-[![Website](https://img.shields.io/badge/Website-bluegrays.com-1E6FD9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bluegrays.com)
-[![Stars](https://img.shields.io/github/stars/yemreeke/Arduino-Projeleri?style=for-the-badge&logo=github&color=FFD700)](https://github.com/yemreeke/Arduino-Projeleri/stargazers)
-[![Forks](https://img.shields.io/github/forks/yemreeke/Arduino-Projeleri?style=for-the-badge&logo=github&color=4EA8DE)](https://github.com/yemreeke/Arduino-Projeleri/network/members)
-[![License](https://img.shields.io/github/license/yemreeke/Arduino-Projeleri?style=for-the-badge&color=2E8B57)](LICENSE.md)
-[![Instagram](https://img.shields.io/badge/Instagram-@bluegraysapp-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/bluegraysapp/)
-[![TikTok](https://img.shields.io/badge/TikTok-@bluegraysapp-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@bluegraysapp)
+**Türkçe** · [English](README.en.md)
 
-[<img height="60" src="app-store.png" alt="App Store'dan indir">](https://apps.apple.com/tr/app/arduino-projects-bluegrays/id6502332602)
-[<img height="60" src="google-play.png" alt="Google Play'den indir">](https://play.google.com/store/apps/details?id=com.bluegrays.ino)
-
-**[bluegrays.com](https://bluegrays.com)** · Telefondan tek link / one link for your phone: **[bluegrays.app](https://bluegrays.app)**
+[![Derleme](https://github.com/yemreeke/Arduino-Projeleri/actions/workflows/derle.yml/badge.svg)](https://github.com/yemreeke/Arduino-Projeleri/actions/workflows/derle.yml)
+[![Stars](https://img.shields.io/github/stars/yemreeke/Arduino-Projeleri?logo=github)](https://github.com/yemreeke/Arduino-Projeleri/stargazers)
+[![License](https://img.shields.io/github/license/yemreeke/Arduino-Projeleri)](LICENSE.md)
+[![Website](https://img.shields.io/badge/web-bluegrays.com-1E6FD9)](https://bluegrays.com/tr)
 
 </div>
 
----
+## Projeler
 
-## Uygulamadan kareler · Screenshots
+<table>
+<tr>
+<td width="25%" valign="top"><a href="arduino/README.md"><img src="arduino/03-trafik-lambasi/kapak.webp" alt="Arduino Uno"></a><br><b><a href="arduino/README.md">Arduino Uno</a></b><br><sub>LED, buton, sensör, buzzer ve HC-05 Bluetooth<br>25 proje</sub></td>
+<td width="25%" valign="top"><a href="esp32/README.md"><img src="esp32/21-bluetooth-araba-l298n/kapak.webp" alt="ESP32"></a><br><b><a href="esp32/README.md">ESP32</a></b><br><sub>Wi-Fi, web sunucu, Bluetooth LE ve IoT<br>25 proje</sub></td>
+<td width="25%" valign="top"><a href="esp8266/README.md"><img src="esp8266/22-oled-hava-durumu-open-meteo/kapak.webp" alt="ESP8266 (NodeMCU)"></a><br><b><a href="esp8266/README.md">ESP8266 (NodeMCU)</a></b><br><sub>Telefondan yönetilen Wi-Fi projeleri<br>25 proje</sub></td>
+<td width="25%" valign="top"><a href="pico/README.md"><img src="pico/17-led-kamp-atesi-8x8-neopixel-matris/kapak.webp" alt="Raspberry Pi Pico"></a><br><b><a href="pico/README.md">Raspberry Pi Pico</a></b><br><sub>MicroPython ile LED, oyun ve sensör; Pico W ile IoT<br>25 proje</sub></td>
+</tr>
+<tr>
+<td width="25%" valign="top"><a href="microbit/README.md"><img src="microbit/01-ilk-program-atan-kalp/kapak.webp" alt="BBC micro:bit"></a><br><b><a href="microbit/README.md">BBC micro:bit</a></b><br><sub>Ek parça gerektirmeyen MicroPython projeleri<br>25 proje</sub></td>
+<td width="25%" valign="top"><a href="mbot/README.md"><img src="mbot/19-dans-eden-robot/kapak.webp" alt="Makeblock mBot"></a><br><b><a href="mbot/README.md">Makeblock mBot</a></b><br><sub>Motor, çizgi ve mesafe sensörlü robot projeleri<br>25 proje</sub></td>
+<td width="25%" valign="top"><a href="deneyap/README.md"><img src="deneyap/01-led-yakma/kapak.webp" alt="Deneyap Kart"></a><br><b><a href="deneyap/README.md">Deneyap Kart</a></b><br><sub>Türkiye'nin ESP32 tabanlı geliştirme kartı<br>25 proje</sub></td>
+<td width="25%" valign="top"><a href="elektronik/README.md"><img src="elektronik/10-rgb-led-ile-renk-karistirma-devresi/kapak.webp" alt="Temel Elektronik"></a><br><b><a href="elektronik/README.md">Temel Elektronik</a></b><br><sub>Kodsuz devreler: direnç, transistör, 555 ve mantık kapıları<br>25 proje</sub></td>
+</tr>
+</table>
 
-<p align="center">
-  <img src="screenshots/tr-1.jpg" width="15.5%" alt="200+ proje, kodu ve şeması hazır" />
-  <img src="screenshots/tr-2.jpg" width="15.5%" alt="IoT: kendi cihazını kur, telefondan yönet" />
-  <img src="screenshots/tr-3.jpg" width="15.5%" alt="Blokla başla, gerçek koda geç" />
-  <img src="screenshots/tr-4.jpg" width="15.5%" alt="Her gün 5 soru, haftalık sıralama" />
-  <img src="screenshots/tr-5.jpg" width="15.5%" alt="Adım adım kurulum" />
-  <img src="screenshots/tr-6.jpg" width="15.5%" alt="Devre şeması" />
-</p>
+Arduino'nun 2021-2024 arası paylaşılan 56 projesi de [klasikler](arduino/klasikler/README.md) klasöründe duruyor.
+
+## Her projede ne var?
+
+| Dosya | İçerik |
+|---|---|
+| `README.md` | Açıklama, malzeme listesi ve devre şeması (Türkçe ve İngilizce) |
+| `<proje>.ino` ya da `main.py` | Türkçe açıklamalı kod |
+| `en/` | Aynı kodun İngilizce açıklamalı hâli |
+| `devre.webp`, `kapak.webp` | Devre şeması ve proje görseli |
+
+## Nasıl başlarım?
+
+1. [Depoyu indir](https://github.com/yemreeke/Arduino-Projeleri/archive/refs/heads/main.zip) ya da klonla: `git clone https://github.com/yemreeke/Arduino-Projeleri.git`
+2. Kartının klasörünü aç ve bir proje seç. İlk kez başlıyorsan: [Led Yakma](arduino/01-led-yakma/README.md).
+3. Devreyi şemaya göre kur.
+4. `.ino` dosyasını Arduino IDE ile aç, sayfada yazan kütüphaneleri kur ve yükle. `main.py` dosyaları MicroPython içindir.
+
+## Bütün liste
 
 <details>
-<summary><b>English screenshots</b></summary>
-<br />
-<p align="center">
-  <img src="screenshots/en-1.jpg" width="15.5%" alt="200+ projects with code and diagrams" />
-  <img src="screenshots/en-2.jpg" width="15.5%" alt="IoT: build your own device, control it from your phone" />
-  <img src="screenshots/en-3.jpg" width="15.5%" alt="Start with blocks, move to real code" />
-  <img src="screenshots/en-4.jpg" width="15.5%" alt="5 questions a day, weekly ranking" />
-  <img src="screenshots/en-5.jpg" width="15.5%" alt="Step-by-step build" />
-  <img src="screenshots/en-6.jpg" width="15.5%" alt="Circuit diagram" />
-</p>
+<summary><b>Arduino Uno</b> (25)</summary>
+
+| No | Proje | Seviye |
+|---|---|---|
+| 01 | [Led Yakma](arduino/01-led-yakma/README.md) | Başlangıç |
+| 02 | [2 Adet Led Yakma](arduino/02-2-adet-led-yakma/README.md) | Başlangıç |
+| 03 | [Trafik Lambası](arduino/03-trafik-lambasi/README.md) | Başlangıç |
+| 04 | [Polis Çakar](arduino/04-polis-cakar/README.md) | Başlangıç |
+| 05 | [Yürüyen Led](arduino/05-yuruyen-led/README.md) | Orta |
+| 06 | [Karaşimşek Led](arduino/06-karasimsek-led/README.md) | Orta |
+| 07 | [Hız Ayarlı Yürüyen Led](arduino/07-hiz-ayarli-yuruyen-led/README.md) | Orta |
+| 08 | [Hız Ayarlı Karaşimşek Led](arduino/08-hiz-ayarli-karasimsek-led/README.md) | Orta |
+| 09 | [Buton İle Led Yakma (Push)](arduino/09-buton-ile-led-yakma-push/README.md) | Başlangıç |
+| 10 | [Buton İle Led Yakma (On Off)](arduino/10-buton-ile-led-yakma-on-off/README.md) | Başlangıç |
+| 11 | [Ldr İle Işık Şiddeti Okuma](arduino/11-ldr-ile-isik-siddeti-okuma/README.md) | Başlangıç |
+| 12 | [Ldr İle Gece Lambası](arduino/12-ldr-ile-gece-lambasi/README.md) | Başlangıç |
+| 13 | [Buzzer Kullanımı](arduino/13-buzzer-kullanimi/README.md) | Başlangıç |
+| 14 | [Buzzer İle Frekans Ayarı](arduino/14-buzzer-ile-frekans-ayari/README.md) | Orta |
+| 15 | [Buzzer İle İstiklal Marşı](arduino/15-buzzer-ile-istiklal-marsi/README.md) | Orta |
+| 16 | [IR Alıcı Ve Kumanda Değer Okuma](arduino/16-ir-alici-ve-kumanda-deger-okuma/README.md) | Başlangıç |
+| 17 | [IR Alıcı Ve Kumanda İle Led Açma Kapatma](arduino/17-ir-alici-ve-kumanda-ile-led-acma-kapatma/README.md) | Orta |
+| 18 | [HC-SR04 Mesafe Ölçme (Serial Ekran)](arduino/18-hc-sr04-mesafe-olcme-serial-ekran/README.md) | Başlangıç |
+| 19 | [Reed Röle Değer Okuma](arduino/19-reed-role-deger-okuma/README.md) | Başlangıç |
+| 20 | [DS1302 RTC Saat Modülü Kurulum](arduino/20-ds1302-rtc-saat-modulu-kurulum/README.md) | Başlangıç |
+| 21 | [DHT11 İle Sıcaklık Ve Nem](arduino/21-dht11-ile-sicaklik-ve-nem/README.md) | Orta |
+| 22 | [3x4 Keypad Kullanım](arduino/22-3x4-keypad-kullanim/README.md) | Başlangıç |
+| 23 | [Arduino Uno + HC-05 Bluetooth Araba (L298N)](arduino/23-hc05-bluetooth-araba-l298n/README.md) | Başlangıç |
+| 24 | [Arduino Uno + HC-05 Bluetooth LED ve Röle](arduino/24-hc05-bluetooth-led-ve-role/README.md) | Başlangıç |
+| 25 | [Arduino Uno + HC-05 Bluetooth Sıcaklık ve Nem (DHT11)](arduino/25-hc05-bluetooth-sicaklik-ve-nem-dht11/README.md) | Başlangıç |
+
 </details>
 
----
+<details>
+<summary><b>ESP32</b> (25)</summary>
 
-## Bu repo artık BlueGrays'in bir parçası · This repo is now part of BlueGrays
+| No | Proje | Seviye |
+|---|---|---|
+| 01 | [ESP32 ile LED Yakma](esp32/01-led-yakma/README.md) | Başlangıç |
+| 02 | [ESP32 Buton ile LED Kontrol (Push)](esp32/02-buton-ile-led-kontrol-push/README.md) | Başlangıç |
+| 03 | [ESP32 Buton ile LED Kontrol (Toggle)](esp32/03-buton-ile-led-kontrol-toggle/README.md) | Başlangıç |
+| 04 | [ESP32 Dahili LED Yakma](esp32/04-dahili-led-yakma/README.md) | Başlangıç |
+| 05 | [ESP32 Trafik Lambası](esp32/05-trafik-lambasi/README.md) | Başlangıç |
+| 06 | [ESP32 Yürüyen LED](esp32/06-yuruyen-led/README.md) | Başlangıç |
+| 07 | [ESP32 PWM ile LED Soldurma (Fade)](esp32/07-pwm-ile-led-soldurma/README.md) | Başlangıç |
+| 08 | [ESP32 RGB LED Kontrolü](esp32/08-rgb-led-kontrolu/README.md) | Başlangıç |
+| 09 | [ESP32 LDR Modülü ile Işık Şiddeti Okuma](esp32/09-ldr-modulu-ile-isik-siddeti-okuma/README.md) | Başlangıç |
+| 10 | [ESP32 HC-SR04 Ultrasonik Mesafe Ölçer](esp32/10-hc-sr04-ultrasonik-mesafe-olcer/README.md) | Orta |
+| 11 | [ESP32 DHT22 Sıcaklık ve Nem (LCD Ekranlı)](esp32/11-dht22-sicaklik-ve-nem-lcd-ekranli/README.md) | Orta |
+| 12 | [ESP32 MQ-2 Gaz/Duman Dedektörü Alarmı](esp32/12-mq2-gaz-duman-dedektoru-alarmi/README.md) | Orta |
+| 13 | [ESP32 RFID RC522 Kart Okuyucu (LCD Ekranlı)](esp32/13-rfid-rc522-kart-okuyucu-lcd-ekranli/README.md) | Orta |
+| 14 | [ESP32 Wi-Fi STA Bağlantısı (LCD Ekranlı)](esp32/14-wi-fi-sta-baglantisi-lcd-ekranli/README.md) | İleri |
+| 15 | [ESP32 Async Web Server (LCD'de IP Göstergeli)](esp32/15-async-web-server-telefon-pc-den-led-kontrolu/README.md) | İleri |
+| 16 | [ESP32 IoT Oda İstasyonu (Röle + DHT22)](esp32/16-iot-oda-istasyonu-role-dht22/README.md) | Orta |
+| 17 | [ESP32 IoT Lamba Anahtarı (Röle)](esp32/17-iot-lamba-anahtari-role/README.md) | Başlangıç |
+| 18 | [ESP32 IoT RGB LED Şerit (WS2812B)](esp32/18-iot-rgb-led-serit-ws2812b/README.md) | Orta |
+| 19 | [ESP32 IoT Bitki Sulama (Nem Sensörü + Pompa)](esp32/19-iot-bitki-sulama-nem-sensoru-pompa/README.md) | Orta |
+| 20 | [ESP32 IoT Perde Açıcı (SG90 Servo)](esp32/20-iot-perde-acici-sg90-servo/README.md) | Orta |
+| 21 | [ESP32 Bluetooth Araba (L298N)](esp32/21-bluetooth-araba-l298n/README.md) | Başlangıç |
+| 22 | [ESP32 Bluetooth LED ve Röle](esp32/22-bluetooth-led-ve-role/README.md) | Başlangıç |
+| 23 | [ESP32 Bluetooth Sıcaklık ve Nem (DHT11)](esp32/23-bluetooth-sicaklik-ve-nem-dht11/README.md) | Başlangıç |
+| 24 | [ESP32 Bluetooth ile LCD'ye Yazı](esp32/24-bluetooth-ile-lcdye-yazi/README.md) | Başlangıç |
+| 25 | [ESP32 Bluetooth Telefon Piyanosu](esp32/25-bluetooth-telefon-piyanosu/README.md) | Başlangıç |
 
-Bu repoda Instagram'da paylaştığım ilk 78 Arduino projesinin kodları duruyor. Projelerin güncel, çok daha geniş ve düzenli hâli artık **[BlueGrays](https://bluegrays.com)** uygulamasında ve web sitesinde. Orada Arduino'nun yanında **ESP32** ve **Raspberry Pi Pico** projeleri, devre şemaları, komponent listeleri, Wokwi simülasyon videoları, IoT paneli, günlük sorular ve ücretsiz elektronik hesaplama araçları da var.
+</details>
 
-This repo holds the code of the first 78 Arduino projects I shared on Instagram. The up-to-date, much larger and organized collection now lives in the **[BlueGrays](https://bluegrays.com)** app and website, which also covers **ESP32** and **Raspberry Pi Pico** projects, circuit diagrams, component lists, Wokwi simulation videos, an IoT dashboard, daily quizzes and free electronics calculators.
+<details>
+<summary><b>ESP8266 (NodeMCU)</b> (25)</summary>
 
-<div align="center">
+| No | Proje | Seviye |
+|---|---|---|
+| 01 | [ESP8266 Kart Üstü LED ile İlk Program: NodeMCU'da Yavaş Yanıp Sönme ve Kalp Atışı](esp8266/01-kart-ustu-led-ilk-program/README.md) | Başlangıç |
+| 02 | [ESP8266 Wi-Fi Ağ Tarayıcı: NodeMCU ile Çevredeki Ağları Sinyal Gücüne Göre Listele](esp8266/02-wifi-ag-tarayici/README.md) | Başlangıç |
+| 03 | [ESP8266 Web Sayfasından LED Yak Söndür: NodeMCU ile Telefondan Wi-Fi Kontrol](esp8266/03-web-sayfasindan-led-yak-sondur/README.md) | Başlangıç |
+| 04 | [ESP8266 Modemsiz LED Kontrolü: NodeMCU Kendi Wi-Fi Ağını Kurar (Erişim Noktası)](esp8266/04-modemsiz-led-kontrolu-erisim-noktasi/README.md) | Başlangıç |
+| 05 | [ESP8266 Web Trafik Lambası: NodeMCU ile Telefondan Kırmızı, Sarı, Yeşil ve Otomatik Döngü](esp8266/05-web-trafik-lambasi/README.md) | Başlangıç |
+| 06 | [ESP8266 Kaydırıcıyla LED Parlaklığı: NodeMCU ile Telefondan PWM Ayarı](esp8266/06-kaydiricili-led-parlakligi/README.md) | Başlangıç |
+| 07 | [ESP8266 Web'den RGB LED Renk Seçici: NodeMCU ile Telefondan Seçtiğin Renk Anında Yansın](esp8266/07-web-rgb-renk-secici/README.md) | Başlangıç |
+| 08 | [ESP8266 Wi-Fi Sinyal Gücü Çubuğu: NodeMCU ve 5 LED ile Evde En İyi Wi-Fi Noktasını Bul](esp8266/08-wifi-sinyal-cubugu/README.md) | Başlangıç |
+| 09 | [ESP8266 Web'den Buton Durumu: NodeMCU'daki Butona Bas, Telefondaki Sayfa Anında Göstersin](esp8266/09-web-buton-durumu/README.md) | Başlangıç |
+| 10 | [ESP8266 Web Kapı Zili: Telefondaki Zile Dokun, NodeMCU Ding Dong Çalsın](esp8266/10-web-kapi-zili/README.md) | Başlangıç |
+| 11 | [ESP8266 Web Röle Anahtarı: Telefondan Dokun, NodeMCU Röleyi Açıp Kapatsın](esp8266/11-web-role-anahtari/README.md) | Başlangıç |
+| 12 | [ESP8266 NTP İnternet Saati: NodeMCU Saati İnternetten Öğrensin, Pil ve Modül Olmadan](esp8266/12-ntp-internet-saati/README.md) | Başlangıç |
+| 13 | [ESP8266 Kolay Adres: IP Ezberleme, Tarayıcıya bluegrays.local Yaz, LED'i Telefondan Yak](esp8266/13-kolay-adres-bluegrays-local/README.md) | Başlangıç |
+| 14 | [ESP8266 Web Işık Ölçer: LDR ile Odanın Işığını Ölç, Telefonda Yüzde Olarak Gör](esp8266/14-web-isik-olcer-ldr/README.md) | Başlangıç |
+| 15 | [ESP8266 Web Potansiyometre Göstergesi: Mili Çevir, Telefondaki İbre Canlı Dönsün](esp8266/15-web-potansiyometre-gostergesi/README.md) | Başlangıç |
+| 16 | [ESP8266 Web Toprak Nem Ölçer: Saksının Nemini Telefonda Gör, Sulama Zamanını Kaçırma](esp8266/16-web-toprak-nem-olcer/README.md) | Başlangıç |
+| 17 | [ESP8266 Web Yağmur Uyarısı: Yağmur Başlayınca Telefondaki Sayfa Haber Versin](esp8266/17-web-yagmur-uyarisi/README.md) | Başlangıç |
+| 18 | [ESP8266 DHT11 Web Termometresi: Odanın Sıcaklığını ve Nemini Telefonda Gör](esp8266/18-dht11-web-termometresi/README.md) | Başlangıç |
+| 19 | [ESP8266 Web Hareket Göstergesi: PIR Sensörü Hareket Görünce Telefondaki Sayfa Kırmızıya Dönsün](esp8266/19-web-hareket-gostergesi-pir/README.md) | Başlangıç |
+| 20 | [ESP8266 Web'den Servo Açısı: Telefondaki Kaydırıcıyla SG90 Servoyu Döndür](esp8266/20-web-servo-acisi/README.md) | Başlangıç |
+| 21 | [ESP8266 OLED NTP Dijital Saat: Saat, Tarih ve Gün Adı 0,96 İnç Ekranda](esp8266/21-oled-ntp-dijital-saat/README.md) | Orta |
+| 22 | [ESP8266 OLED Hava Durumu: Open-Meteo'dan Şehrinin Havası Simgeyle Ekranda](esp8266/22-oled-hava-durumu-open-meteo/README.md) | Orta |
+| 23 | [ESP8266 LCD'ye Telefondan Mesaj: Yazdığın Metin 16x2 I2C Ekranda Belirsin](esp8266/23-lcd-telefondan-mesaj/README.md) | Orta |
+| 24 | [ESP8266 Su Geçirmez Termometre: DS18B20 Probuyla Çayın, Akvaryumun ve Banyo Suyunun Sıcaklığı OLED'de ve Telefonda](esp8266/24-ds18b20-su-gecirmez-termometre/README.md) | Orta |
+| 25 | [ESP8266 Basınç ve Rakım Göstergesi: BMP280 ile Hava Basıncı ve Yükseklik OLED'de ve Telefonda](esp8266/25-bmp280-basinc-rakim/README.md) | Orta |
 
-| | |
-|---|---|
-| **220+** proje · projects | Arduino, ESP32, Raspberry Pi Pico |
-| **130+** komponent · components | Pin şemaları, teknik bilgiler · pinouts and specs |
-| **400+** soru · quiz questions | Her gün 5 soru, haftalık XP ligi · 5 a day, weekly XP league |
-| **36** ders kartı · lessons | Arduino C++ ve MicroPython kod rehberi · code guide |
-| **230+** blog yazısı · articles | Başlangıç rehberleri ve sorun çözümleri · guides and fixes |
-| **10** dil · languages | TR, EN, DE, ES, FR, IT, PT, JA, ID, RU |
+</details>
 
-</div>
+<details>
+<summary><b>Raspberry Pi Pico</b> (25)</summary>
 
----
+| No | Proje | Seviye |
+|---|---|---|
+| 01 | [Raspberry Pi Pico Dahili LED Yakma (Pico ve Pico W)](pico/01-dahili-led-yakma-gp25-onboard-led/README.md) | Başlangıç |
+| 02 | [Raspberry Pi Pico Harici LED Yakma (Breadboard)](pico/02-harici-led-yakma-gp14-breadboard/README.md) | Başlangıç |
+| 03 | [Raspberry Pi Pico 2 LED Alternatif Yakma (Blink-Flip Pattern)](pico/03-2-led-alternatif-yakma-gp14-gp13/README.md) | Başlangıç |
+| 04 | [Raspberry Pi Pico Trafik Lambası (3 LED Sıralı)](pico/04-trafik-lambasi-3-led-sirali-gp11-gp12-gp13/README.md) | Başlangıç |
+| 05 | [Raspberry Pi Pico Polis Çakar Efekti (Kırmızı + Mavi Strobe)](pico/05-polis-cakar-efekti-kirmizi-mavi-strobe-gp11/README.md) | Başlangıç |
+| 06 | [Raspberry Pi Pico 3'lü Polis Çakar (3 Burst Flip-Flop, 2 LED)](pico/06-3lu-polis-cakar-3-burst-flip-flop-2-led-gp11/README.md) | Başlangıç |
+| 07 | [Raspberry Pi Pico Yürüyen LED / Chasing LED (6 LED)](pico/07-yuruyen-led-chasing-led-6-led-gp9-gp14/README.md) | Başlangıç |
+| 08 | [Raspberry Pi Pico Karaşimşek / Knight Rider (6 LED Git-Gel)](pico/08-karasimsek-knight-rider-6-led-git-gel-gp9-gp14/README.md) | Başlangıç |
+| 09 | [Raspberry Pi Pico Buton ile LED Yakma (Push)](pico/09-buton-ile-led-yakma-push-gp14-gp2/README.md) | Başlangıç |
+| 10 | [Raspberry Pi Pico Buton ile LED Yakma (Toggle)](pico/10-buton-ile-led-yakma-toggle-gp14-gp2/README.md) | Başlangıç |
+| 11 | [Raspberry Pi Pico 2 Buton ile 2 LED Bağımsız Kontrol](pico/11-2-buton-2-led-bagimsiz-kontrol-gp12-13-gp4-5/README.md) | Başlangıç |
+| 12 | [Raspberry Pi Pico Trafik Lambası 4 Mod Buton Seçici (State Machine)](pico/12-trafik-lambasi-4-mod-buton-secici-state/README.md) | Orta |
+| 13 | [Raspberry Pi Pico Buton Debounce Karşılaştırma: IRQ vs Software Polling](pico/13-buton-debounce-karsilastirma-irq-vs-software/README.md) | Orta |
+| 14 | [Raspberry Pi Pico PWM ile LED Fade (Nefes Efekti)](pico/14-pwm-ile-led-fade-nefes-efekti-gp14/README.md) | Başlangıç |
+| 15 | [Raspberry Pi Pico RGB LED Renk Çevrimi (3 Kanal PWM)](pico/15-rgb-led-renk-cevrimi-3-kanal-pwm-gp11-13/README.md) | Başlangıç |
+| 16 | [Raspberry Pi Pico LED Halat Çekme Oyunu (NeoPixel Şerit + 2 Buton + Buzzer)](pico/16-led-halat-cekme-oyunu-neopixel-serit-2-buton/README.md) | Orta |
+| 17 | [Raspberry Pi Pico LED Kamp Ateşi (8x8 NeoPixel Matris + Potansiyometre + Buzzer)](pico/17-led-kamp-atesi-8x8-neopixel-matris/README.md) | Orta |
+| 18 | [Raspberry Pi Pico Park Sensörü (HC-SR04 + 3 LED + Buzzer)](pico/18-park-sensoru-hc-sr04-3-led-buzzer/README.md) | Başlangıç |
+| 19 | [Raspberry Pi Pico Buton Piyano (5 Buton + Buzzer + Melodi Kaydı)](pico/19-buton-piyano-5-buton-buzzer-melodi-kaydi/README.md) | Başlangıç |
+| 20 | [Raspberry Pi Pico Otopark Bariyeri (SG90 Servo + 2 LED + Buton + Buzzer)](pico/20-otopark-bariyeri-sg90-servo-2-led-buton-buzzer/README.md) | Başlangıç |
+| 21 | [Raspberry Pi Pico Mini Hava İstasyonu (DHT22 + OLED Grafik)](pico/21-mini-hava-istasyonu-dht22-oled-grafik/README.md) | Orta |
+| 22 | [Raspberry Pi Pico İkili Saat (6 LED + Buton)](pico/22-ikili-saat-6-led-buton/README.md) | Başlangıç |
+| 23 | [Pico W IoT Sıcaklık ve Nem (DHT22)](pico/23-pico-w-iot-sicaklik-ve-nem-dht22/README.md) | Başlangıç |
+| 24 | [Pico W IoT Kapı Sensörü (Reed)](pico/24-pico-w-iot-kapi-sensoru-reed/README.md) | Başlangıç |
+| 25 | [Pico W IoT Hareket Sayacı (PIR)](pico/25-pico-w-iot-hareket-sayaci-pir/README.md) | Başlangıç |
 
-## Uygulamada neler var · What's in the app
+</details>
 
-| Türkçe | English |
-|---|---|
-| **Proje kütüphanesi:** Başlangıçtan ileri seviyeye Arduino, ESP32 ve Raspberry Pi Pico projeleri; kod, devre şeması, malzeme listesi ve sorun giderme | **Project library:** Arduino, ESP32 and Raspberry Pi Pico projects from beginner to advanced, with code, circuit diagram, parts list and troubleshooting |
-| **Simülasyon videoları:** Projelerin çalışan hâli Wokwi simülasyonuyla, adım adım | **Simulation videos:** Every project shown working in a Wokwi simulation |
-| **IoT paneli:** ESP32 ya da Pico W kartını Wi-Fi ile bağla; telefondan anahtar, kaydırıcı, renk seçici ve canlı grafiklerle yönet | **IoT dashboard:** Connect your ESP32 or Pico W over Wi-Fi and control it from your phone with switches, sliders, color pickers and live charts |
-| **Günün soruları ve XP ligi:** Her gün 5 soru çöz, XP topla, haftalık sıralamada yüksel | **Daily questions and XP league:** Solve 5 questions a day, earn XP and climb the weekly ranking |
-| **Kod rehberi:** Arduino C++ ve MicroPython'u kısa ders kartları ve mini testlerle öğren | **Code guide:** Learn Arduino C++ and MicroPython with short lesson cards and mini tests |
-| **Blok kodlama:** Projenin kodunu bloklarla gör, sonra gerçek koda geç | **Block coding:** See a project's code as blocks, then move on to real code |
-| **Komponent rehberi:** Sensörler, ekranlar, motorlar ve modüller; pin şemaları ve kullanım örnekleri | **Component guide:** Sensors, displays, motors and modules with pinouts and examples |
-| **Elimdekilerle ne yaparım:** Atölyene parçalarını ekle, onlarla yapabileceğin projeleri gör | **What can I build:** Add the parts you own and see the projects you can make |
-| **Elektronik araçları:** Direnç renk kodu, Ohm kanunu, LED direnci, gerilim bölücü, 555 zamanlayıcı, transistör bacakları ve daha fazlası | **Electronics tools:** Resistor color code, Ohm's law, LED resistor, voltage divider, 555 timer, transistor pinouts and more |
-| **Pinout:** Arduino, ESP32 ve Raspberry Pi kartlarının etkileşimli pin şemaları | **Pinout:** Interactive pin maps for Arduino, ESP32 and Raspberry Pi boards |
-| **Rozetler ve ilerleme:** Projeleri tamamladıkça rozet kazan | **Badges and progress:** Earn badges as you complete projects |
-| **Ücretsiz başla:** Ücretsiz indir, Premium ile tüm projelerin kilidini aç | **Free to start:** Download for free, unlock every project with Premium |
+<details>
+<summary><b>BBC micro:bit</b> (25)</summary>
 
-<div align="center">
+| No | Proje | Seviye |
+|---|---|---|
+| 01 | [micro:bit ile İlk Program: Atan Kalp](microbit/01-ilk-program-atan-kalp/README.md) | Başlangıç |
+| 02 | [micro:bit İsim Rozeti: LED Ekranda Kayan Yazı](microbit/02-isim-rozeti-kayan-yazi/README.md) | Başlangıç |
+| 03 | [micro:bit Ruh Hali Rozeti: A ve B Butonlarıyla Yüz İfadeleri](microbit/03-ruh-hali-rozeti-a-b-butonlari/README.md) | Başlangıç |
+| 04 | [Gıdıklanan micro:bit: Dokunmatik Logoyla Kıkırdayan Kart](microbit/04-gidiklanan-kart-dokunmatik-logo/README.md) | Başlangıç |
+| 05 | [micro:bit Dijital Zar: Salla ve At](microbit/05-dijital-zar-salla-ve-at/README.md) | Başlangıç |
+| 06 | [micro:bit Cep Kapı Zili: Ding Dong](microbit/06-cep-kapi-zili-ding-dong/README.md) | Başlangıç |
+| 07 | [micro:bit Su Terazisi: Eğimle Kayan Nokta](microbit/07-su-terazisi-egimle-kayan-nokta/README.md) | Başlangıç |
+| 08 | [micro:bit Alkışla Yanan Lamba](microbit/08-alkisla-yanan-lamba/README.md) | Başlangıç |
+| 09 | [micro:bit Gece Lambası: Güneş mi, Ay mı](microbit/09-gece-lambasi-gunes-mi-ay-mi/README.md) | Başlangıç |
+| 10 | [micro:bit Cep Termometresi](microbit/10-cep-termometresi/README.md) | Başlangıç |
+| 11 | [micro:bit Dijital Pusula: Kuzeyi Gösteren Ok](microbit/11-dijital-pusula-kuzeyi-gosteren-ok/README.md) | Başlangıç |
+| 12 | [micro:bit Tıklamalı Sayaç: Kaç Kişi Geçti](microbit/12-tiklamali-sayac-kac-kisi-gecti/README.md) | Başlangıç |
+| 13 | [micro:bit Taş Kağıt Makas: Salla ve Oyna](microbit/13-tas-kagit-makas-salla-ve-oyna/README.md) | Başlangıç |
+| 14 | [micro:bit Sihirli Top: Evet mi, Hayır mı](microbit/14-sihirli-top-evet-mi-hayir-mi/README.md) | Başlangıç |
+| 15 | [micro:bit Hızlı Parmak: Refleks Ölçer](microbit/15-hizli-parmak-refleks-olcer/README.md) | Başlangıç |
+| 16 | [micro:bit Yazı Tura: Dönen Para](microbit/16-yazi-tura-donen-para/README.md) | Başlangıç |
+| 17 | [micro:bit Geri Sayım Roketi](microbit/17-geri-sayim-roketi/README.md) | Başlangıç |
+| 18 | [micro:bit Sessiz Kütüphane: Gürültü Ölçer](microbit/18-sessiz-kutuphane-gurultu-olcer/README.md) | Başlangıç |
+| 19 | [micro:bit Düşürme Beni: Serbest Düşüş Alarmı](microbit/19-dusurme-beni-serbest-dusus-alarmi/README.md) | Başlangıç |
+| 20 | [micro:bit Mum Üfle: Mikrofonla Sönen Alev](microbit/20-mum-ufle-mikrofonla-sonen-alev/README.md) | Başlangıç |
+| 21 | [micro:bit Kum Saati: Çevir, Kumlar Aksın](microbit/21-kum-saati-cevir-kumlar-aksin/README.md) | Başlangıç |
+| 22 | [micro:bit Cep Müzik Kutusu: Hazır Melodiler](microbit/22-cep-muzik-kutusu-hazir-melodiler/README.md) | Başlangıç |
+| 23 | [micro:bit Ateş Böceği Kavanozu: Karanlıkta Çoğalan Işıklar](microbit/23-ates-bocegi-kavanozu/README.md) | Başlangıç |
+| 24 | [micro:bit Konuşan Kart: Robot Sesiyle Sayılar](microbit/24-konusan-kart-robot-sesi/README.md) | Başlangıç |
+| 25 | [micro:bit Kar Küresi: Salla, Kar Yağsın](microbit/25-kar-kuresi-salla-kar-yagsin/README.md) | Başlangıç |
 
-[<img height="70" src="app-store.png" alt="App Store'dan indir">](https://apps.apple.com/tr/app/arduino-projects-bluegrays/id6502332602)
-&nbsp;&nbsp;
-[<img height="70" src="google-play.png" alt="Google Play'den indir">](https://play.google.com/store/apps/details?id=com.bluegrays.ino)
+</details>
 
-</div>
+<details>
+<summary><b>Makeblock mBot</b> (25)</summary>
 
----
+| No | Proje | Seviye |
+|---|---|---|
+| 01 | [mBot ile İlk Program: Kart Üstü RGB LED'leri Yak](mbot/01-ilk-program-rgb-led/README.md) | Başlangıç |
+| 02 | [mBot ile Renk Geçişi: RGB LED'lerde Gökkuşağı](mbot/02-renk-gecisi-gokkusagi/README.md) | Başlangıç |
+| 03 | [mBot ile İlk Melodi: Buzzer'la Nota Çal](mbot/03-ilk-melodi-buzzer/README.md) | Başlangıç |
+| 04 | [mBot ile Butonla Renk Değiştir: Her Basışta Yeni Renk](mbot/04-butonla-renk-degistir/README.md) | Başlangıç |
+| 05 | [mBot ile Melodi Seçici: Butona Bas, Şarkıyı Değiştir](mbot/05-butonla-melodi-secici/README.md) | Başlangıç |
+| 06 | [mBot ile İleri Git ve Dur: Motorlarla İlk Hareket](mbot/06-ileri-git-dur/README.md) | Başlangıç |
+| 07 | [mBot ile İlk Sürüş: İleri, Geri, Sağa ve Sola](mbot/07-ilk-surus-ileri-geri-sag-sol/README.md) | Başlangıç |
+| 08 | [mBot ile Kare Çizen Robot: Döngüyle Dört Kenar](mbot/08-kare-cizen-robot/README.md) | Başlangıç |
+| 09 | [mBot ile Hız Ayarı: Yavaş, Orta, Hızlı](mbot/09-hiz-ayari-yavas-orta-hizli/README.md) | Başlangıç |
+| 10 | [mBot ile Gece Lambası: Işık Sensörüyle Karanlıkta Yanan LED](mbot/10-isik-sensoru-gece-lambasi/README.md) | Başlangıç |
+| 11 | [mBot ile Karanlık Alarmı: Işık Kesilince Öten Buzzer](mbot/11-karanlik-alarmi/README.md) | Başlangıç |
+| 12 | [mBot ile Mesafe Ölçer: Ultrasonik Sensörle Santimetre](mbot/12-mesafe-olcer/README.md) | Başlangıç |
+| 13 | [mBot ile Mesafeye Göre Renk Değiştiren LED](mbot/13-mesafe-renkli-led/README.md) | Başlangıç |
+| 14 | [mBot ile Park Sensörü: Yaklaştıkça Sıklaşan Bip](mbot/14-park-sensoru/README.md) | Başlangıç |
+| 15 | [mBot ile Çizgide Dur: Siyah Çizgiyi Görünce Fren](mbot/15-cizgide-dur/README.md) | Başlangıç |
+| 16 | [mBot Kumandayla Renk Seçme: Her Tuşa Bir Renk](mbot/16-kumanda-renk-secme/README.md) | Başlangıç |
+| 17 | [mBot Kumanda Piyanosu: Tuşlara Bas, Nota Çalsın](mbot/17-kumanda-piyanosu/README.md) | Başlangıç |
+| 18 | [mBot Polis Arabası: Siren, Çakar ve Sürüş](mbot/18-polis-arabasi/README.md) | Başlangıç |
+| 19 | [mBot Dans Eden Robot: Müzik, Işık ve Hareket](mbot/19-dans-eden-robot/README.md) | Başlangıç |
+| 20 | [mBot Zamanlayıcı: 10 Saniyede Bir Çeyrek Dönüş](mbot/20-zamanlayici-donus/README.md) | Başlangıç |
+| 21 | [mBot ile Hırsız Alarmı: Yaklaşan Olursa Öt ve Yanıp Sön](mbot/21-hirsiz-alarmi/README.md) | Başlangıç |
+| 22 | [mBot ile Refleks Oyunu: Işık Yanınca Butona Bas](mbot/22-refleks-oyunu/README.md) | Başlangıç |
+| 23 | [mBot ile Işığa Giden Robot: Ara, En Aydınlık Yöne Git](mbot/23-isiga-giden-robot/README.md) | Orta |
+| 24 | [mBot ile Işıktan Kaçan Robot: Gece Kuşu](mbot/24-isiktan-kacan-robot/README.md) | Orta |
+| 25 | [mBot ile Engelden Kaçan Robot: Duvara Çarpmadan Gez](mbot/25-engelden-kacan-robot/README.md) | Orta |
 
-## BlueGrays IoT kütüphanesi · BlueGrays IoT library
+</details>
 
-ESP32 ve Raspberry Pi Pico W kartlarını BlueGrays uygulamasından yönetmek için açık kaynak Arduino kütüphanemiz: telefondan lambayı aç, sıcaklığı canlı izle, LED şeridin rengini değiştir. Arduino IDE'de Kütüphane Yöneticisi'nde **BlueGraysIoT** olarak aranabilir.
+<details>
+<summary><b>Deneyap Kart</b> (25)</summary>
 
-Our open-source Arduino library for controlling ESP32 and Raspberry Pi Pico W boards from the BlueGrays app: switch a lamp from your phone, watch live sensor values, change your LED strip's color.
+| No | Proje | Seviye |
+|---|---|---|
+| 01 | [Deneyap Kart ile LED Yakma: Dahili RGB LED ile İlk Program](deneyap/01-led-yakma/README.md) | Başlangıç |
+| 02 | [Deneyap Kart ile Gökkuşağı LED: RGB LED ile Renk Geçişi ve Renk Karışımı](deneyap/02-gokkusagi-led/README.md) | Başlangıç |
+| 03 | [Deneyap Kart ile Basış Sayacı: Kart Üstü Buton ve Renk Değiştiren RGB LED](deneyap/03-basis-sayaci/README.md) | Başlangıç |
+| 04 | [Deneyap Kart ile Tek Tuşla Lamba: Butonla LED Aç Kapa ve Kenar Algılama](deneyap/04-tek-tusla-lamba/README.md) | Başlangıç |
+| 05 | [Deneyap Kart ile Nefes Alan Lamba: PWM ile Yavaşça Parlayıp Sönen LED](deneyap/05-nefes-alan-lamba/README.md) | Başlangıç |
+| 06 | [Deneyap Kart ile Tepki Süresi Ölçer: Kart Üstü Buton ve RGB LED ile Refleks Oyunu](deneyap/06-tepki-suresi-olcer/README.md) | Başlangıç |
+| 07 | [Deneyap Kart ile Elektronik Zar: Butona Bas, LED Sayıyı Göstersin](deneyap/07-elektronik-zar/README.md) | Başlangıç |
+| 08 | [Deneyap Kart ile Dokun Yansın: Dokunmatik Pin ve Alüminyum Folyo ile LED](deneyap/08-dokun-yansin/README.md) | Başlangıç |
+| 09 | [Deneyap Kart ile Çip Kaç Derece? İşlemci Sıcaklığı RGB LED Renginde](deneyap/09-cip-kac-derece/README.md) | Başlangıç |
+| 10 | [Deneyap Kart ile Çay Demlendi mi? Buton ve LED ile 15 Dakikalık Demleme Sayacı](deneyap/10-cay-demlendi-mi/README.md) | Başlangıç |
+| 11 | [Deneyap Kart ile Polis Çakarı: RGB LED ile Kırmızı Mavi Çakar ve Butonla Hız Seçimi](deneyap/11-polis-cakari/README.md) | Başlangıç |
+| 12 | [Deneyap Kart ile Tek LED'le Trafik Lambası: Yaya Butonu ve Durum Makinesi](deneyap/12-trafik-lambasi/README.md) | Başlangıç |
+| 13 | [Deneyap Kart ile Renk Komutu: Seri Port'a Renk Adını Yaz, RGB LED O Renge Dönsün](deneyap/13-renk-komutu/README.md) | Başlangıç |
+| 14 | [Deneyap Kart ile Mors Feneri: Seri Port'a Yazdığın Kelimeyi LED ile Mors Koduna Çevir](deneyap/14-mors-feneri/README.md) | Başlangıç |
+| 15 | [Deneyap Kart ile Bayram Işık Gösterisi: Butonla Değişen Üç Kırmızı Beyaz RGB LED Efekti](deneyap/15-bayram-isik-gosterisi/README.md) | Başlangıç |
+| 16 | [Deneyap Kart ile Pomodoro Işığı: 25 Dakika Çalışma, 5 Dakika Mola](deneyap/16-pomodoro-isigi/README.md) | Başlangıç |
+| 17 | [Deneyap Kart ile Gizli Vuruş Şifresi: Kısa ve Uzun Basışlarla Ritim Kilidi](deneyap/17-gizli-vurus-sifresi/README.md) | Başlangıç |
+| 18 | [Deneyap Kart ile Uyuyan Kart: Derin Uyku, Butonla Uyanma ve RTC Belleği](deneyap/18-uyuyan-kart/README.md) | Orta |
+| 19 | [Deneyap Kart ile Pil Ne Durumda? Li-Po Pil Gerilimini RGB LED ile Göster](deneyap/19-pil-ne-durumda/README.md) | Başlangıç |
+| 20 | [Deneyap Kart ile Meyve Piyanosu: Dokunmatik Pinler ve Pasif Buzzer ile Do Re Mi Fa](deneyap/20-meyve-piyanosu/README.md) | Orta |
+| 21 | [Deneyap Kart ile Akıllı Gece Lambası: LDR Modülüyle Karanlıkta Yumuşakça Yanan LED](deneyap/21-akilli-gece-lambasi/README.md) | Başlangıç |
+| 22 | [Deneyap Kart ile Potansiyometreyle Renk Çarkı: Düğmeyi Çevir, RGB LED Renk Değiştirsin](deneyap/22-potansiyometre-renk-carki/README.md) | Başlangıç |
+| 23 | [Deneyap Kart ile Oda İklim Lambası: DHT11 ile Sıcaklık ve Nem, Soğukta Mavi Sıcakta Kırmızı LED](deneyap/23-oda-iklim-lambasi/README.md) | Başlangıç |
+| 24 | [Deneyap Kart ile Beni Sula Saksısı: Toprak Nem Sensörü ve Kalibrasyonla Kuruyunca Yanıp Sönen LED](deneyap/24-beni-sula-saksisi/README.md) | Orta |
+| 25 | [Deneyap Kart ile Yağmur Habercisi: Yağmur Sensörü ve Buzzer ile İlk Damlada Çamaşırları Topla Uyarısı](deneyap/25-yagmur-habercisi/README.md) | Başlangıç |
 
-[![BlueGraysIoT](https://img.shields.io/badge/GitHub-BlueGraysIoT-00979D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yemreeke/BlueGraysIoT)
+</details>
 
-## Ücretsiz elektronik araçları · Free electronics tools
+<details>
+<summary><b>Temel Elektronik</b> (25)</summary>
 
-Uygulama indirmeden tarayıcıda kullanabilirsin · Use them in your browser, no install needed:
+| No | Proje | Seviye |
+|---|---|---|
+| 01 | [LED ve Direnç: İlk Devren](elektronik/01-led-ve-direnc-ile-ilk-devre-led-yakma/README.md) | Başlangıç |
+| 02 | [Butonla LED Yakma](elektronik/02-butonla-led-yakma-devresi-push-buton/README.md) | Başlangıç |
+| 03 | [Seri ve Paralel LED'ler](elektronik/03-seri-ve-paralel-led-baglantisi-devresi/README.md) | Başlangıç |
+| 04 | [Potansiyometre ile LED Kısma](elektronik/04-potansiyometre-ile-led-parlaklik-ayari/README.md) | Başlangıç |
+| 05 | [Gerilim Bölücü: LDR ile Parlaklık](elektronik/05-gerilim-bolucu-ldr-ile-parlaklik-devresi/README.md) | Başlangıç |
+| 06 | [Kondansatör: Yavaş Sönen LED](elektronik/06-kondansator-ile-yavas-sonen-led-devresi/README.md) | Başlangıç |
+| 07 | [Diyot: Tek Yönlü Yol](elektronik/07-diyot-nedir-tek-yonlu-akim-devresi/README.md) | Başlangıç |
+| 08 | [Butonlarla VE, VEYA](elektronik/08-butonlarla-ve-veya-mantik-kapisi-devresi/README.md) | Başlangıç |
+| 09 | [Vaviyen: İki Yerden Tek Lamba](elektronik/09-vaviyen-anahtar-baglantisi-iki-yerden-led/README.md) | Başlangıç |
+| 10 | [RGB LED ile Renk Karıştırma](elektronik/10-rgb-led-ile-renk-karistirma-devresi/README.md) | Başlangıç |
+| 11 | [Transistörlü Anahtar: Küçük Akımla LED Yakma](elektronik/11-transistorlu-anahtar-kucuk-akimla-led-yakma/README.md) | Başlangıç |
+| 12 | [Transistörlü Flip Flop: İki LED'li Flaşör Devresi](elektronik/12-transistorlu-flip-flop-iki-ledli-flasor/README.md) | Orta |
+| 13 | [Transistörlü Bellek: İki Butonlu Flip Flop Devresi](elektronik/13-transistorlu-bellek-iki-butonlu-flip-flop/README.md) | Orta |
+| 14 | [555 ile Flaşör: Yanıp Sönen LED Devresi](elektronik/14-555-ile-flasor-yanip-sonen-led-devresi/README.md) | Başlangıç |
+| 15 | [555 Zamanlayıcı: Butona Bas, 5 Saniye Yansın](elektronik/15-555-zamanlayici-butona-bas-5-saniye-yansin/README.md) | Başlangıç |
+| 16 | [555 ile Flip Flop: İki Butonlu Hafıza Devresi](elektronik/16-555-ile-flip-flop-iki-butonlu-hafiza-devresi/README.md) | Başlangıç |
+| 17 | [Temel Kapılar: AND, OR ve NOT Devresi](elektronik/17-temel-kapilar-and-or-ve-not-devresi/README.md) | Başlangıç |
+| 18 | [NAND ile Bütün Kapılar: Tek Entegre, Üç İşlem](elektronik/18-nand-ile-butun-kapilar-tek-entegre-uc-islem/README.md) | Başlangıç |
+| 19 | [SR Tutucu: İki NOR Kapısıyla 1 Bitlik Bellek](elektronik/19-sr-tutucu-iki-nor-kapisiyla-1-bitlik-bellek/README.md) | Başlangıç |
+| 20 | [D Flip Flop: 74HC74 ile 1 Bitlik Bellek](elektronik/20-d-flip-flop-74hc74-ile-1-bitlik-bellek/README.md) | Başlangıç |
+| 21 | [JK Flip Flop: CD4027 ile Dört Modlu Bellek](elektronik/21-jk-flip-flop-cd4027-ile-dort-modlu-bellek/README.md) | Orta |
+| 22 | [T Flip Flop: 74HC74 ile İkiye Bölücü Devre](elektronik/22-t-flip-flop-74hc74-ile-ikiye-bolucu-devre/README.md) | Orta |
+| 23 | [4017 ile Yürüyen Işık: Butonla İlerleyen 10 LED](elektronik/23-4017-ile-yuruyen-isik-butonla-ilerleyen-10-led/README.md) | Orta |
+| 24 | [555 ve 4017 ile Yürüyen Işık: Hızı Ayarlanan 10 LED](elektronik/24-555-ve-4017-ile-yuruyen-isik-hizi-ayarlanan-10/README.md) | Orta |
+| 25 | [LM317 ile Ayarlı Güç Kaynağı](elektronik/25-lm317-ile-ayarli-guc-kaynagi/README.md) | Başlangıç |
 
-- [Direnç renk kodu hesaplama](https://bluegrays.com/tr/araclar/direnc-renk-kodu) · [Resistor color code](https://bluegrays.com/en/tools/resistor-color-code)
-- [SMD direnç kodu](https://bluegrays.com/tr/araclar/smd-direnc-kodu) · [SMD resistor code](https://bluegrays.com/en/tools/smd-resistor-code)
-- [Seri paralel direnç hesaplama](https://bluegrays.com/tr/araclar/seri-paralel-direnc-hesaplama) · [Series parallel resistor calculator](https://bluegrays.com/en/tools/series-parallel-resistor-calculator)
-- [Ohm kanunu hesaplama](https://bluegrays.com/tr/araclar/ohm-kanunu-hesaplama)
-- [LED direnci hesaplama](https://bluegrays.com/tr/araclar/led-direnci-hesaplama)
-- [Gerilim bölücü hesaplama](https://bluegrays.com/tr/araclar/gerilim-bolucu-hesaplama)
-- [555 zamanlayıcı hesaplama](https://bluegrays.com/tr/araclar/555-zamanlayici-hesaplama)
-- [Transistör bacak bağlantıları](https://bluegrays.com/tr/araclar/transistor-bacak-baglantilari)
-- [Arduino, ESP32 ve Raspberry Pi pinout](https://bluegrays.com/tr/araclar/arduino-esp32-raspberry-pi-pinout)
-- [Tüm araçlar](https://bluegrays.com/tr/araclar) · [All tools](https://bluegrays.com/en/tools)
+</details>
 
-**Blog:** Arduino, ESP32 ve Pico rehberleri, sensör anlatımları ve sık hataların çözümleri için [BlueGrays Blog](https://bluegrays.com/tr/blog) · [English blog](https://bluegrays.com/en/blog)
+## Kodlar derleniyor mu?
 
----
-
-## Bu repodaki projeler · Projects in this repo
-
-Her klasör tek bir projedir: `.ino` kodu, devre şeması ve görseller içerir. Aynı projelerin güncel anlatımları, malzeme listeleri ve videoları [BlueGrays](https://bluegrays.com) uygulamasında.
-
-Each folder is a self-contained project with the `.ino` sketch, circuit diagram and images. Updated guides, parts lists and videos for the same projects are in the [BlueGrays](https://bluegrays.com) app.
-
-| Kategori · Category | Projeler · Projects |
-|---|---|
-| **LED ve animasyonlar · LED and animations** | 001–008, 039–040, 069–076 |
-| **Butonlar ve girişler · Buttons and inputs** | 009–010, 059–064 |
-| **Ses ve müzik · Sound and music** | 013–015, 026 |
-| **Sensörler · Sensors** (LDR, PIR, IR, alev, gaz, DHT11, NTC, TCRT5000) | 011–012, 016–018, 024–025, 050–055, 077–078 |
-| **Mesafe ve park sensörü · Distance and parking** | 027–028, 031 |
-| **LCD ekran · LCD displays** | 029–033, 044, 046, 056, 064 |
-| **7 segment gösterge · 7-segment display** | 041–043, 047–049 |
-| **220 V röle uygulamaları · 220 V relay projects** | 019–021 |
-| **Güvenlik · Security** (lazer, RFID, reed) | 022–023, 037–038, 053–054 |
-| **Kablosuz · Wireless** (Bluetooth, Arduino'dan Arduino'ya) | 034, 057–058 |
-| **Motorlar · Motors** (servo, step) | 035–036, 060, 067–068 |
-| **Saat · RTC clock** | 045–046, 048 |
-| **Özel klavyeler · Custom keyboards** | 065–066 |
-
-220 V ile çalışan projelerde dikkatli ol; şebeke gerilimi hayati tehlike taşır, bağlantıyı bilen birine yaptır.
-Projects that switch 220 V mains are dangerous; have the mains wiring done by someone qualified.
-
----
-
-## Nasıl kullanılır · How to use
+Evet. Her değişiklikte GitHub Actions bütün `.ino` dosyalarını kendi kartı için derler, `.py` dosyalarının söz dizimini denetler. Bilgisayarında çalıştırmak için:
 
 ```bash
-# Klonla · Clone
-git clone https://github.com/yemreeke/Arduino-Projeleri.git
-
-# Projeye gir · Open a project
-cd "Arduino-Projeleri/001 - Led Yakma"
-
-# .ino dosyasını Arduino IDE'de aç, devreyi kur ve yükle
-# Open the .ino file in Arduino IDE, build the circuit and upload
+sh scripts/kutuphaneler.sh          # kütüphaneler (arduino-cli gerekir)
+python3 scripts/derle.py arduino    # bir klasörü derle
 ```
 
-Devre kurulumu, malzeme listesi ve simülasyon videosu için projeyi [BlueGrays uygulamasında](https://bluegrays.com) aç.
-For the wiring guide, parts list and simulation video, open the project in the [BlueGrays app](https://bluegrays.com).
+## Katkı
 
----
+Hata mı buldun, bir kod sende çalışmadı mı? [Issue aç](https://github.com/yemreeke/Arduino-Projeleri/issues/new/choose). Düzeltme göndermek için [CONTRIBUTING.md](CONTRIBUTING.md) dosyasına bak.
 
-## Bağlantılar · Links
+## BlueGrays
 
-<div align="center">
+Bu depo [BlueGrays](https://bluegrays.com/tr) ekibinin açık kaynak proje arşivi. Uygulamada ve sitede 750'den fazla proje, adım adım kurulum, simülasyon videoları ve elektronik araçları var.
 
-| Platform | Bağlantı · Link |
-|---|---|
-| Web sitesi · Website | **[bluegrays.com](https://bluegrays.com)** |
-| Uygulamayı indir · Get the app | [bluegrays.app](https://bluegrays.app) |
-| App Store | [Arduino Projects · BlueGrays](https://apps.apple.com/tr/app/arduino-projects-bluegrays/id6502332602) |
-| Google Play | [com.bluegrays.ino](https://play.google.com/store/apps/details?id=com.bluegrays.ino) |
-| YouTube | [Arduino Projeleri oynatma listesi · playlist](https://www.youtube.com/playlist?list=PL-k0V4q-STNq9xRPwyVdV3su5cynRb_XB) |
-| Instagram | [@bluegraysapp](https://www.instagram.com/bluegraysapp/) |
-| TikTok | [@bluegraysapp](https://www.tiktok.com/@bluegraysapp) |
-| Forum | [bluegrays.com/forum](https://bluegrays.com/forum) |
+[<img height="48" src="app-store.png" alt="App Store'dan indir">](https://apps.apple.com/tr/app/arduino-projects-bluegrays/id6502332602)
+[<img height="48" src="google-play.png" alt="Google Play'den al">](https://play.google.com/store/apps/details?id=com.bluegrays.ino)
 
-</div>
+- **[BlueGraysIoT](https://github.com/yemreeke/BlueGraysIoT):** ESP32, ESP8266 ve Pico W kartlarını telefondan yönetmek için açık kaynak Arduino kütüphanemiz (MIT)
+- **[Elektronik araçları](https://bluegrays.com/tr/araclar):** direnç renk kodu, LED direnci, 555, gerilim bölücü
+- **[Blog](https://bluegrays.com/tr/blog)** · **[Forum](https://bluegrays.com/forum)** · **[YouTube](https://www.youtube.com/playlist?list=PL-k0V4q-STNq9xRPwyVdV3su5cynRb_XB)** · **[Instagram](https://www.instagram.com/bluegraysapp/)** · **[TikTok](https://www.tiktok.com/@bluegraysapp)**
 
----
+## Lisans
 
-## Yıldız geçmişi · Star history
-
-[![Star History Chart](https://api.star-history.com/svg?repos=yemreeke/Arduino-Projeleri&type=Date)](https://star-history.com/#yemreeke/Arduino-Projeleri&Date)
-
----
-
-## Lisans · License
-
-Bu repo açık kaynaktır, ayrıntılar [LICENSE.md](LICENSE.md) dosyasında.
-This repo is open source, see [LICENSE.md](LICENSE.md) for details.
-
----
-
-<div align="center">
-
-**Bu repo işine yaradıysa bir yıldız bırak · If this repo helped you, leave a star**
-
-[@yemreeke](https://github.com/yemreeke) · [BlueGrays](https://bluegrays.com)
-
-</div>
+[GPL-3.0](LICENSE.md)
