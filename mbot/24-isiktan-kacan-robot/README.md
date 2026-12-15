@@ -18,7 +18,7 @@ mBot bir gece kuşu gibi davranır: karanlıkta bekler, önüne el feneri tutulu
 
 ## Kod
 
-[`24-isiktan-kacan-robot.ino`](24-isiktan-kacan-robot.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+[`24-isiktan-kacan-robot.ino`](24-isiktan-kacan-robot.ino) · Kütüphaneler: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-isiktan-kacan-robot-d8608) · [Video](https://www.youtube.com/watch?v=kJgQGvN-T4E)
 
@@ -36,6 +36,6 @@ The mBot behaves like a night owl: it waits in the dark, and when a flashlight i
 |---|---|
 | mBot (mCore) | 1 |
 
-Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Step-by-step guide and troubleshooting: [bluegrays.com](https://bluegrays.com/en/projects/mbot-light-avoiding-robot-d8608)

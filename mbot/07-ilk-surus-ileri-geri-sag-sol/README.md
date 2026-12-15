@@ -18,7 +18,7 @@ mBot'un kartındaki butona basınca robot dört temel hareketi sırayla yapar: i
 
 ## Kod
 
-[`07-ilk-surus-ileri-geri-sag-sol.ino`](07-ilk-surus-ileri-geri-sag-sol.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+[`07-ilk-surus-ileri-geri-sag-sol.ino`](07-ilk-surus-ileri-geri-sag-sol.ino) · Kütüphaneler: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-ilk-surus-ileri-geri-sag-sol-d8550) · [Video](https://www.youtube.com/watch?v=24dB0LRZ3ss)
 
@@ -36,6 +36,6 @@ Press the button on the mBot's board and the robot does the four basic moves in 
 |---|---|
 | mBot (mCore) | 1 |
 
-Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Step-by-step guide and troubleshooting: [bluegrays.com](https://bluegrays.com/en/projects/mbot-first-drive-forward-backward-right-left-d8550)

@@ -18,7 +18,7 @@ mBot'un kartındaki butona basınca robot üç farklı hızla ileri gidip geri g
 
 ## Kod
 
-[`09-hiz-ayari-yavas-orta-hizli.ino`](09-hiz-ayari-yavas-orta-hizli.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+[`09-hiz-ayari-yavas-orta-hizli.ino`](09-hiz-ayari-yavas-orta-hizli.ino) · Kütüphaneler: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-hiz-ayari-yavas-orta-hizli-d8552) · [Video](https://www.youtube.com/watch?v=Zigj7H69O_0)
 
@@ -36,6 +36,6 @@ Press the button on the mBot's board and the robot drives forward and back at th
 |---|---|
 | mBot (mCore) | 1 |
 
-Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Step-by-step guide and troubleshooting: [bluegrays.com](https://bluegrays.com/en/projects/mbot-speed-levels-slow-medium-fast-d8552)

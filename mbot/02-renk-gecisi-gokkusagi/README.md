@@ -18,7 +18,7 @@ mBot'un kartındaki iki RGB LED gökkuşağının renkleri arasında yumuşakça
 
 ## Kod
 
-[`02-renk-gecisi-gokkusagi.ino`](02-renk-gecisi-gokkusagi.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+[`02-renk-gecisi-gokkusagi.ino`](02-renk-gecisi-gokkusagi.ino) · Kütüphaneler: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-renk-gecisi-gokkusagi-d8545) · [Video](https://www.youtube.com/watch?v=KcZLmUBgaw8)
 
@@ -36,6 +36,6 @@ The two RGB LEDs on the mBot's board fade smoothly through the colors of the rai
 |---|---|
 | mBot (mCore) | 1 |
 
-Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Step-by-step guide and troubleshooting: [bluegrays.com](https://bluegrays.com/en/projects/mbot-color-fade-rainbow-d8545)

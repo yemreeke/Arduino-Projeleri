@@ -18,7 +18,7 @@ mBot'un kızılötesi kumandasındaki sayı tuşları karttaki iki LED'in rengin
 
 ## Kod
 
-[`16-kumanda-renk-secme.ino`](16-kumanda-renk-secme.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+[`16-kumanda-renk-secme.ino`](16-kumanda-renk-secme.ino) · Kütüphaneler: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-kumanda-renk-secme-d8578) · [Video](https://www.youtube.com/watch?v=TJMTfTIQdjs)
 
@@ -36,6 +36,6 @@ The number keys on the mBot's infrared remote pick the color of the two LEDs on 
 |---|---|
 | mBot (mCore) | 1 |
 
-Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Step-by-step guide and troubleshooting: [bluegrays.com](https://bluegrays.com/en/projects/mbot-remote-color-picker-d8578)

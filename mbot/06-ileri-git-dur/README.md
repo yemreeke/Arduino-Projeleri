@@ -18,7 +18,7 @@ mBot'un kartındaki butona basınca robot bir saniye bekler, iki saniye düz ile
 
 ## Kod
 
-[`06-ileri-git-dur.ino`](06-ileri-git-dur.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+[`06-ileri-git-dur.ino`](06-ileri-git-dur.ino) · Kütüphaneler: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-ileri-git-dur-d8549) · [Video](https://www.youtube.com/watch?v=k2SkIMI7KKk)
 
@@ -36,6 +36,6 @@ Press the button on the mBot's board: the robot waits one second, drives straigh
 |---|---|
 | mBot (mCore) | 1 |
 
-Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Step-by-step guide and troubleshooting: [bluegrays.com](https://bluegrays.com/en/projects/mbot-drive-forward-and-stop-d8549)

@@ -18,7 +18,7 @@ mBot ışığı arar: olduğu yerde sekiz adımda tam tur döner, her adımda ı
 
 ## Kod
 
-[`23-isiga-giden-robot.ino`](23-isiga-giden-robot.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+[`23-isiga-giden-robot.ino`](23-isiga-giden-robot.ino) · Kütüphaneler: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-isiga-giden-robot-d8605) · [Video](https://www.youtube.com/watch?v=B5sQrO6SEcM)
 
@@ -36,6 +36,6 @@ The mBot looks for light: it turns a full circle on the spot in eight steps, rea
 |---|---|
 | mBot (mCore) | 1 |
 
-Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Step-by-step guide and troubleshooting: [bluegrays.com](https://bluegrays.com/en/projects/mbot-light-seeking-robot-d8605)
