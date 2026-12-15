@@ -4,6 +4,6 @@
 
 Kod · Code: [`024-hareket-sensoru-ile-hareket-algilayici.ino`](024-hareket-sensoru-ile-hareket-algilayici.ino)
 
-Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projects/hareket-sensoru-ile-hareket-algilayici) · [EN](https://bluegrays.com/en/projects/motion-detector-with-motion-sensor)
+Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projeler/hareket-sensoru-ile-hareket-algilayici) · [EN](https://bluegrays.com/en/projects/motion-detector-with-motion-sensor)
 
 [← Klasikler](../README.md)

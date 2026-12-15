@@ -20,7 +20,7 @@ Ekrandaki ateş böcekleri rastgele yerlerde yavaşça parlayıp söner. LED ekr
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/microbit-ates-bocegi-kavanozu-d8602) · [Video](https://www.youtube.com/watch?v=MSgLEWxfhVs)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/microbit-ates-bocegi-kavanozu-d8602) · [Video](https://www.youtube.com/watch?v=MSgLEWxfhVs)
 
 ---
 

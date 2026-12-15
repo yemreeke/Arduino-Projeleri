@@ -24,7 +24,7 @@ Modem ve internet olmadan telefonundan bir LED'i yönet. NodeMCU V3 kendi Wi-Fi 
 
 [`04-modemsiz-led-kontrolu-erisim-noktasi.ino`](04-modemsiz-led-kontrolu-erisim-noktasi.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp8266-modemsiz-led-kontrolu-erisim-noktasi-d8542) · [Video](https://www.youtube.com/watch?v=FRJoPqRoJRE)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp8266-modemsiz-led-kontrolu-erisim-noktasi-d8542) · [Video](https://www.youtube.com/watch?v=FRJoPqRoJRE)
 
 ---
 

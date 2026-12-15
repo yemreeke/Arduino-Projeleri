@@ -24,7 +24,7 @@ Kırmızı, sarı ve yeşil LED'lerle gerçek trafik ışığı mantığını ca
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/raspberry-pi-pico-trafik-lambasi-3-led-sirali-gp11-gp12-gp13-d8165) · [Video](https://www.youtube.com/watch?v=VNME2d6h_rQ)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/raspberry-pi-pico-trafik-lambasi-3-led-sirali-gp11-gp12-gp13-d8165) · [Video](https://www.youtube.com/watch?v=VNME2d6h_rQ)
 
 ---
 

@@ -23,7 +23,7 @@ Telefonundan yazdığın yazı Bluetooth ile **16x2 LCD** ekranda belirsin; inte
 
 [`24-bluetooth-ile-lcdye-yazi.ino`](24-bluetooth-ile-lcdye-yazi.ino) · Kütüphaneler: LiquidCrystal I2C
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp32-bluetooth-ile-lcdye-yazi-d8388) · [Video](https://www.youtube.com/watch?v=ZBAyANUbVYY)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp32-bluetooth-ile-lcdye-yazi-d8388) · [Video](https://www.youtube.com/watch?v=ZBAyANUbVYY)
 
 ---
 

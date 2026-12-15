@@ -25,7 +25,7 @@
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/raspberry-pi-pico-trafik-lambasi-4-mod-buton-secici-state-machine-gp11-13-gp4-d8173) · [Video](https://www.youtube.com/watch?v=nTYu5zJcsUU)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/raspberry-pi-pico-trafik-lambasi-4-mod-buton-secici-state-machine-gp11-13-gp4-d8173) · [Video](https://www.youtube.com/watch?v=nTYu5zJcsUU)
 
 ---
 

@@ -21,7 +21,7 @@ Bir jumper kablo ve bir parça alüminyum folyoyla Deneyap Kart'a dokunmatik dü
 
 [`08-dokun-yansin.ino`](08-dokun-yansin.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/deneyap-kart-ile-dokun-yansin-d8856)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/deneyap-kart-ile-dokun-yansin-d8856)
 
 ---
 

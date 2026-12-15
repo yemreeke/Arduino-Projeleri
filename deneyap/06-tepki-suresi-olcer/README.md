@@ -20,7 +20,7 @@ Deneyap Kart ile tepki süreni ölç. Kartın üstündeki LED kırmızı yanar, 
 
 [`06-tepki-suresi-olcer.ino`](06-tepki-suresi-olcer.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/deneyap-kart-ile-tepki-suresi-olcer-d8854)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/deneyap-kart-ile-tepki-suresi-olcer-d8854)
 
 ---
 

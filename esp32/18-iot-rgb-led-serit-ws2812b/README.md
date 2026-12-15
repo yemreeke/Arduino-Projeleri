@@ -23,7 +23,7 @@ Odanın ışığını telefondan yönet: rengi seç, parlaklığı ayarla, gökk
 
 [`18-iot-rgb-led-serit-ws2812b.ino`](18-iot-rgb-led-serit-ws2812b.ino) · Kütüphaneler: BlueGraysIoT, Adafruit NeoPixel
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp32-iot-rgb-led-serit-ws2812b-d8369) · [Video](https://www.youtube.com/watch?v=MydfCwPrqls)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp32-iot-rgb-led-serit-ws2812b-d8369) · [Video](https://www.youtube.com/watch?v=MydfCwPrqls)
 
 ---
 

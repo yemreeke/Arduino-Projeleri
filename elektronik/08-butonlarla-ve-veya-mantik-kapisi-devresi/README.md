@@ -22,7 +22,7 @@ Mantık kapılarını entegre kullanmadan, yalnızca butonlarla kur. İki buton 
 
 <img src="devre.webp" alt="Devre şeması" width="800">
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/butonlarla-ve-veya-mantik-kapisi-devresi-d8425)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/butonlarla-ve-veya-mantik-kapisi-devresi-d8425)
 
 ---
 

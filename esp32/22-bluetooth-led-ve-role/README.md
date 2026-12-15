@@ -25,7 +25,7 @@ Telefonundan Bluetooth ile bir **LED**'i ve bir **röle**yi aç, kapat; internet
 
 [`22-bluetooth-led-ve-role.ino`](22-bluetooth-led-ve-role.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp32-bluetooth-led-ve-role-d8384) · [Video](https://www.youtube.com/watch?v=Rxvujjmmrxs)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp32-bluetooth-led-ve-role-d8384) · [Video](https://www.youtube.com/watch?v=Rxvujjmmrxs)
 
 ---
 

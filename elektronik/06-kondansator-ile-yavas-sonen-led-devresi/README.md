@@ -24,7 +24,7 @@ Butonu bıraktığında LED birden sönmesin, birkaç saniyede yavaşça karars�
 
 <img src="devre.webp" alt="Devre şeması" width="800">
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/kondansator-ile-yavas-sonen-led-devresi-d8423)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/kondansator-ile-yavas-sonen-led-devresi-d8423)
 
 ---
 

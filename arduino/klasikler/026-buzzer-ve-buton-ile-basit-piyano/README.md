@@ -4,6 +4,6 @@
 
 Kod · Code: [`026-buzzer-ve-buton-ile-basit-piyano.ino`](026-buzzer-ve-buton-ile-basit-piyano.ino)
 
-Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projects/buzzer-ve-buton-ile-basit-piyano) · [EN](https://bluegrays.com/en/projects/simple-piano-with-buzzer-and-button)
+Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projeler/buzzer-ve-buton-ile-basit-piyano) · [EN](https://bluegrays.com/en/projects/simple-piano-with-buzzer-and-button)
 
 [← Klasikler](../README.md)

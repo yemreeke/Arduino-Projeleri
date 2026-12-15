@@ -20,7 +20,7 @@ Ekranda alevi titreyen bir mum yanar. Mikrofona doğru üfle: alev söner (**sou
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/microbit-mum-ufle-mikrofonla-sonen-alev-d8588) · [Video](https://www.youtube.com/watch?v=ZnmwUcqHntQ)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/microbit-mum-ufle-mikrofonla-sonen-alev-d8588) · [Video](https://www.youtube.com/watch?v=ZnmwUcqHntQ)
 
 ---
 

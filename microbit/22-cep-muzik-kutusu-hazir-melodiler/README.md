@@ -20,7 +20,7 @@ B butonu bir sonraki melodiye, A bir öncekine geçer; her melodinin ekranda ken
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/microbit-cep-muzik-kutusu-hazir-melodiler-d8601) · [Video](https://www.youtube.com/watch?v=DUHDySGTT1w)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/microbit-cep-muzik-kutusu-hazir-melodiler-d8601) · [Video](https://www.youtube.com/watch?v=DUHDySGTT1w)
 
 ---
 

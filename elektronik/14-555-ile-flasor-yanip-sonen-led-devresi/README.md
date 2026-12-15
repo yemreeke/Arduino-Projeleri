@@ -26,7 +26,7 @@ Kod yok, kart yok: tek bir **NE555** entegresi, üç direnç ve iki kondansatör
 
 <img src="devre.webp" alt="Devre şeması" width="800">
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/555-ile-flasor-yanip-sonen-led-devresi-d8403)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/555-ile-flasor-yanip-sonen-led-devresi-d8403)
 
 ---
 

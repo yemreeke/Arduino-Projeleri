@@ -22,7 +22,7 @@ LED'in parlaklığını bir mili çevirerek ayarla. **Potansiyometre** ayarlanab
 
 <img src="devre.webp" alt="Devre şeması" width="800">
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/potansiyometre-ile-led-parlaklik-ayari-d8421)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/potansiyometre-ile-led-parlaklik-ayari-d8421)
 
 ---
 

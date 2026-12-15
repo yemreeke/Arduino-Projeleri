@@ -20,7 +20,7 @@ Deneyap Kart'a bilgisayardan renk komutu ver. Seri Port Ekranı'na kirmizi, yesi
 
 [`13-renk-komutu.ino`](13-renk-komutu.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/deneyap-kart-ile-renk-komutu-d8861)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/deneyap-kart-ile-renk-komutu-d8861)
 
 ---
 

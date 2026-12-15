@@ -20,7 +20,7 @@ Ekranın üstündeki altın rengi logoya dokun: micro:bit kıkırdar ve yüzü s
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/microbit-gidiklanan-kart-dokunmatik-logo-d8560) · [Video](https://www.youtube.com/watch?v=iW1b4y2Ke_0)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/microbit-gidiklanan-kart-dokunmatik-logo-d8560) · [Video](https://www.youtube.com/watch?v=iW1b4y2Ke_0)
 
 ---
 

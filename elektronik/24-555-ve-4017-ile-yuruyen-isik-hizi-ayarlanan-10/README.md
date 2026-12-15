@@ -26,7 +26,7 @@ Yürüyen ışığı butondan kurtar: **NE555** saat darbelerini kendi üretir, 
 
 <img src="devre.webp" alt="Devre şeması" width="800">
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/555-ve-4017-ile-yuruyen-isik-hizi-ayarlanan-10-led-d8441)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/555-ve-4017-ile-yuruyen-isik-hizi-ayarlanan-10-led-d8441)
 
 ---
 

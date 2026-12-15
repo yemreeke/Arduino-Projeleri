@@ -23,7 +23,7 @@
 
 <img src="devre.webp" alt="Devre şeması" width="800">
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/sr-tutucu-iki-nor-kapisiyla-1-bitlik-bellek-d8408)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/sr-tutucu-iki-nor-kapisiyla-1-bitlik-bellek-d8408)
 
 ---
 

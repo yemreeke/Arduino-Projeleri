@@ -20,7 +20,7 @@ mBot'un kartındaki ışık sensörü ortam ışığını ölçer. Ortam kararı
 
 [`11-karanlik-alarmi.ino`](11-karanlik-alarmi.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/mbot-karanlik-alarmi-d8573) · [Video](https://www.youtube.com/watch?v=91BJmFk_qCU)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-karanlik-alarmi-d8573) · [Video](https://www.youtube.com/watch?v=91BJmFk_qCU)
 
 ---
 

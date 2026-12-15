@@ -20,7 +20,7 @@ mBot'un kartındaki butona her basışta buzzer sıradaki melodiyi çalar. Üç 
 
 [`05-butonla-melodi-secici.ino`](05-butonla-melodi-secici.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/mbot-butonla-melodi-secici-d8548) · [Video](https://www.youtube.com/watch?v=PuqRCVp7trQ)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-butonla-melodi-secici-d8548) · [Video](https://www.youtube.com/watch?v=PuqRCVp7trQ)
 
 ---
 

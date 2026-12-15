@@ -25,7 +25,7 @@ Pico ile ilk input projesi: buton okuma! Butona basıldıkça LED yanar, bırak�
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/raspberry-pi-pico-buton-ile-led-yakma-push-gp14-gp2-d8170) · [Video](https://www.youtube.com/watch?v=q4e-FOqi_O8)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/raspberry-pi-pico-buton-ile-led-yakma-push-gp14-gp2-d8170) · [Video](https://www.youtube.com/watch?v=q4e-FOqi_O8)
 
 ---
 

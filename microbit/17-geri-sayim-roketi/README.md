@@ -20,7 +20,7 @@ B butonuna bas: ekran 9'dan 1'e geri sayar, her saniye bir tik sesi duyulur. Say
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/microbit-geri-sayim-roketi-d8585) · [Video](https://www.youtube.com/watch?v=WPBhFf4ku8Y)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/microbit-geri-sayim-roketi-d8585) · [Video](https://www.youtube.com/watch?v=WPBhFf4ku8Y)
 
 ---
 

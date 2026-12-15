@@ -23,7 +23,7 @@ Bir D flip flop'un çıkışını kendi girişine geri bağla, **T flip flop** o
 
 <img src="devre.webp" alt="Devre şeması" width="800">
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/t-flip-flop-74hc74-ile-ikiye-bolucu-devre-d8411)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/t-flip-flop-74hc74-ile-ikiye-bolucu-devre-d8411)
 
 ---
 

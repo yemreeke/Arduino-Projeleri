@@ -24,7 +24,7 @@ Evdeki televizyon kumandasının her tuşu, gözle görülmeyen bir ışıkla gi
 
 [`16-ir-alici-ve-kumanda-deger-okuma.ino`](16-ir-alici-ve-kumanda-deger-okuma.ino) · Kütüphaneler: IRremote
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/ir-alici-ve-kumanda-deger-okuma) · [Video](https://www.youtube.com/watch?v=DP2AiGwtLsU)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/ir-alici-ve-kumanda-deger-okuma) · [Video](https://www.youtube.com/watch?v=DP2AiGwtLsU)
 
 ---
 

@@ -24,7 +24,7 @@ Telefonunun tarayıcısındaki renk seçiciden bir renk seç, RGB LED o renkte y
 
 [`07-web-rgb-renk-secici.ino`](07-web-rgb-renk-secici.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp8266-web-rgb-renk-secici-d8555) · [Video](https://www.youtube.com/watch?v=MWgxs5e-2Dw)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp8266-web-rgb-renk-secici-d8555) · [Video](https://www.youtube.com/watch?v=MWgxs5e-2Dw)
 
 ---
 

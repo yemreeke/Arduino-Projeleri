@@ -28,7 +28,7 @@ Telefondaki iki anahtarla bir **LED**'i ve bir **röle**yi Bluetooth üzerinden 
 
 [`24-hc05-bluetooth-led-ve-role.ino`](24-hc05-bluetooth-led-ve-role.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/arduino-uno-hc05-bluetooth-led-ve-role-d8668) · [Video](https://www.youtube.com/watch?v=UV1pmF8qUI8)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/arduino-uno-hc05-bluetooth-led-ve-role-d8668) · [Video](https://www.youtube.com/watch?v=UV1pmF8qUI8)
 
 ---
 

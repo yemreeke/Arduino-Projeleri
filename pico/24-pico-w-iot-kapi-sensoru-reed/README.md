@@ -24,7 +24,7 @@ Kapı ya da pencere açık mı kaldı? Nerede olursan ol telefondan bak. Bu proj
 
 [`24-pico-w-iot-kapi-sensoru-reed.ino`](24-pico-w-iot-kapi-sensoru-reed.ino) · Kütüphaneler: BlueGraysIoT
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/pico-w-iot-kapi-sensoru-reed-d8370) · [Video](https://www.youtube.com/watch?v=SA7rE3mL51U)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/pico-w-iot-kapi-sensoru-reed-d8370) · [Video](https://www.youtube.com/watch?v=SA7rE3mL51U)
 
 ---
 

@@ -24,7 +24,7 @@
 
 [`08-rgb-led-kontrolu.ino`](08-rgb-led-kontrolu.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp32-rgb-led-kontrolu) · [Video](https://www.youtube.com/watch?v=TDEZJLsgmAo)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp32-rgb-led-kontrolu) · [Video](https://www.youtube.com/watch?v=TDEZJLsgmAo)
 
 ---
 

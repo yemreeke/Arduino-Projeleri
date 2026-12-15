@@ -25,7 +25,7 @@
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/raspberry-pi-pico-2-buton-2-led-bagimsiz-kontrol-gp12-13-gp4-5-d8172) · [Video](https://www.youtube.com/watch?v=4GchcFLR3ig)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/raspberry-pi-pico-2-buton-2-led-bagimsiz-kontrol-gp12-13-gp4-5-d8172) · [Video](https://www.youtube.com/watch?v=4GchcFLR3ig)
 
 ---
 

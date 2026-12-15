@@ -24,7 +24,7 @@
 
 <img src="devre.webp" alt="Devre şeması" width="800">
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/transistorlu-bellek-iki-butonlu-flip-flop-devresi-d8402)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/transistorlu-bellek-iki-butonlu-flip-flop-devresi-d8402)
 
 ---
 

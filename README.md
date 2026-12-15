@@ -338,7 +338,7 @@ Bu depo [BlueGrays](https://bluegrays.com/tr) ekibinin açık kaynak proje arşi
 
 - **[BlueGraysIoT](https://github.com/yemreeke/BlueGraysIoT):** ESP32, ESP8266 ve Pico W kartlarını telefondan yönetmek için açık kaynak Arduino kütüphanemiz (MIT)
 - **[Elektronik araçları](https://bluegrays.com/tr/araclar):** direnç renk kodu, LED direnci, 555, gerilim bölücü
-- **[Blog](https://bluegrays.com/tr/blog)** · **[Forum](https://bluegrays.com/forum)** · **[YouTube](https://www.youtube.com/playlist?list=PL-k0V4q-STNq9xRPwyVdV3su5cynRb_XB)** · **[Instagram](https://www.instagram.com/bluegraysapp/)** · **[TikTok](https://www.tiktok.com/@bluegraysapp)**
+- **[Blog](https://bluegrays.com/tr/blog)** · **[Forum](https://bluegrays.com/tr/forum)** · **[YouTube](https://www.youtube.com/playlist?list=PL-k0V4q-STNq9xRPwyVdV3su5cynRb_XB)** · **[Instagram](https://www.instagram.com/bluegraysapp/)** · **[TikTok](https://www.tiktok.com/@bluegraysapp)**
 
 ## Lisans
 

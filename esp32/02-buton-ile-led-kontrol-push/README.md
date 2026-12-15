@@ -25,7 +25,7 @@ Butona basılı tutulduğunda LED yanar, bırakıldığında söner. ESP32'nin d
 
 [`02-buton-ile-led-kontrol-push.ino`](02-buton-ile-led-kontrol-push.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp32-buton-ile-led-kontrol-push) · [Video](https://www.youtube.com/watch?v=kNTAeEXfRNA)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp32-buton-ile-led-kontrol-push) · [Video](https://www.youtube.com/watch?v=kNTAeEXfRNA)
 
 ---
 

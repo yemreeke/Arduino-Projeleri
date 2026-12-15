@@ -23,7 +23,7 @@ Web sayfasındaki yuvarlak zil düğmesine dokun, breadboard'daki buzzer iki kez
 
 [`10-web-kapi-zili.ino`](10-web-kapi-zili.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp8266-web-kapi-zili-d8565) · [Video](https://www.youtube.com/watch?v=kS8D7I2t95c)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp8266-web-kapi-zili-d8565) · [Video](https://www.youtube.com/watch?v=kS8D7I2t95c)
 
 ---
 

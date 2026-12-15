@@ -24,7 +24,7 @@ Polis çakar projesinin ritmik varyasyonu: 3 burst flip-flop! Devre aynı (GP11 
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/raspberry-pi-pico-3lu-polis-cakar-3-burst-flip-flop-2-led-gp11-gp12-d8168) · [Video](https://www.youtube.com/watch?v=xKdFjiLmp3s)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/raspberry-pi-pico-3lu-polis-cakar-3-burst-flip-flop-2-led-gp11-gp12-d8168) · [Video](https://www.youtube.com/watch?v=xKdFjiLmp3s)
 
 ---
 

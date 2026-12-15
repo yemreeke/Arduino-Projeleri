@@ -6,6 +6,6 @@ Kod · Code: [`077-tcrt5000-kullanimi-mesafe-olcme.ino`](077-tcrt5000-kullanimi-
 
 Kütüphaneler · Libraries: LiquidCrystal I2C
 
-Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projects/tcrt5000-kullanimi-mesafe-olcme) · [EN](https://bluegrays.com/en/projects/tcrt5000-distance-measurement)
+Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projeler/tcrt5000-kullanimi-mesafe-olcme) · [EN](https://bluegrays.com/en/projects/tcrt5000-distance-measurement)
 
 [← Klasikler](../README.md)

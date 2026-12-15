@@ -20,7 +20,7 @@ Ders çalışırken Deneyap Kart zamanı senin yerine tutsun. Butona kısa bas: 
 
 [`16-pomodoro-isigi.ino`](16-pomodoro-isigi.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/deneyap-kart-ile-pomodoro-isigi-d8864)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/deneyap-kart-ile-pomodoro-isigi-d8864)
 
 ---
 

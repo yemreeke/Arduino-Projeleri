@@ -27,7 +27,7 @@ Arabalardaki geri park sensörünü masana getir! Raspberry Pi Pico, HC-SR04 ult
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/raspberry-pi-pico-park-sensoru-hc-sr04-3-led-buzzer-d8186) · [Video](https://www.youtube.com/watch?v=eT4tu_EW1TE)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/raspberry-pi-pico-park-sensoru-hc-sr04-3-led-buzzer-d8186) · [Video](https://www.youtube.com/watch?v=eT4tu_EW1TE)
 
 ---
 

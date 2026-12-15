@@ -4,6 +4,6 @@
 
 Kod · Code: [`022-lazerli-uyari-sistemi.ino`](022-lazerli-uyari-sistemi.ino)
 
-Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projects/lazerli-uyari-sistemi) · [EN](https://bluegrays.com/en/projects/laser-warning-system)
+Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projeler/lazerli-uyari-sistemi) · [EN](https://bluegrays.com/en/projects/laser-warning-system)
 
 [← Klasikler](../README.md)

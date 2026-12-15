@@ -20,7 +20,7 @@ A butonu mutlu, B butonu üzgün, ikisi birlikte şaşkın yüz gösterir; beş 
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/microbit-ruh-hali-rozeti-a-b-butonlari-d8559) · [Video](https://www.youtube.com/watch?v=0it2a5wxPTc)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/microbit-ruh-hali-rozeti-a-b-butonlari-d8559) · [Video](https://www.youtube.com/watch?v=0it2a5wxPTc)
 
 ---
 

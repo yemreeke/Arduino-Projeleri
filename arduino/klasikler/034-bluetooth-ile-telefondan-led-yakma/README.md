@@ -4,6 +4,6 @@
 
 Kod · Code: [`034-bluetooth-ile-telefondan-led-yakma.ino`](034-bluetooth-ile-telefondan-led-yakma.ino)
 
-Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projects/bluetooth-ile-telefondan-led-yakma) · [EN](https://bluegrays.com/en/projects/control-an-led-from-your-phone-via-bluetooth)
+Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projeler/bluetooth-ile-telefondan-led-yakma) · [EN](https://bluegrays.com/en/projects/control-an-led-from-your-phone-via-bluetooth)
 
 [← Klasikler](../README.md)

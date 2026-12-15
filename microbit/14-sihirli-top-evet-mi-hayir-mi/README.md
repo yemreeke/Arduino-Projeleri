@@ -20,7 +20,7 @@ Aklından bir soru geçir ve kartı salla: top bir süre düşünür, sonra evet
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/microbit-sihirli-top-evet-mi-hayir-mi-d8572) · [Video](https://www.youtube.com/watch?v=Z3A475NYuNs)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/microbit-sihirli-top-evet-mi-hayir-mi-d8572) · [Video](https://www.youtube.com/watch?v=Z3A475NYuNs)
 
 ---
 

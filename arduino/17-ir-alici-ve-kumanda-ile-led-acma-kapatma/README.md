@@ -26,7 +26,7 @@ Koltuktan kalkmadan üç ayrı lambayı yönetmek gibi: kumandanın 1, 2 ve 3 tu
 
 [`17-ir-alici-ve-kumanda-ile-led-acma-kapatma.ino`](17-ir-alici-ve-kumanda-ile-led-acma-kapatma.ino) · Kütüphaneler: IRremote
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/ir-alici-ve-kumanda-ile-led-acma-kapatma) · [Video](https://www.youtube.com/watch?v=du_qiTjbRz8)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/ir-alici-ve-kumanda-ile-led-acma-kapatma) · [Video](https://www.youtube.com/watch?v=du_qiTjbRz8)
 
 ---
 

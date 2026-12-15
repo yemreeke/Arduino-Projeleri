@@ -6,6 +6,6 @@ Kod · Code: [`069-ws2812b-kullanimi.ino`](069-ws2812b-kullanimi.ino)
 
 Kütüphaneler · Libraries: FastLED
 
-Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projects/ws2812b-kullanimi) · [EN](https://bluegrays.com/en/projects/using-a-ws2812b-led-strip)
+Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projeler/ws2812b-kullanimi) · [EN](https://bluegrays.com/en/projects/using-a-ws2812b-led-strip)
 
 [← Klasikler](../README.md)

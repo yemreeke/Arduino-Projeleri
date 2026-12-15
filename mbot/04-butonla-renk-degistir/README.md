@@ -20,7 +20,7 @@ mBot'un kartındaki butona her basışta iki RGB LED sıradaki renge geçer: kı
 
 [`04-butonla-renk-degistir.ino`](04-butonla-renk-degistir.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/mbot-butonla-renk-degistir-d8547) · [Video](https://www.youtube.com/watch?v=MfNlAoky0ks)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-butonla-renk-degistir-d8547) · [Video](https://www.youtube.com/watch?v=MfNlAoky0ks)
 
 ---
 

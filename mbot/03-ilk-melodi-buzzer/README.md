@@ -20,7 +20,7 @@ mBot'un kartındaki buzzer bilinen bir çocuk şarkısının (Daha Dün Annemizi
 
 [`03-ilk-melodi-buzzer.ino`](03-ilk-melodi-buzzer.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/mbot-ilk-melodi-buzzer-d8546) · [Video](https://www.youtube.com/watch?v=s6es9zWjOMc)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-ilk-melodi-buzzer-d8546) · [Video](https://www.youtube.com/watch?v=s6es9zWjOMc)
 
 ---
 

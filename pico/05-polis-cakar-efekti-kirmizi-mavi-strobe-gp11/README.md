@@ -24,7 +24,7 @@ Polis aracının çakar tepe lambasını Raspberry Pi Pico ile en basit hâliyle
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/raspberry-pi-pico-polis-cakar-efekti-kirmizi-mavi-strobe-gp11-gp12-d8166) · [Video](https://www.youtube.com/watch?v=8gqR7_eyH5U)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/raspberry-pi-pico-polis-cakar-efekti-kirmizi-mavi-strobe-gp11-gp12-d8166) · [Video](https://www.youtube.com/watch?v=8gqR7_eyH5U)
 
 ---
 

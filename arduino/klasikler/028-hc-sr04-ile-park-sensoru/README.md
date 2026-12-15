@@ -4,6 +4,6 @@
 
 Kod · Code: [`028-hc-sr04-ile-park-sensoru.ino`](028-hc-sr04-ile-park-sensoru.ino)
 
-Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projects/hc-sr04-ile-park-sensoru) · [EN](https://bluegrays.com/en/projects/parking-sensor-with-hc-sr04)
+Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projeler/hc-sr04-ile-park-sensoru) · [EN](https://bluegrays.com/en/projects/parking-sensor-with-hc-sr04)
 
 [← Klasikler](../README.md)

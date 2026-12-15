@@ -20,7 +20,7 @@ mBot hızını ölçer: butona basınca LED'ler söner, rastgele bir süre sonra
 
 [`22-refleks-oyunu.ino`](22-refleks-oyunu.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/mbot-refleks-oyunu-d8603) · [Video](https://www.youtube.com/watch?v=Hlv-ap5Bi4A)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-refleks-oyunu-d8603) · [Video](https://www.youtube.com/watch?v=Hlv-ap5Bi4A)
 
 ---
 

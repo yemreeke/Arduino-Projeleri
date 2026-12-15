@@ -26,7 +26,7 @@ HC-SR04 ultrasonik sensör, gönderdiği ses dalgasının nesneye çarpıp geri 
 
 [`10-hc-sr04-ultrasonik-mesafe-olcer.ino`](10-hc-sr04-ultrasonik-mesafe-olcer.ino) · Kütüphaneler: LiquidCrystal I2C
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp32-hc-sr04-ultrasonik-mesafe-olcer-d126) · [Video](https://www.youtube.com/watch?v=uuPbdbAru8Y)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp32-hc-sr04-ultrasonik-mesafe-olcer-d126) · [Video](https://www.youtube.com/watch?v=uuPbdbAru8Y)
 
 ---
 

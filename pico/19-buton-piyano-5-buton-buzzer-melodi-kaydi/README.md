@@ -24,7 +24,7 @@ Beş butonlu bir mini piyano, üstelik çaldığını hatırlıyor! Raspberry Pi
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/raspberry-pi-pico-buton-piyano-5-buton-buzzer-melodi-kaydi-d8187) · [Video](https://www.youtube.com/watch?v=Mj2BVbeicNk)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/raspberry-pi-pico-buton-piyano-5-buton-buzzer-melodi-kaydi-d8187) · [Video](https://www.youtube.com/watch?v=Mj2BVbeicNk)
 
 ---
 

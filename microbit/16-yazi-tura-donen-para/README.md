@@ -20,7 +20,7 @@ Altın logoya dokun: para ekranda döner ve yazı ya da tura gelir. Sonucu **ran
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/microbit-yazi-tura-donen-para-d8584) · [Video](https://www.youtube.com/watch?v=0U9KURuillk)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/microbit-yazi-tura-donen-para-d8584) · [Video](https://www.youtube.com/watch?v=0U9KURuillk)
 
 ---
 

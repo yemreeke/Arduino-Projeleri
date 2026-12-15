@@ -20,7 +20,7 @@ Adın micro:bit'in LED ekranında sağdan sola kayar, ardından gülen yüz gör
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/microbit-isim-rozeti-kayan-yazi-d8557) · [Video](https://www.youtube.com/watch?v=yB_cLBzNMng)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/microbit-isim-rozeti-kayan-yazi-d8557) · [Video](https://www.youtube.com/watch?v=yB_cLBzNMng)
 
 ---
 

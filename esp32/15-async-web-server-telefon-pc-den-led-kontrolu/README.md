@@ -25,7 +25,7 @@ Bu projede ESP32'yi aynı Wi-Fi ağındaki telefonunuzdan veya bilgisayarınızd
 
 [`15-async-web-server-telefon-pc-den-led-kontrolu.ino`](15-async-web-server-telefon-pc-den-led-kontrolu.ino) · Kütüphaneler: LiquidCrystal I2C, Async TCP, ESP Async WebServer
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp32-async-web-server-telefon-pc-den-led-kontrolu-d139) · [Video](https://www.youtube.com/watch?v=Bqo14hCXFAk)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp32-async-web-server-telefon-pc-den-led-kontrolu-d139) · [Video](https://www.youtube.com/watch?v=Bqo14hCXFAk)
 
 ---
 

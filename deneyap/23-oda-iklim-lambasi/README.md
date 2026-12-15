@@ -22,7 +22,7 @@ Odanın havasını renkle gösteren bir lamba yap. DHT11 sıcaklık ve nem sens�
 
 [`23-oda-iklim-lambasi.ino`](23-oda-iklim-lambasi.ino) · Kütüphaneler: DHT sensor library
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/deneyap-kart-ile-oda-iklim-lambasi-d8871)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/deneyap-kart-ile-oda-iklim-lambasi-d8871)
 
 ---
 

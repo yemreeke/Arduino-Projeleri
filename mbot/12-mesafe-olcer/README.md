@@ -20,7 +20,7 @@ mBot'un önündeki ultrasonik sensör karşısındaki cismin uzaklığını öl�
 
 [`12-mesafe-olcer.ino`](12-mesafe-olcer.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/mbot-mesafe-olcer-d8574) · [Video](https://www.youtube.com/watch?v=eE40CgF5-nA)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-mesafe-olcer-d8574) · [Video](https://www.youtube.com/watch?v=eE40CgF5-nA)
 
 ---
 

@@ -23,7 +23,7 @@ Telefon tuşlarına benzeyen 12 tuşlu bir tuş takımında hangi tuşa bastığ
 
 [`22-3x4-keypad-kullanim.ino`](22-3x4-keypad-kullanim.ino) · Kütüphaneler: Keypad
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/3x4-keypad-kullanim) · [Video](https://www.youtube.com/watch?v=KM4mK-XBvmg)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/3x4-keypad-kullanim) · [Video](https://www.youtube.com/watch?v=KM4mK-XBvmg)
 
 ---
 

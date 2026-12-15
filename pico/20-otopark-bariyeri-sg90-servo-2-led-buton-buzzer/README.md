@@ -27,7 +27,7 @@ Site girişlerindeki kollu bariyerin küçük modeli! Raspberry Pi Pico, butona 
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/raspberry-pi-pico-otopark-bariyeri-sg90-servo-2-led-buton-buzzer-d8188) · [Video](https://www.youtube.com/watch?v=W478JgInqcs)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/raspberry-pi-pico-otopark-bariyeri-sg90-servo-2-led-buton-buzzer-d8188) · [Video](https://www.youtube.com/watch?v=W478JgInqcs)
 
 ---
 

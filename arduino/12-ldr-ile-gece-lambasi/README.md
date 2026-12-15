@@ -26,7 +26,7 @@ Hava karardığında kendiliğinden yanan, sabah olunca sönen küçük bir gece
 
 [`12-ldr-ile-gece-lambasi.ino`](12-ldr-ile-gece-lambasi.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/ldr-ile-gece-lambasi) · [Video](https://www.youtube.com/watch?v=9B-cobmnvcg)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/ldr-ile-gece-lambasi) · [Video](https://www.youtube.com/watch?v=9B-cobmnvcg)
 
 ---
 

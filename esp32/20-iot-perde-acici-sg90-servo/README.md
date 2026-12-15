@@ -23,7 +23,7 @@ Telefondaki + ve − düğmelerine dokun, servo aynı anda o açıya dönsün: m
 
 [`20-iot-perde-acici-sg90-servo.ino`](20-iot-perde-acici-sg90-servo.ino) · Kütüphaneler: BlueGraysIoT, ESP32Servo
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp32-iot-perde-acici-sg90-servo-d8366) · [Video](https://www.youtube.com/watch?v=Cx1t1qF1WzU)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp32-iot-perde-acici-sg90-servo-d8366) · [Video](https://www.youtube.com/watch?v=Cx1t1qF1WzU)
 
 ---
 

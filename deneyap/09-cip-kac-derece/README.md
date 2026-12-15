@@ -20,7 +20,7 @@ Deneyap Kart'ın işlemci çipinin içinde küçük bir sıcaklık sensörü var
 
 [`09-cip-kac-derece.ino`](09-cip-kac-derece.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/deneyap-kart-ile-cip-kac-derece-d8857)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/deneyap-kart-ile-cip-kac-derece-d8857)
 
 ---
 

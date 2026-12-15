@@ -20,7 +20,7 @@ mBot'un kartındaki iki RGB LED gökkuşağının renkleri arasında yumuşakça
 
 [`02-renk-gecisi-gokkusagi.ino`](02-renk-gecisi-gokkusagi.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/mbot-renk-gecisi-gokkusagi-d8545) · [Video](https://www.youtube.com/watch?v=KcZLmUBgaw8)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-renk-gecisi-gokkusagi-d8545) · [Video](https://www.youtube.com/watch?v=KcZLmUBgaw8)
 
 ---
 

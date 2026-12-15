@@ -20,7 +20,7 @@ mBot'un kartındaki butona basınca robot yerde bir kare çizer: bir kenar boyun
 
 [`08-kare-cizen-robot.ino`](08-kare-cizen-robot.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/mbot-kare-cizen-robot-d8551) · [Video](https://www.youtube.com/watch?v=-dJ8anNSE9w)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-kare-cizen-robot-d8551) · [Video](https://www.youtube.com/watch?v=-dJ8anNSE9w)
 
 ---
 

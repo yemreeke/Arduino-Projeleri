@@ -20,7 +20,7 @@ mBot'un kartındaki butona basınca robot dört temel hareketi sırayla yapar: i
 
 [`07-ilk-surus-ileri-geri-sag-sol.ino`](07-ilk-surus-ileri-geri-sag-sol.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/mbot-ilk-surus-ileri-geri-sag-sol-d8550) · [Video](https://www.youtube.com/watch?v=24dB0LRZ3ss)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-ilk-surus-ileri-geri-sag-sol-d8550) · [Video](https://www.youtube.com/watch?v=24dB0LRZ3ss)
 
 ---
 

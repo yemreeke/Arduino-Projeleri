@@ -24,7 +24,7 @@ Odanın sıcaklığı son iki dakikada nasıl değişti? Raspberry Pi Pico, DHT2
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/raspberry-pi-pico-mini-hava-istasyonu-dht22-oled-grafik-d8191) · [Video](https://www.youtube.com/watch?v=o-WVy5ZbrCM)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/raspberry-pi-pico-mini-hava-istasyonu-dht22-oled-grafik-d8191) · [Video](https://www.youtube.com/watch?v=o-WVy5ZbrCM)
 
 ---
 

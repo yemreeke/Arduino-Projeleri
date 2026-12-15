@@ -25,7 +25,7 @@ Odan kaç derece, hava nemli mi, kuru mu? DHT11 sensörü sıcaklığı ve nemi 
 
 [`21-dht11-ile-sicaklik-ve-nem.ino`](21-dht11-ile-sicaklik-ve-nem.ino) · Kütüphaneler: LiquidCrystal I2C, DHT sensor library
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/dht11-ile-sicaklik-ve-nem) · [Video](https://www.youtube.com/watch?v=carXH9Nk8Ns)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/dht11-ile-sicaklik-ve-nem) · [Video](https://www.youtube.com/watch?v=carXH9Nk8Ns)
 
 ---
 

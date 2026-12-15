@@ -26,7 +26,7 @@ Butona bastığında küçük bir buzzer İstiklal Marşı'nı nota nota çalmay
 
 [`15-buzzer-ile-istiklal-marsi.ino`](15-buzzer-ile-istiklal-marsi.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/buzzer-ile-istiklal-marsi) · [Video](https://www.youtube.com/watch?v=BuYhCIsJJkk)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/buzzer-ile-istiklal-marsi) · [Video](https://www.youtube.com/watch?v=BuYhCIsJJkk)
 
 ---
 

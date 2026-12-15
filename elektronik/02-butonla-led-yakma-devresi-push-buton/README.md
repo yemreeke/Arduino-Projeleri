@@ -22,7 +22,7 @@
 
 <img src="devre.webp" alt="Devre şeması" width="800">
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/butonla-led-yakma-devresi-push-buton-d8419)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/butonla-led-yakma-devresi-push-buton-d8419)
 
 ---
 

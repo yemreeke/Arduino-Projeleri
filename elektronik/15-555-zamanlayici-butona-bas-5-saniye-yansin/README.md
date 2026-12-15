@@ -27,7 +27,7 @@ Butona bir kez bas, LED yaklaşık **5 saniye** yanıp kendi kendine sönsün. B
 
 <img src="devre.webp" alt="Devre şeması" width="800">
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/555-zamanlayici-butona-bas-5-saniye-yansin-d8404)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/555-zamanlayici-butona-bas-5-saniye-yansin-d8404)
 
 ---
 

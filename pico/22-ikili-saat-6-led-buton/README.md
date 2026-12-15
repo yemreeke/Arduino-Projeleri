@@ -25,7 +25,7 @@ Bu saat rakam kullanmıyor! Raspberry Pi Pico ile saati ikili (binary) sayılarl
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/raspberry-pi-pico-ikili-saat-6-led-buton-d8224) · [Video](https://www.youtube.com/watch?v=jtPGnbMQ8-Y)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/raspberry-pi-pico-ikili-saat-6-led-buton-d8224) · [Video](https://www.youtube.com/watch?v=jtPGnbMQ8-Y)
 
 ---
 

@@ -29,7 +29,7 @@
 
 [`23-hc05-bluetooth-araba-l298n.ino`](23-hc05-bluetooth-araba-l298n.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/arduino-uno-hc05-bluetooth-araba-l298n-d8667) · [Video](https://www.youtube.com/watch?v=FMW6tuPlcjw)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/arduino-uno-hc05-bluetooth-araba-l298n-d8667) · [Video](https://www.youtube.com/watch?v=FMW6tuPlcjw)
 
 ---
 

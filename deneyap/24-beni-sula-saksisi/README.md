@@ -22,7 +22,7 @@ Saksındaki çiçek susayınca sana haber versin. Toprak nem sensörünün modü
 
 [`24-beni-sula-saksisi.ino`](24-beni-sula-saksisi.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/deneyap-kart-ile-beni-sula-saksisi-d8872)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/deneyap-kart-ile-beni-sula-saksisi-d8872)
 
 ---
 

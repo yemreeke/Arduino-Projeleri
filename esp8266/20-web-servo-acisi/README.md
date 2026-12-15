@@ -23,7 +23,7 @@ Telefonundaki kaydırıcıyı oynat, SG90 servo **0 ile 180 derece** arasında p
 
 [`20-web-servo-acisi.ino`](20-web-servo-acisi.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp8266-web-servo-acisi-d8598) · [Video](https://www.youtube.com/watch?v=3wohWlq-UAg)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp8266-web-servo-acisi-d8598) · [Video](https://www.youtube.com/watch?v=3wohWlq-UAg)
 
 ---
 

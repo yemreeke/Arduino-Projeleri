@@ -20,7 +20,7 @@ Deneyap Kart'a ilk kodunu yükle. Kartı USB kablosuyla bilgisayara bağlaman ye
 
 [`01-led-yakma.ino`](01-led-yakma.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/deneyap-kart-ile-led-yakma-d8849)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/deneyap-kart-ile-led-yakma-d8849)
 
 ---
 

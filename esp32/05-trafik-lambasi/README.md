@@ -24,7 +24,7 @@ Kırmızı-sarı-yeşil 3 LED'le gerçek trafik lambası simülasyonu. Süreler 
 
 [`05-trafik-lambasi.ino`](05-trafik-lambasi.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp32-trafik-lambasi) · [Video](https://www.youtube.com/watch?v=L3dgZgZjKgM)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp32-trafik-lambasi) · [Video](https://www.youtube.com/watch?v=L3dgZgZjKgM)
 
 ---
 

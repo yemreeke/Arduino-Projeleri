@@ -6,6 +6,6 @@ Kod · Code: [`073-ws2812b-karasimsek.ino`](073-ws2812b-karasimsek.ino)
 
 Kütüphaneler · Libraries: FastLED
 
-Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projects/ws2812b-karasimsek) · [EN](https://bluegrays.com/en/projects/ws2812b-knight-rider-effect)
+Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projeler/ws2812b-karasimsek) · [EN](https://bluegrays.com/en/projects/ws2812b-knight-rider-effect)
 
 [← Klasikler](../README.md)

@@ -27,7 +27,7 @@ Saksının toprağı kuruyunca pompa kendiliğinden çalışsın, toprak nemini 
 
 [`19-iot-bitki-sulama-nem-sensoru-pompa.ino`](19-iot-bitki-sulama-nem-sensoru-pompa.ino) · Kütüphaneler: BlueGraysIoT
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp32-iot-bitki-sulama-nem-sensoru-pompa-d8364) · [Video](https://www.youtube.com/watch?v=HyANxWW6Slg)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp32-iot-bitki-sulama-nem-sensoru-pompa-d8364) · [Video](https://www.youtube.com/watch?v=HyANxWW6Slg)
 
 ---
 

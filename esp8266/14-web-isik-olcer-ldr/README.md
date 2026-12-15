@@ -24,7 +24,7 @@ Elinle LDR'yi kapat, telefondaki sayı düşsün; ışık tut, yükselsin. NodeM
 
 [`14-web-isik-olcer-ldr.ino`](14-web-isik-olcer-ldr.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp8266-web-isik-olcer-ldr-d8592) · [Video](https://www.youtube.com/watch?v=ECvi-TBwiMY)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp8266-web-isik-olcer-ldr-d8592) · [Video](https://www.youtube.com/watch?v=ECvi-TBwiMY)
 
 ---
 

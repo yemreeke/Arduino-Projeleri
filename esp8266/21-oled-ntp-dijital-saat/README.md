@@ -23,7 +23,7 @@ NodeMCU V3 evdeki Wi-Fi'ye bağlanır, saati internetteki bir **NTP** sunucusund
 
 [`21-oled-ntp-dijital-saat.ino`](21-oled-ntp-dijital-saat.ino) · Kütüphaneler: Adafruit GFX Library, Adafruit SSD1306
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp8266-oled-ntp-dijital-saat-d8606) · [Video](https://www.youtube.com/watch?v=VDcQ5ekRnyI)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp8266-oled-ntp-dijital-saat-d8606) · [Video](https://www.youtube.com/watch?v=VDcQ5ekRnyI)
 
 ---
 

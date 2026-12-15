@@ -24,7 +24,7 @@ Pico'nun tek LED'inden sonraki adım: iki LED'i sırayla yakıp söndüren klasi
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/raspberry-pi-pico-2-led-alternatif-yakma-gp14-gp13-d8164) · [Video](https://www.youtube.com/watch?v=_kGOXLHJEvw)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/raspberry-pi-pico-2-led-alternatif-yakma-gp14-gp13-d8164) · [Video](https://www.youtube.com/watch?v=_kGOXLHJEvw)
 
 ---
 

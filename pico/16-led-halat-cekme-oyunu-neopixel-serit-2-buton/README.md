@@ -25,7 +25,7 @@
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/raspberry-pi-pico-led-halat-cekme-oyunu-neopixel-serit-2-buton-buzzer-d8183) · [Video](https://www.youtube.com/watch?v=3ADy-fZSo7k)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/raspberry-pi-pico-led-halat-cekme-oyunu-neopixel-serit-2-buton-buzzer-d8183) · [Video](https://www.youtube.com/watch?v=3ADy-fZSo7k)
 
 ---
 

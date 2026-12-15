@@ -20,7 +20,7 @@ Kartı eğdikçe ışıklı nokta bir bilye gibi alçak kenara kayar; nokta orta
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/microbit-su-terazisi-egimle-kayan-nokta-d8563) · [Video](https://www.youtube.com/watch?v=aEw_jw84RWQ)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/microbit-su-terazisi-egimle-kayan-nokta-d8563) · [Video](https://www.youtube.com/watch?v=aEw_jw84RWQ)
 
 ---
 

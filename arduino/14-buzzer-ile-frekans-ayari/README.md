@@ -25,7 +25,7 @@ Dört butonla bir buzzer'dan çıkan sesi yönetirsin: biri sesi başlatır, bir
 
 [`14-buzzer-ile-frekans-ayari.ino`](14-buzzer-ile-frekans-ayari.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/buzzer-ile-frekans-ayari) · [Video](https://www.youtube.com/watch?v=0IcuZAzpBzQ)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/buzzer-ile-frekans-ayari) · [Video](https://www.youtube.com/watch?v=0IcuZAzpBzQ)
 
 ---
 

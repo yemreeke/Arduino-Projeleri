@@ -24,7 +24,7 @@ NodeMCU V3, **BMP280** sensörüyle hava basıncını ve sıcaklığı ölçer, 
 
 [`25-bmp280-basinc-rakim.ino`](25-bmp280-basinc-rakim.ino) · Kütüphaneler: Adafruit GFX Library, Adafruit SSD1306, Adafruit BMP280 Library
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp8266-bmp280-basinc-rakim-d8623) · [Video](https://www.youtube.com/watch?v=3hky26_YPLs)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp8266-bmp280-basinc-rakim-d8623) · [Video](https://www.youtube.com/watch?v=3hky26_YPLs)
 
 ---
 

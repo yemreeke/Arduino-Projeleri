@@ -4,6 +4,6 @@
 
 Kod · Code: [`039-rgb-led-kullanimi.ino`](039-rgb-led-kullanimi.ino)
 
-Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projects/rgb-led-kullanimi) · [EN](https://bluegrays.com/en/projects/using-an-rgb-led)
+Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projeler/rgb-led-kullanimi) · [EN](https://bluegrays.com/en/projects/using-an-rgb-led)
 
 [← Klasikler](../README.md)

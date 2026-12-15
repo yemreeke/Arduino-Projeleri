@@ -24,7 +24,7 @@ Her gün yolda gördüğün trafik ışığının minik bir kopyası. Kırmızı
 
 [`03-trafik-lambasi.ino`](03-trafik-lambasi.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/trafik-lambasi) · [Video](https://www.youtube.com/watch?v=euJ3EgH4Bo4)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/trafik-lambasi) · [Video](https://www.youtube.com/watch?v=euJ3EgH4Bo4)
 
 ---
 

@@ -26,7 +26,7 @@ Odanın sıcaklığını ve nemini telefonda canlı izle: **Arduino Uno** **DHT1
 
 [`25-hc05-bluetooth-sicaklik-ve-nem-dht11.ino`](25-hc05-bluetooth-sicaklik-ve-nem-dht11.ino) · Kütüphaneler: DHT sensor library
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/arduino-uno-hc05-bluetooth-sicaklik-ve-nem-dht11-d8669) · [Video](https://www.youtube.com/watch?v=pjof9I5f2ck)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/arduino-uno-hc05-bluetooth-sicaklik-ve-nem-dht11-d8669) · [Video](https://www.youtube.com/watch?v=pjof9I5f2ck)
 
 ---
 

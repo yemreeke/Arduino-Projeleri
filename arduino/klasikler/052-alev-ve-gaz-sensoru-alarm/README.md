@@ -4,6 +4,6 @@
 
 Kod · Code: [`052-alev-ve-gaz-sensoru-alarm.ino`](052-alev-ve-gaz-sensoru-alarm.ino)
 
-Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projects/alev-ve-gaz-sensoru-alarm) · [EN](https://bluegrays.com/en/projects/flame-and-gas-sensor-alarm)
+Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projeler/alev-ve-gaz-sensoru-alarm) · [EN](https://bluegrays.com/en/projects/flame-and-gas-sensor-alarm)
 
 [← Klasikler](../README.md)

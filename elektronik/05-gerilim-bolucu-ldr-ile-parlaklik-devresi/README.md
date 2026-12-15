@@ -23,7 +23,7 @@ Işığı ölçen ilk devren. **LDR**, üzerine düşen ışık arttıkça diren
 
 <img src="devre.webp" alt="Devre şeması" width="800">
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/gerilim-bolucu-ldr-ile-parlaklik-devresi-d8422)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/gerilim-bolucu-ldr-ile-parlaklik-devresi-d8422)
 
 ---
 

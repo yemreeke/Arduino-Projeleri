@@ -23,7 +23,7 @@ Kapı zili ya da alarm sesi nasıl çıkar, hiç merak ettin mi? Arduino küçü
 
 [`13-buzzer-kullanimi.ino`](13-buzzer-kullanimi.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/buzzer-kullanimi) · [Video](https://www.youtube.com/watch?v=dnGtfq279ig)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/buzzer-kullanimi) · [Video](https://www.youtube.com/watch?v=dnGtfq279ig)
 
 ---
 

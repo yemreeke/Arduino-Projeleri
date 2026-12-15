@@ -23,7 +23,7 @@ Arduino kapansa bile zamanı unutmayan küçük bir saat modülünü çalıştı
 
 [`20-ds1302-rtc-saat-modulu-kurulum.ino`](20-ds1302-rtc-saat-modulu-kurulum.ino) · Kütüphaneler: [virtuabotixRTC](https://github.com/chrisfryer78/ArduinoRTClibrary)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/ds1302-rtc-saat-modulu-kurulum) · [Video](https://www.youtube.com/watch?v=DTzGlIPfoVU)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/ds1302-rtc-saat-modulu-kurulum) · [Video](https://www.youtube.com/watch?v=DTzGlIPfoVU)
 
 ---
 

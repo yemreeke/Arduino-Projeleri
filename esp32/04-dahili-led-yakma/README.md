@@ -20,7 +20,7 @@ ESP32 DevKit V1'in üzerindeki dahili (built-in) mavi LED'i yanıp söndürmek. 
 
 [`04-dahili-led-yakma.ino`](04-dahili-led-yakma.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp32-dahili-led-yakma-d115) · [Video](https://www.youtube.com/watch?v=vEpDc_XYlPk)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp32-dahili-led-yakma-d115) · [Video](https://www.youtube.com/watch?v=vEpDc_XYlPk)
 
 ---
 

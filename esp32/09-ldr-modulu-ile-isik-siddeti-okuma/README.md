@@ -23,7 +23,7 @@ LDR modülünün ham ADC değerini ve karanlık/aydınlık referanslarına göre
 
 [`09-ldr-modulu-ile-isik-siddeti-okuma.ino`](09-ldr-modulu-ile-isik-siddeti-okuma.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp32-ldr-modulu-ile-isik-siddeti-okuma) · [Video](https://www.youtube.com/watch?v=cOfwDx3dH2c)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp32-ldr-modulu-ile-isik-siddeti-okuma) · [Video](https://www.youtube.com/watch?v=cOfwDx3dH2c)
 
 ---
 

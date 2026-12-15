@@ -20,7 +20,7 @@ A butonuna her basışta kart bir sonraki sayıyı ekranda gösterir ve robot se
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/microbit-konusan-kart-robot-sesi-d8604) · [Video](https://www.youtube.com/watch?v=u3qjRKgHFmA)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/microbit-konusan-kart-robot-sesi-d8604) · [Video](https://www.youtube.com/watch?v=u3qjRKgHFmA)
 
 ---
 

@@ -4,6 +4,6 @@
 
 Kod · Code: [`068-step-motordan-360-derecelik-servo-motor-yapimi.ino`](068-step-motordan-360-derecelik-servo-motor-yapimi.ino)
 
-Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projects/step-motordan-360-derecelik-servo-motor-yapimi) · [EN](https://bluegrays.com/en/projects/360-degree-servo-from-a-stepper-motor)
+Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projeler/step-motordan-360-derecelik-servo-motor-yapimi) · [EN](https://bluegrays.com/en/projects/360-degree-servo-from-a-stepper-motor)
 
 [← Klasikler](../README.md)

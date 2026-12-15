@@ -24,7 +24,7 @@ Odanın ne kadar aydınlık olduğunu sayıyla görmek ister misin? Işığa duy
 
 [`11-ldr-ile-isik-siddeti-okuma.ino`](11-ldr-ile-isik-siddeti-okuma.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/ldr-ile-isik-siddeti-okuma) · [Video](https://www.youtube.com/watch?v=kuQ4071kWCk)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/ldr-ile-isik-siddeti-okuma) · [Video](https://www.youtube.com/watch?v=kuQ4071kWCk)
 
 ---
 

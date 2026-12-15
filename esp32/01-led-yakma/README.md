@@ -24,7 +24,7 @@ ESP32 ile temel GPIO çıkışı kullanımını öğretir. Bir LED'i dijital pin
 
 [`01-led-yakma.ino`](01-led-yakma.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp32-ile-led-yakma-d112) · [Video](https://www.youtube.com/watch?v=B_0am79gspU)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp32-ile-led-yakma-d112) · [Video](https://www.youtube.com/watch?v=B_0am79gspU)
 
 ---
 

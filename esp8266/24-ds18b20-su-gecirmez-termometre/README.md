@@ -25,7 +25,7 @@ NodeMCU V3, su geçirmez **DS18B20** probuyla sıvıların sıcaklığını öl�
 
 [`24-ds18b20-su-gecirmez-termometre.ino`](24-ds18b20-su-gecirmez-termometre.ino) · Kütüphaneler: Adafruit GFX Library, Adafruit SSD1306, OneWire, DallasTemperature
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/esp8266-ds18b20-su-gecirmez-termometre-d8622) · [Video](https://www.youtube.com/watch?v=WoaSolWMBhg)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/esp8266-ds18b20-su-gecirmez-termometre-d8622) · [Video](https://www.youtube.com/watch?v=WoaSolWMBhg)
 
 ---
 

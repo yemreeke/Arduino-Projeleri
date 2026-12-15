@@ -20,7 +20,7 @@ LED ekran ortamın ışığını da ölçer: oda aydınlıksa ekranda güneş g�
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/microbit-gece-lambasi-gunes-mi-ay-mi-d8567) · [Video](https://www.youtube.com/watch?v=M93i2whs9Fg)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/microbit-gece-lambasi-gunes-mi-ay-mi-d8567) · [Video](https://www.youtube.com/watch?v=M93i2whs9Fg)
 
 ---
 

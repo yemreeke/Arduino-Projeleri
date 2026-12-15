@@ -20,7 +20,7 @@ Deneyap Kart'ın üstündeki RGB LED'i gökkuşağı gibi renkten renge geçir. 
 
 [`02-gokkusagi-led.ino`](02-gokkusagi-led.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/deneyap-kart-ile-gokkusagi-led-d8850)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/deneyap-kart-ile-gokkusagi-led-d8850)
 
 ---
 

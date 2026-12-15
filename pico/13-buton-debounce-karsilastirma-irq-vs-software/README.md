@@ -25,7 +25,7 @@ Butona bir kez bastığında kod 3-4 kez saydıysa nedeni contact bounce: buton 
 
 [`main.py`](main.py)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/raspberry-pi-pico-buton-debounce-karsilastirma-irq-vs-software-polling-gp5-gp4-d8174) · [Video](https://www.youtube.com/watch?v=s_nujjx99Ts)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/raspberry-pi-pico-buton-debounce-karsilastirma-irq-vs-software-polling-gp5-gp4-d8174) · [Video](https://www.youtube.com/watch?v=s_nujjx99Ts)
 
 ---
 

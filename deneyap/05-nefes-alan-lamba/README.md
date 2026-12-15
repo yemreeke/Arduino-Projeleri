@@ -20,7 +20,7 @@ Deneyap Kart'ın üstündeki LED'e uyuyan bir bilgisayarın ışığı gibi nefe
 
 [`05-nefes-alan-lamba.ino`](05-nefes-alan-lamba.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/deneyap-kart-ile-nefes-alan-lamba-d8853)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/deneyap-kart-ile-nefes-alan-lamba-d8853)
 
 ---
 

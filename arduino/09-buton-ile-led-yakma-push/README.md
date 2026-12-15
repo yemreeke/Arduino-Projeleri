@@ -26,7 +26,7 @@ Kapı zili gibi: bastığın sürece ışık yanar, bırakınca söner. Arduino 
 
 [`09-buton-ile-led-yakma-push.ino`](09-buton-ile-led-yakma-push.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/buton-ile-led-yakma-push) · [Video](https://www.youtube.com/watch?v=cOPsIiLTY_U)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/buton-ile-led-yakma-push) · [Video](https://www.youtube.com/watch?v=cOPsIiLTY_U)
 
 ---
 

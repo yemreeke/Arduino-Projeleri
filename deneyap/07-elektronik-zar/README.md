@@ -20,7 +20,7 @@ Deneyap Kart'ı bir zara çevir. Kartın üstündeki butona bas: LED önce zar y
 
 [`07-elektronik-zar.ino`](07-elektronik-zar.ino)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/deneyap-kart-ile-elektronik-zar-d8855)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/deneyap-kart-ile-elektronik-zar-d8855)
 
 ---
 

@@ -20,7 +20,7 @@ Butona basınca zamanlayıcı başlar ve mBot her on saniyede bir sağa çeyrek 
 
 [`20-zamanlayici-donus.ino`](20-zamanlayici-donus.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
 
-Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projects/mbot-zamanlayici-donus-d8582) · [Video](https://www.youtube.com/watch?v=v7BlmrzY-7Y)
+Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-zamanlayici-donus-d8582) · [Video](https://www.youtube.com/watch?v=v7BlmrzY-7Y)
 
 ---
 
