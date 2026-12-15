@@ -338,7 +338,18 @@ Hata mı buldun, bir kod sende çalışmadı mı? [Issue aç](https://github.com
 
 Bu depo [BlueGrays](https://bluegrays.com/tr) ekibinin açık kaynak proje arşivi. Uygulamada ve sitede 750'den fazla proje, adım adım kurulum, simülasyon videoları ve elektronik araçları var.
 
-<p><img src="screenshots/tr-1.jpg" alt="BlueGrays 1" width="16%"> <img src="screenshots/tr-2.jpg" alt="BlueGrays 2" width="16%"> <img src="screenshots/tr-3.jpg" alt="BlueGrays 3" width="16%"> <img src="screenshots/tr-4.jpg" alt="BlueGrays 4" width="16%"> <img src="screenshots/tr-5.jpg" alt="BlueGrays 5" width="16%"> <img src="screenshots/tr-6.jpg" alt="BlueGrays 6" width="16%"></p>
+<p>
+<img src="screenshots/tr-1.jpg" alt="BlueGrays 1" width="19%">
+<img src="screenshots/tr-2.jpg" alt="BlueGrays 2" width="19%">
+<img src="screenshots/tr-3.jpg" alt="BlueGrays 3" width="19%">
+<img src="screenshots/tr-4.jpg" alt="BlueGrays 4" width="19%">
+<img src="screenshots/tr-5.jpg" alt="BlueGrays 5" width="19%">
+<img src="screenshots/tr-6.jpg" alt="BlueGrays 6" width="19%">
+<img src="screenshots/tr-7.jpg" alt="BlueGrays 7" width="19%">
+<img src="screenshots/tr-8.jpg" alt="BlueGrays 8" width="19%">
+<img src="screenshots/tr-9.jpg" alt="BlueGrays 9" width="19%">
+<img src="screenshots/tr-10.jpg" alt="BlueGrays 10" width="19%">
+</p>
 
 [<img height="48" src="app-store.png" alt="App Store'dan indir">](https://apps.apple.com/tr/app/arduino-projects-bluegrays/id6502332602)
 [<img height="48" src="google-play.png" alt="Google Play'den al">](https://play.google.com/store/apps/details?id=com.bluegrays.ino)
@@ -384,7 +395,18 @@ Found a bug, or a sketch did not work for you? [Open an issue](https://github.co
 
 This repository is the open-source project archive of [BlueGrays](https://bluegrays.com/en). The app and website have more than 750 projects, step-by-step builds, simulation videos and electronics tools.
 
-<p><img src="screenshots/en-1.jpg" alt="BlueGrays 1" width="16%"> <img src="screenshots/en-2.jpg" alt="BlueGrays 2" width="16%"> <img src="screenshots/en-3.jpg" alt="BlueGrays 3" width="16%"> <img src="screenshots/en-4.jpg" alt="BlueGrays 4" width="16%"> <img src="screenshots/en-5.jpg" alt="BlueGrays 5" width="16%"> <img src="screenshots/en-6.jpg" alt="BlueGrays 6" width="16%"></p>
+<p>
+<img src="screenshots/en-1.jpg" alt="BlueGrays 1" width="19%">
+<img src="screenshots/en-2.jpg" alt="BlueGrays 2" width="19%">
+<img src="screenshots/en-3.jpg" alt="BlueGrays 3" width="19%">
+<img src="screenshots/en-4.jpg" alt="BlueGrays 4" width="19%">
+<img src="screenshots/en-5.jpg" alt="BlueGrays 5" width="19%">
+<img src="screenshots/en-6.jpg" alt="BlueGrays 6" width="19%">
+<img src="screenshots/en-7.jpg" alt="BlueGrays 7" width="19%">
+<img src="screenshots/en-8.jpg" alt="BlueGrays 8" width="19%">
+<img src="screenshots/en-9.jpg" alt="BlueGrays 9" width="19%">
+<img src="screenshots/en-10.jpg" alt="BlueGrays 10" width="19%">
+</p>
 
 [<img height="48" src="app-store.png" alt="Download on the App Store">](https://apps.apple.com/app/arduino-projects-bluegrays/id6502332602)
 [<img height="48" src="google-play.png" alt="Get it on Google Play">](https://play.google.com/store/apps/details?id=com.bluegrays.ino)
