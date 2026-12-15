@@ -2,7 +2,7 @@
 
 <img src="devre.png" alt="Devre şeması" width="700">
 
-Kod · Code: [`023-lazerli-guvenlik-sistemi.ino`](023-lazerli-guvenlik-sistemi.ino)
+Kod · Code: [`023-lazerli-guvenlik-sistemi.ino`](023-lazerli-guvenlik-sistemi.ino) · [`en/en.ino`](en/en.ino) (English)
 
 Kütüphaneler · Libraries: IRremote
 

@@ -2,7 +2,7 @@
 
 <img src="devre.png" alt="Devre şeması" width="700">
 
-Kod · Code: [`018-ir-alici-kumanda-ve-buzzer-ile-hazir-melodi.ino`](018-ir-alici-kumanda-ve-buzzer-ile-hazir-melodi.ino)
+Kod · Code: [`018-ir-alici-kumanda-ve-buzzer-ile-hazir-melodi.ino`](018-ir-alici-kumanda-ve-buzzer-ile-hazir-melodi.ino) · [`en/en.ino`](en/en.ino) (English)
 
 Kütüphaneler · Libraries: IRremote
 

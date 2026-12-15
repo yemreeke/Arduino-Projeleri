@@ -2,7 +2,7 @@
 
 <img src="devre.png" alt="Devre şeması" width="700">
 
-Kod · Code: [`065-arduino-yazilimci-klavyesi.ino`](065-arduino-yazilimci-klavyesi.ino)
+Kod · Code: [`065-arduino-yazilimci-klavyesi.ino`](065-arduino-yazilimci-klavyesi.ino) · [`en/en.ino`](en/en.ino) (English)
 
 Kütüphaneler · Libraries: Keyboard, Keypad
 

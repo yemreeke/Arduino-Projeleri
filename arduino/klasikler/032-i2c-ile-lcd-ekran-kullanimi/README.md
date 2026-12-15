@@ -2,7 +2,7 @@
 
 <img src="devre.png" alt="Devre şeması" width="700">
 
-Kod · Code: [`032-i2c-ile-lcd-ekran-kullanimi.ino`](032-i2c-ile-lcd-ekran-kullanimi.ino)
+Kod · Code: [`032-i2c-ile-lcd-ekran-kullanimi.ino`](032-i2c-ile-lcd-ekran-kullanimi.ino) · [`en/en.ino`](en/en.ino) (English)
 
 Kütüphaneler · Libraries: LiquidCrystal I2C
 

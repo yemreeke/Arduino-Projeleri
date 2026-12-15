@@ -2,7 +2,7 @@
 
 <img src="devre.png" alt="Devre şeması" width="700">
 
-Kod · Code: [`048-4lu-7-segment-display-ile-dijital-saat.ino`](048-4lu-7-segment-display-ile-dijital-saat.ino)
+Kod · Code: [`048-4lu-7-segment-display-ile-dijital-saat.ino`](048-4lu-7-segment-display-ile-dijital-saat.ino) · [`en/en.ino`](en/en.ino) (English)
 
 Kütüphaneler · Libraries: SevSeg, [virtuabotixRTC](https://github.com/chrisfryer78/ArduinoRTClibrary)
 

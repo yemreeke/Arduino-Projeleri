@@ -2,7 +2,7 @@
 
 <img src="devre.png" alt="Devre şeması" width="700">
 
-Kod · Code: [`049-4lu-7-segment-display-ile-bomba-animasyonu.ino`](049-4lu-7-segment-display-ile-bomba-animasyonu.ino)
+Kod · Code: [`049-4lu-7-segment-display-ile-bomba-animasyonu.ino`](049-4lu-7-segment-display-ile-bomba-animasyonu.ino) · [`en/en.ino`](en/en.ino) (English)
 
 Kütüphaneler · Libraries: SevSeg
 

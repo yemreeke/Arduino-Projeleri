@@ -1,8 +1,8 @@
 # Klasikler · Classics
 
-2021-2024 arasında paylaşılan Arduino projeleri. Kodlar ilk hâliyle duruyor; güncel sürümler için projenin sayfasındaki bağlantıyı aç.
+2021-2024 arasında paylaşılan Arduino projeleri. Kodlar ilk hâline yakın; İngilizce açıklamalı hâli `en/` klasöründe; güncel sürümler için projenin sayfasındaki bağlantıyı aç.
 
-Arduino projects shared between 2021 and 2024. The code is kept as first published; follow the link on each page for the updated version.
+Arduino projects shared between 2021 and 2024. The code is close to what was first published, with English comments in `en/`; follow the link on each page for the updated version.
 
 | No | Proje | Project |
 |---|---|---|

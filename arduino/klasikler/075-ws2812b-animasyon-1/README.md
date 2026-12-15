@@ -2,7 +2,7 @@
 
 <img src="devre.png" alt="Devre şeması" width="700">
 
-Kod · Code: [`075-ws2812b-animasyon-1.ino`](075-ws2812b-animasyon-1.ino)
+Kod · Code: [`075-ws2812b-animasyon-1.ino`](075-ws2812b-animasyon-1.ino) · [`en/en.ino`](en/en.ino) (English)
 
 Kütüphaneler · Libraries: FastLED
 

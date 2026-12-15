@@ -2,7 +2,7 @@
 
 <img src="devre.png" alt="Devre şeması" width="700">
 
-Kod · Code: [`062-3x4-keypad-led-uygulamasi.ino`](062-3x4-keypad-led-uygulamasi.ino)
+Kod · Code: [`062-3x4-keypad-led-uygulamasi.ino`](062-3x4-keypad-led-uygulamasi.ino) · [`en/en.ino`](en/en.ino) (English)
 
 Kütüphaneler · Libraries: Keypad
 

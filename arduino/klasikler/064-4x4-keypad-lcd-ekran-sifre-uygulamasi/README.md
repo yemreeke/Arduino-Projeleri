@@ -2,7 +2,7 @@
 
 <img src="devre.png" alt="Devre şeması" width="700">
 
-Kod · Code: [`064-4x4-keypad-lcd-ekran-sifre-uygulamasi.ino`](064-4x4-keypad-lcd-ekran-sifre-uygulamasi.ino)
+Kod · Code: [`064-4x4-keypad-lcd-ekran-sifre-uygulamasi.ino`](064-4x4-keypad-lcd-ekran-sifre-uygulamasi.ino) · [`en/en.ino`](en/en.ino) (English)
 
 Kütüphaneler · Libraries: LiquidCrystal I2C, Keypad
 

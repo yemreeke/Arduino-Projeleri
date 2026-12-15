@@ -2,7 +2,7 @@
 
 <img src="devre.png" alt="Devre şeması" width="700">
 
-Kod · Code: [`063-4x4-keypad-kullanim.ino`](063-4x4-keypad-kullanim.ino)
+Kod · Code: [`063-4x4-keypad-kullanim.ino`](063-4x4-keypad-kullanim.ino) · [`en/en.ino`](en/en.ino) (English)
 
 Kütüphaneler · Libraries: Keypad
 

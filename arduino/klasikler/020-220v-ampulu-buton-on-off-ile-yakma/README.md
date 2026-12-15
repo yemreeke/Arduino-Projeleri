@@ -5,7 +5,7 @@
 
 <img src="devre.png" alt="Devre şeması" width="700">
 
-Kod · Code: [`020-220v-ampulu-buton-on-off-ile-yakma.ino`](020-220v-ampulu-buton-on-off-ile-yakma.ino)
+Kod · Code: [`020-220v-ampulu-buton-on-off-ile-yakma.ino`](020-220v-ampulu-buton-on-off-ile-yakma.ino) · [`en/en.ino`](en/en.ino) (English)
 
 Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projeler/220v-ampulu-butonon-off-ile-yakma) · [EN](https://bluegrays.com/en/projects/lighting-220v-bulb-with-button-on-off)
 
