@@ -2,7 +2,7 @@
 
 <img src="devre.png" alt="Devre şeması" width="700">
 
-Kod · Code: [`047-4lu-7-segment-displaye-0-9999-sayi-yazdirma.ino`](047-4lu-7-segment-displaye-0-9999-sayi-yazdirma.ino)
+Kod · Code: [`047-4lu-7-segment-displaye-0-9999-sayi-yazdirma.ino`](047-4lu-7-segment-displaye-0-9999-sayi-yazdirma.ino) · [`en/en.ino`](en/en.ino) (English)
 
 Kütüphaneler · Libraries: SevSeg
 

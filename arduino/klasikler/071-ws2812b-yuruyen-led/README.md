@@ -2,7 +2,7 @@
 
 <img src="devre.png" alt="Devre şeması" width="700">
 
-Kod · Code: [`071-ws2812b-yuruyen-led.ino`](071-ws2812b-yuruyen-led.ino)
+Kod · Code: [`071-ws2812b-yuruyen-led.ino`](071-ws2812b-yuruyen-led.ino) · [`en/en.ino`](en/en.ino) (English)
 
 Kütüphaneler · Libraries: FastLED
 

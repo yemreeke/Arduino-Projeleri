@@ -2,7 +2,7 @@
 
 <img src="devre.png" alt="Devre şeması" width="700">
 
-Kod · Code: [`044-ntc-ve-2x16-lcd-ekran-ile-sicaklik-olcumu.ino`](044-ntc-ve-2x16-lcd-ekran-ile-sicaklik-olcumu.ino)
+Kod · Code: [`044-ntc-ve-2x16-lcd-ekran-ile-sicaklik-olcumu.ino`](044-ntc-ve-2x16-lcd-ekran-ile-sicaklik-olcumu.ino) · [`en/en.ino`](en/en.ino) (English)
 
 Kütüphaneler · Libraries: LiquidCrystal I2C
 

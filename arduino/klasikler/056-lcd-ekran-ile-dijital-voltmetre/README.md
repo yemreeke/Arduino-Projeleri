@@ -2,7 +2,7 @@
 
 <img src="devre.png" alt="Devre şeması" width="700">
 
-Kod · Code: [`056-lcd-ekran-ile-dijital-voltmetre.ino`](056-lcd-ekran-ile-dijital-voltmetre.ino)
+Kod · Code: [`056-lcd-ekran-ile-dijital-voltmetre.ino`](056-lcd-ekran-ile-dijital-voltmetre.ino) · [`en/en.ino`](en/en.ino) (English)
 
 Kütüphaneler · Libraries: LiquidCrystal I2C
 

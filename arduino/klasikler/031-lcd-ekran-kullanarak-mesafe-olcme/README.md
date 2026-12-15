@@ -2,7 +2,7 @@
 
 <img src="devre.png" alt="Devre şeması" width="700">
 
-Kod · Code: [`031-lcd-ekran-kullanarak-mesafe-olcme.ino`](031-lcd-ekran-kullanarak-mesafe-olcme.ino)
+Kod · Code: [`031-lcd-ekran-kullanarak-mesafe-olcme.ino`](031-lcd-ekran-kullanarak-mesafe-olcme.ino) · [`en/en.ino`](en/en.ino) (English)
 
 Kütüphaneler · Libraries: LiquidCrystal
 

@@ -2,7 +2,7 @@
 
 <img src="devre.png" alt="Devre şeması" width="700">
 
-Kod · Code: [`041-7-segment-display-ile-0-9-sayi-yazdirma.ino`](041-7-segment-display-ile-0-9-sayi-yazdirma.ino)
+Kod · Code: [`041-7-segment-display-ile-0-9-sayi-yazdirma.ino`](041-7-segment-display-ile-0-9-sayi-yazdirma.ino) · [`en/en.ino`](en/en.ino) (English)
 
 Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projeler/7-segment-display-ile-0-9-sayi-yazdirma) · [EN](https://bluegrays.com/en/projects/displaying-numbers-0-9-on-a-7-segment-display)
 

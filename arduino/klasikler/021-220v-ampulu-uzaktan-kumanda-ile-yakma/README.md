@@ -5,7 +5,7 @@
 
 <img src="devre.png" alt="Devre şeması" width="700">
 
-Kod · Code: [`021-220v-ampulu-uzaktan-kumanda-ile-yakma.ino`](021-220v-ampulu-uzaktan-kumanda-ile-yakma.ino)
+Kod · Code: [`021-220v-ampulu-uzaktan-kumanda-ile-yakma.ino`](021-220v-ampulu-uzaktan-kumanda-ile-yakma.ino) · [`en/en.ino`](en/en.ino) (English)
 
 Kütüphaneler · Libraries: IRremote
 

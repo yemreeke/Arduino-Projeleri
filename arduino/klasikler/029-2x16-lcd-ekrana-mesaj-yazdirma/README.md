@@ -2,7 +2,7 @@
 
 <img src="devre.png" alt="Devre şeması" width="700">
 
-Kod · Code: [`029-2x16-lcd-ekrana-mesaj-yazdirma.ino`](029-2x16-lcd-ekrana-mesaj-yazdirma.ino)
+Kod · Code: [`029-2x16-lcd-ekrana-mesaj-yazdirma.ino`](029-2x16-lcd-ekrana-mesaj-yazdirma.ino) · [`en/en.ino`](en/en.ino) (English)
 
 Kütüphaneler · Libraries: LiquidCrystal
 

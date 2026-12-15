@@ -2,7 +2,7 @@
 
 <img src="devre.png" alt="Devre şeması" width="700">
 
-Kod · Code: [`030-lcd-ile-saga-sola-carpan-yazi-yazmak.ino`](030-lcd-ile-saga-sola-carpan-yazi-yazmak.ino)
+Kod · Code: [`030-lcd-ile-saga-sola-carpan-yazi-yazmak.ino`](030-lcd-ile-saga-sola-carpan-yazi-yazmak.ino) · [`en/en.ino`](en/en.ino) (English)
 
 Kütüphaneler · Libraries: LiquidCrystal
 

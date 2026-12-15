@@ -2,7 +2,7 @@
 
 <img src="devre.png" alt="Devre şeması" width="700">
 
-Kod · Code: [`054-rfid-kimlik-dogrulama.ino`](054-rfid-kimlik-dogrulama.ino)
+Kod · Code: [`054-rfid-kimlik-dogrulama.ino`](054-rfid-kimlik-dogrulama.ino) · [`en/en.ino`](en/en.ino) (English)
 
 Kütüphaneler · Libraries: [RFID-RC522](https://github.com/song940/RFID-RC522)
 

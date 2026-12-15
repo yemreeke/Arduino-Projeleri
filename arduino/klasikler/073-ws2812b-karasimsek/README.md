@@ -2,7 +2,7 @@
 
 <img src="devre.png" alt="Devre şeması" width="700">
 
-Kod · Code: [`073-ws2812b-karasimsek.ino`](073-ws2812b-karasimsek.ino)
+Kod · Code: [`073-ws2812b-karasimsek.ino`](073-ws2812b-karasimsek.ino) · [`en/en.ino`](en/en.ino) (English)
 
 Kütüphaneler · Libraries: FastLED
 

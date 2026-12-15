@@ -2,7 +2,7 @@
 
 <img src="devre.png" alt="Devre şeması" width="700">
 
-Kod · Code: [`053-rfid-deger-okuma.ino`](053-rfid-deger-okuma.ino)
+Kod · Code: [`053-rfid-deger-okuma.ino`](053-rfid-deger-okuma.ino) · [`en/en.ino`](en/en.ino) (English)
 
 Kütüphaneler · Libraries: [RFID-RC522](https://github.com/song940/RFID-RC522)
 
