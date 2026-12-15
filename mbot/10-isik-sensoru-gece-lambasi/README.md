@@ -18,7 +18,7 @@ mBot'un kartındaki ışık sensörü ortam ışığını ölçer. Ortam kararı
 
 ## Kod
 
-[`10-isik-sensoru-gece-lambasi.ino`](10-isik-sensoru-gece-lambasi.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+[`10-isik-sensoru-gece-lambasi.ino`](10-isik-sensoru-gece-lambasi.ino) · Kütüphaneler: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-isik-sensoru-gece-lambasi-d8553) · [Video](https://www.youtube.com/watch?v=CRDPHcKjHYg)
 
@@ -36,6 +36,6 @@ The light sensor on the mBot's board measures the ambient light. When it gets da
 |---|---|
 | mBot (mCore) | 1 |
 
-Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Step-by-step guide and troubleshooting: [bluegrays.com](https://bluegrays.com/en/projects/mbot-light-sensor-night-light-d8553)

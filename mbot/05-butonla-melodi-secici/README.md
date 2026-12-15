@@ -18,7 +18,7 @@ mBot'un kartındaki butona her basışta buzzer sıradaki melodiyi çalar. Üç 
 
 ## Kod
 
-[`05-butonla-melodi-secici.ino`](05-butonla-melodi-secici.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+[`05-butonla-melodi-secici.ino`](05-butonla-melodi-secici.ino) · Kütüphaneler: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-butonla-melodi-secici-d8548) · [Video](https://www.youtube.com/watch?v=PuqRCVp7trQ)
 
@@ -36,6 +36,6 @@ Every press of the button on the mBot's board makes the buzzer play the next mel
 |---|---|
 | mBot (mCore) | 1 |
 
-Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Step-by-step guide and troubleshooting: [bluegrays.com](https://bluegrays.com/en/projects/mbot-button-melody-picker-d8548)

@@ -18,7 +18,7 @@ mBot odanın bekçisi olur: önüne biri yaklaşınca buzzer iki tonlu alarm ça
 
 ## Kod
 
-[`21-hirsiz-alarmi.ino`](21-hirsiz-alarmi.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+[`21-hirsiz-alarmi.ino`](21-hirsiz-alarmi.ino) · Kütüphaneler: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-hirsiz-alarmi-d8600) · [Video](https://www.youtube.com/watch?v=XErrY4VytF4)
 
@@ -36,6 +36,6 @@ The mBot guards the room: when someone comes up in front of it, the buzzer sound
 |---|---|
 | mBot (mCore) | 1 |
 
-Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Step-by-step guide and troubleshooting: [bluegrays.com](https://bluegrays.com/en/projects/mbot-burglar-alarm-d8600)

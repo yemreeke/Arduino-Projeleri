@@ -18,7 +18,7 @@ Butona basınca mBot düz ileri gider ve altındaki çizgi sensörü siyah bir �
 
 ## Kod
 
-[`15-cizgide-dur.ino`](15-cizgide-dur.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+[`15-cizgide-dur.ino`](15-cizgide-dur.ino) · Kütüphaneler: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-cizgide-dur-d8577) · [Video](https://www.youtube.com/watch?v=rWYEDMlqKT8)
 
@@ -36,6 +36,6 @@ Press the button and the mBot drives straight ahead, then stops as soon as the l
 |---|---|
 | mBot (mCore) | 1 |
 
-Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Step-by-step guide and troubleshooting: [bluegrays.com](https://bluegrays.com/en/projects/mbot-stop-at-the-line-d8577)

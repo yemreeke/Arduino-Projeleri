@@ -18,7 +18,7 @@ mBot'a Arduino IDE ile ilk kodunu yükle. Robotun kartındaki (mCore) iki RGB LE
 
 ## Kod
 
-[`01-ilk-program-rgb-led.ino`](01-ilk-program-rgb-led.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+[`01-ilk-program-rgb-led.ino`](01-ilk-program-rgb-led.ino) · Kütüphaneler: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-ilk-program-rgb-led-d8543) · [Video](https://www.youtube.com/watch?v=7Vj4rFNYAjw)
 
@@ -36,6 +36,6 @@ Upload your first code to the mBot with the Arduino IDE. The two RGB LEDs on the
 |---|---|
 | mBot (mCore) | 1 |
 
-Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Step-by-step guide and troubleshooting: [bluegrays.com](https://bluegrays.com/en/projects/mbot-first-program-rgb-led-d8543)

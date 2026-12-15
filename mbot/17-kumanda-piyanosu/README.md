@@ -18,7 +18,7 @@ mBot'un kızılötesi kumandası küçük bir piyanoya dönüşür: 1'den 8'e ka
 
 ## Kod
 
-[`17-kumanda-piyanosu.ino`](17-kumanda-piyanosu.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+[`17-kumanda-piyanosu.ino`](17-kumanda-piyanosu.ino) · Kütüphaneler: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-kumanda-piyanosu-d8579) · [Video](https://www.youtube.com/watch?v=OtuMrpL-NRM)
 
@@ -36,6 +36,6 @@ The mBot's infrared remote turns into a small piano: the keys 1 to 8 play the no
 |---|---|
 | mBot (mCore) | 1 |
 
-Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Step-by-step guide and troubleshooting: [bluegrays.com](https://bluegrays.com/en/projects/mbot-remote-piano-d8579)

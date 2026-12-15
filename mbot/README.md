@@ -3,9 +3,9 @@
 Motor, çizgi ve mesafe sensörlü robot projeleri.
 Robot projects with motors, line and distance sensors.
 
-Makeblock-Libraries kütüphanesini kur. Kart: Arduino Uno (mCore).
+Kütüphane Yöneticisi'nden "MakeBlock Drive Updated" 3.31.0 sürümünü kur (Makeblock'un GitHub deposundaki son hâl Uno için derlenmiyor). Kart: Arduino Uno (mCore).
 
-Install the Makeblock-Libraries library. Board: Arduino Uno (mCore).
+Install "MakeBlock Drive Updated" 3.31.0 from the Library Manager (the latest code in the Makeblock GitHub repository does not compile for Uno). Board: Arduino Uno (mCore).
 
 <table>
 <tr>

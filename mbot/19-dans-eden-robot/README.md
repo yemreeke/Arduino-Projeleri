@@ -18,7 +18,7 @@ Butona basınca mBot kısa bir dans yapar: sekiz adımlık figürü iki kez yine
 
 ## Kod
 
-[`19-dans-eden-robot.ino`](19-dans-eden-robot.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+[`19-dans-eden-robot.ino`](19-dans-eden-robot.ino) · Kütüphaneler: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-dans-eden-robot-d8581) · [Video](https://www.youtube.com/watch?v=agJ0qZpIkwU)
 
@@ -36,6 +36,6 @@ Press the button and the mBot does a short dance: it repeats a figure of eight s
 |---|---|
 | mBot (mCore) | 1 |
 
-Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Step-by-step guide and troubleshooting: [bluegrays.com](https://bluegrays.com/en/projects/mbot-dancing-robot-d8581)

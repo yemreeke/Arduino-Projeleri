@@ -18,7 +18,7 @@ mBot odada kendi başına gezer: ileri giderken ultrasonik sensörle önünü ö
 
 ## Kod
 
-[`25-engelden-kacan-robot.ino`](25-engelden-kacan-robot.ino) · Kütüphaneler: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+[`25-engelden-kacan-robot.ino`](25-engelden-kacan-robot.ino) · Kütüphaneler: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Adım adım anlatım ve sorun giderme: [bluegrays.com](https://bluegrays.com/tr/projeler/mbot-engelden-kacan-robot-d8610) · [Video](https://www.youtube.com/watch?v=0r9oy4dHTGg)
 
@@ -36,6 +36,6 @@ The mBot roams the room on its own: while driving forward it measures the way ah
 |---|---|
 | mBot (mCore) | 1 |
 
-Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [Makeblock-Libraries](https://github.com/Makeblock-official/Makeblock-Libraries)
+Code with English comments: [`en/en.ino`](en/en.ino) · Libraries: [MakeBlock Drive Updated](https://github.com/nbourre/Makeblock-Libraries) 3.31.0
 
 Step-by-step guide and troubleshooting: [bluegrays.com](https://bluegrays.com/en/projects/mbot-obstacle-avoiding-robot-d8610)
