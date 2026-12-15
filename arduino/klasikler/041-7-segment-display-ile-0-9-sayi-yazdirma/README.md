@@ -1,0 +1,9 @@
+# 7 Segment Display İle 0-9 Sayı Yazdırma · Displaying Numbers 0-9 on a 7-Segment Display
+
+<img src="devre.png" alt="Devre şeması" width="700">
+
+Kod · Code: [`041-7-segment-display-ile-0-9-sayi-yazdirma.ino`](041-7-segment-display-ile-0-9-sayi-yazdirma.ino)
+
+Güncel anlatım · Updated guide: [TR](https://bluegrays.com/tr/projects/7-segment-display-ile-0-9-sayi-yazdirma) · [EN](https://bluegrays.com/en/projects/displaying-numbers-0-9-on-a-7-segment-display)
+
+[← Klasikler](../README.md)
